@@ -1,0 +1,105 @@
+[11/05/25 01:56:09] info     ================= dialog started =================
+[11/05/25 01:56:09] info     C:\Program Files\Autodesk\Autodesk CER\dialog\cer_dialog.exe, 7.1.2.220 (dialog_lib 7.1.9+20250520.6d322d90.883)
+[11/05/25 01:56:09] info     file: C:\Users\isaia\AppData\Local\Temp\cer_dialog.1762278968748.options deleted
+[11/05/25 01:56:09] info     Matches { args: {"option-file": ArgData { value: String("C:\\Users\\isaia\\AppData\\Local\\Temp\\cer_dialog.1762278968748.options"), occurrences: 1 }}, subcommand: None }
+[11/05/25 01:56:09] info     task (0) 'collecting graphic info' is started
+[11/05/25 01:56:09] info     collecting graphic info
+[11/05/25 01:56:09] info     task (1) 'copying report extra files' is started
+[11/05/25 01:56:09] info     generating graphic data file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762278968748\graphic-data-t1.pb
+[11/05/25 01:56:09] info     begin to get D3D info
+[11/05/25 01:56:09] info     copying report extra files
+[11/05/25 01:56:09] info     no icon is loaded
+[11/05/25 01:56:09] info     waiting user consent for sending report extra files
+[11/05/25 01:56:09] info     main window is ready
+[11/05/25 01:56:10] info     app data folder: C:\Users\isaia\AppData\Local\Autodesk\CER
+[11/05/25 01:56:10] info     end getting D3D info
+[11/05/25 01:56:10] info     begin to get driver info
+[11/05/25 01:56:10] info     end getting driver info
+[11/05/25 01:56:10] info     begin to get DxDiag info
+[11/05/25 01:56:24] info     end getting DxDiag info
+[11/05/25 01:56:24] info     generated graphic data file
+[11/05/25 01:56:24] info     granted full control access of file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762278968748\graphic-data-t1.pb to local service account
+[11/05/25 01:56:24] info     autosend is enabled, sending graphic info
+[11/05/25 01:56:24] info     service data folder: C:\ProgramData\Autodesk\CER
+[11/05/25 01:56:24] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1762278968748_g_t1.pending to local service account
+[11/05/25 01:56:24] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1762278968748_g_t1.pending.pending_ready to local service account
+[11/05/25 01:56:24] info     task (0) 'collecting graphic info' completed
+[11/05/25 01:56:30] info     output_usage_analytics_to_folder
+[11/05/25 01:56:30] info     granted full control access of file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762278968748\dialog_20251104175630.analytics to local service account
+[11/05/25 01:56:30] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1762278968748_a_t1.pending to local service account
+[11/05/25 01:56:30] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1762278968748_a_t1.pending.pending_ready to local service account
+[11/05/25 01:56:30] info     channel is closed, stop waiting for user consent
+[11/05/25 01:56:30] info     continue with user consent false
+[11/05/25 01:56:30] info     user consent not granted, skip sending report extra files
+[11/05/25 01:56:30] info     task (1) 'copying report extra files' completed
+[11/05/25 01:56:30] info     ================= dialog stopped =================
+[11/07/25 23:16:44] info     ================= dialog started =================
+[11/07/25 23:16:45] info     C:\Program Files\Autodesk\Autodesk CER\dialog\cer_dialog.exe, 7.1.2.220 (dialog_lib 7.1.9+20250520.6d322d90.883)
+[11/07/25 23:16:45] info     file: C:\Users\isaia\AppData\Local\Temp\cer_dialog.1762528603914.options deleted
+[11/07/25 23:16:45] info     Matches { args: {"option-file": ArgData { value: String("C:\\Users\\isaia\\AppData\\Local\\Temp\\cer_dialog.1762528603914.options"), occurrences: 1 }}, subcommand: None }
+[11/07/25 23:16:45] info     no icon is loaded
+[11/07/25 23:16:45] info     task (0) 'collecting graphic info' is started
+[11/07/25 23:16:45] info     collecting graphic info
+[11/07/25 23:16:45] info     generating graphic data file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762528603914\graphic-data-t1.pb
+[11/07/25 23:16:45] info     begin to get D3D info
+[11/07/25 23:16:45] info     task (1) 'copying report extra files' is started
+[11/07/25 23:16:45] info     copying report extra files
+[11/07/25 23:16:45] info     waiting user consent for sending report extra files
+[11/07/25 23:16:45] info     main window is ready
+[11/07/25 23:16:45] info     app data folder: C:\Users\isaia\AppData\Local\Autodesk\CER
+[11/07/25 23:16:45] info     end getting D3D info
+[11/07/25 23:16:45] info     begin to get driver info
+[11/07/25 23:16:45] info     end getting driver info
+[11/07/25 23:16:45] info     begin to get DxDiag info
+[11/07/25 23:16:49] info     output_usage_analytics_to_folder
+[11/07/25 23:16:49] info     granted full control access of file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762528603914\dialog_20251107151649.analytics to local service account
+[11/07/25 23:16:49] info     service data folder: C:\ProgramData\Autodesk\CER
+[11/07/25 23:16:49] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1762528603914_a_t1.pending to local service account
+[11/07/25 23:16:49] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1762528603914_a_t1.pending.pending_ready to local service account
+[11/07/25 23:16:49] info     channel is closed, stop waiting for user consent
+[11/07/25 23:16:49] info     continue with user consent false
+[11/07/25 23:16:49] info     user consent not granted, skip sending report extra files
+[11/07/25 23:16:49] info     task (1) 'copying report extra files' completed
+[11/07/25 23:17:20] info     end getting DxDiag info
+[11/07/25 23:17:20] info     generated graphic data file
+[11/07/25 23:17:20] info     granted full control access of file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762528603914\graphic-data-t1.pb to local service account
+[11/07/25 23:17:20] info     autosend is enabled, sending graphic info
+[11/07/25 23:17:20] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1762528603914_g_t1.pending to local service account
+[11/07/25 23:17:20] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1762528603914_g_t1.pending.pending_ready to local service account
+[11/07/25 23:17:20] info     task (0) 'collecting graphic info' completed
+[11/07/25 23:17:20] info     ================= dialog stopped =================
+[11/18/25 15:27:58] info     ================= dialog started =================
+[11/18/25 15:27:58] info     C:\Program Files\Autodesk\Autodesk CER\dialog\cer_dialog.exe, 7.1.2.220 (dialog_lib 7.1.9+20250520.6d322d90.883)
+[11/18/25 15:27:58] info     file: C:\Users\isaia\AppData\Local\Temp\cer_dialog.1763450877840.options deleted
+[11/18/25 15:27:58] info     Matches { args: {"option-file": ArgData { value: String("C:\\Users\\isaia\\AppData\\Local\\Temp\\cer_dialog.1763450877840.options"), occurrences: 1 }}, subcommand: None }
+[11/18/25 15:27:58] info     no icon is loaded
+[11/18/25 15:27:58] info     task (0) 'collecting graphic info' is started
+[11/18/25 15:27:58] info     collecting graphic info
+[11/18/25 15:27:58] info     generating graphic data file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1763450877840\graphic-data-t1.pb
+[11/18/25 15:27:58] info     begin to get D3D info
+[11/18/25 15:27:58] info     task (1) 'copying report extra files' is started
+[11/18/25 15:27:58] info     copying report extra files
+[11/18/25 15:27:58] info     waiting user consent for sending report extra files
+[11/18/25 15:27:58] info     main window is ready
+[11/18/25 15:27:58] info     app data folder: C:\Users\isaia\AppData\Local\Autodesk\CER
+[11/18/25 15:27:58] info     end getting D3D info
+[11/18/25 15:27:58] info     begin to get driver info
+[11/18/25 15:27:58] info     end getting driver info
+[11/18/25 15:27:58] info     begin to get DxDiag info
+[11/18/25 15:28:12] info     end getting DxDiag info
+[11/18/25 15:28:12] info     generated graphic data file
+[11/18/25 15:28:12] info     granted full control access of file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1763450877840\graphic-data-t1.pb to local service account
+[11/18/25 15:28:12] info     autosend is enabled, sending graphic info
+[11/18/25 15:28:12] info     service data folder: C:\ProgramData\Autodesk\CER
+[11/18/25 15:28:12] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1763450877840_g_t1.pending to local service account
+[11/18/25 15:28:12] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1763450877840_g_t1.pending.pending_ready to local service account
+[11/18/25 15:28:12] info     task (0) 'collecting graphic info' completed
+[11/18/25 15:28:44] info     output_usage_analytics_to_folder
+[11/18/25 15:28:44] info     granted full control access of file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1763450877840\dialog_20251118072844.analytics to local service account
+[11/18/25 15:28:44] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1763450877840_a_t1.pending to local service account
+[11/18/25 15:28:44] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1763450877840_a_t1.pending.pending_ready to local service account
+[11/18/25 15:28:44] info     channel is closed, stop waiting for user consent
+[11/18/25 15:28:44] info     continue with user consent false
+[11/18/25 15:28:44] info     user consent not granted, skip sending report extra files
+[11/18/25 15:28:44] info     task (1) 'copying report extra files' completed
+[11/18/25 15:28:44] info     ================= dialog stopped =================

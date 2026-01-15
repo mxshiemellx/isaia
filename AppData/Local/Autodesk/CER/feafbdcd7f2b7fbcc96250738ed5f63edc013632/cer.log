@@ -1,0 +1,485 @@
+[10/23/25 09:25:01] info     ================= cer started =================
+[10/23/25 09:25:01] info     C:\Users\isaia\AppData\Local\Temp\odis_download_dest\3673885904106587689\Setup\CER\cer.dll, 7.1.9+20250520.6d322d90.883
+[10/23/25 09:25:01] info     Setting key SP/SDK_VERSION, value 7.1.9+20250520.6d322d90.883 (maxCount 1)
+[10/23/25 09:25:01] info     Setting key SP/PRODUCT_NAME_HASH, value feafbdcd7f2b7fbcc96250738ed5f63edc013632 (maxCount 1)
+[10/23/25 09:25:01] info     Setting key SP/RUNTIME_ARCH, value 1 (maxCount 1)
+[10/23/25 09:25:01] info     Set senddmp exe path to C:\Users\isaia\AppData\Local\Temp\odis_download_dest\3673885904106587689\Setup\CER\CER\senddmp.exe
+[10/23/25 09:25:01] info     The cer_service exe C:\Users\isaia\AppData\Local\Temp\odis_download_dest\3673885904106587689\Setup\CER\CER\service\cer_service.exe is in sandbox folder C:\Users\isaia\AppData\Local\Temp\odis_download_dest\3673885904106587689\Setup\CER\CER\
+[10/23/25 09:25:01] info     Write sandbox senddmp location "C:\Users\isaia\AppData\Local\Temp\odis_download_dest\3673885904106587689\Setup\CER\CER\senddmp.exe" to C:\Users\isaia\AppData\Local\Autodesk\CER\cache\sandbox_senddmp.location
+[10/23/25 09:25:01] info     Set upi exe path to C:\Users\isaia\AppData\Local\Temp\odis_download_dest\3673885904106587689\Setup\CER\CER\upi.exe
+[10/23/25 09:25:01] info     launching C:\Users\isaia\AppData\Local\Temp\odis_download_dest\3673885904106587689\Setup\CER\CER\upi.exe --cmd=get-device-id C:\Users\isaia\AppData\Local\Temp\upi_deviceid2
+[10/23/25 09:25:01] info     Set deviceID2 to CC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928
+[10/23/25 09:25:01] info     Setting key SP/DEVICEID2, value CC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928 (maxCount 1)
+[10/23/25 09:25:01] info     Setting key SP/UUID, value feafbdcd7f2b7fbcc96250738ed5f63edc013632CC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928 (maxCount 1)
+[10/23/25 09:25:01] info     Setting key SP/THEME_TYPE, value Dark (maxCount 1)
+[10/23/25 09:25:01] info     launching C:\Users\isaia\AppData\Local\Temp\odis_download_dest\3673885904106587689\Setup\CER\CER\upi.exe C:\Users\isaia\AppData\Local\Temp\odis_download_dest\3673885904106587689\Setup\CER\upiconfig.xml C:\Users\isaia\AppData\Local\Temp\upi_info.xml
+[10/23/25 09:25:01] info     Setting key SP/UPI_PRODUCT, value AUTODESKINSTALLSERVICE (maxCount 1)
+[10/23/25 09:25:01] info     Setting key SP/UPI_RELEASE, value 1.0 (maxCount 1)
+[10/23/25 09:25:01] info     Setting key SP/UPI_MASTER, value AUTODESKINSTALLSERVICE_X64 (maxCount 1)
+[10/23/25 09:25:01] info     Setting key SP/UPI_BUILD, value 2.18.0.111 (maxCount 1)
+[10/23/25 09:25:01] info     Setting key SP/UPI_FULL_XML, value <?xml version="1.0"?><upipackage><upivalue version="2.18.0.111" type="product" requestingapp="true"><level name="productline" id="AUTODESKINSTALLSERVICE"><level name="release" id="1.0"><level name="master" id="AUTODESKINSTALLSERVICE_X64"><level name="build" id="2.18.0.111"/></level></level></level></upivalue>
+<upi_error>Error accessing UPI repository in the 64-bits registry</upi_error></upipackage> (maxCount 1)
+[10/23/25 09:25:01] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:25:11] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:25:21] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:25:31] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:25:41] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:25:51] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:26:01] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:26:11] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:26:21] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:26:31] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:26:41] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:26:51] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:27:01] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:27:11] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:27:21] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:27:31] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:27:41] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:27:51] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:28:01] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:28:11] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:28:21] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:28:31] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:28:41] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:28:51] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:29:01] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:29:11] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:29:21] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:29:31] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:29:41] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:29:51] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:30:01] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:30:11] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:30:21] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:30:31] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:30:41] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:30:51] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:31:01] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:31:11] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:31:21] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:31:31] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:31:41] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:31:51] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:32:01] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:32:11] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:32:21] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:32:31] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:32:41] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:32:51] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:33:01] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:33:11] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:33:21] debug    Receiver ping: {
+    "code": 31,
+    "reason": "failed to read service port from file C:\\ProgramData\\Autodesk\\CER\\cer_service.port [Code 31]"
+}
+[10/23/25 09:33:31] debug    Receiver ping: pong
+[10/23/25 09:33:41] debug    Receiver ping: pong
+[10/23/25 09:33:51] debug    Receiver ping: pong
+[10/23/25 09:34:01] debug    Receiver ping: pong
+[10/23/25 09:34:11] debug    Receiver ping: pong
+[10/23/25 09:34:21] debug    Receiver ping: pong
+[10/23/25 09:34:31] debug    Receiver ping: pong
+[10/23/25 09:34:41] debug    Receiver ping: pong
+[10/23/25 09:34:52] debug    Receiver ping: pong
+[10/23/25 09:35:02] debug    Receiver ping: pong
+[10/23/25 09:35:12] debug    Receiver ping: pong
+[10/23/25 09:35:22] debug    Receiver ping: pong
+[10/23/25 09:35:32] debug    Receiver ping: pong
+[10/23/25 09:35:42] debug    Receiver ping: pong
+[10/23/25 09:35:52] debug    Receiver ping: pong
+[10/23/25 09:36:02] debug    Receiver ping: pong
+[10/23/25 09:36:12] debug    Receiver ping: pong
+[10/23/25 09:36:22] debug    Receiver ping: pong
+[10/23/25 09:36:32] debug    Receiver ping: pong
+[10/23/25 09:36:42] debug    Receiver ping: pong
+[10/23/25 09:36:52] debug    Receiver ping: pong
+[10/23/25 09:37:02] debug    Receiver ping: pong
+[10/23/25 09:37:12] debug    Receiver ping: pong
+[10/23/25 09:37:22] debug    Receiver ping: pong
+[10/23/25 09:37:32] debug    Receiver ping: pong
+[10/23/25 09:37:42] debug    Receiver ping: pong
+[10/23/25 09:37:52] debug    Receiver ping: pong
+[10/23/25 09:38:02] debug    Receiver ping: pong
+[10/23/25 09:38:12] debug    Receiver ping: pong
+[10/23/25 09:38:22] debug    Receiver ping: pong
+[10/23/25 09:38:32] debug    Receiver ping: pong
+[10/23/25 09:38:42] debug    Receiver ping: pong
+[10/23/25 09:38:52] debug    Receiver ping: pong
+[10/23/25 09:39:02] debug    Receiver ping: pong
+[10/23/25 09:39:12] debug    Receiver ping: pong
+[10/23/25 09:39:22] debug    Receiver ping: pong
+[10/23/25 09:39:32] debug    Receiver ping: pong
+[10/23/25 09:39:42] debug    Receiver ping: pong
+[10/23/25 09:39:52] debug    Receiver ping: pong
+[10/23/25 09:40:02] debug    Receiver ping: pong
+[10/23/25 09:40:12] debug    Receiver ping: pong
+[10/23/25 09:40:22] debug    Receiver ping: pong
+[10/23/25 09:40:32] debug    Receiver ping: pong
+[10/23/25 09:40:42] debug    Receiver ping: pong
+[10/23/25 09:40:52] debug    Receiver ping: pong
+[10/23/25 09:41:02] debug    Receiver ping: pong
+[10/23/25 09:41:12] debug    Receiver ping: pong
+[10/23/25 09:41:22] debug    Receiver ping: pong
+[10/23/25 09:41:32] debug    Receiver ping: pong
+[10/23/25 09:41:42] debug    Receiver ping: pong
+[10/23/25 09:41:52] debug    Receiver ping: pong
+[10/23/25 09:42:02] debug    Receiver ping: pong
+[10/23/25 09:42:12] debug    Receiver ping: pong
+[10/23/25 09:42:22] debug    Receiver ping: pong
+[10/23/25 09:42:32] debug    Receiver ping: pong
+[10/23/25 09:42:43] debug    Receiver ping: pong
+[10/23/25 09:42:53] debug    Receiver ping: pong
+[10/23/25 09:43:03] debug    Receiver ping: pong
+[10/23/25 09:43:13] debug    Receiver ping: pong
+[10/23/25 09:43:23] debug    Receiver ping: pong
+[10/23/25 09:43:33] debug    Receiver ping: pong
+[10/23/25 09:43:43] debug    Receiver ping: pong
+[10/23/25 09:43:53] debug    Receiver ping: pong
+[10/23/25 09:44:03] debug    Receiver ping: pong
+[10/23/25 09:44:13] debug    Receiver ping: pong
+[10/23/25 09:44:23] debug    Receiver ping: pong
+[10/23/25 09:44:33] debug    Receiver ping: pong
+[10/23/25 09:44:43] debug    Receiver ping: pong
+[10/23/25 09:44:53] debug    Receiver ping: pong
+[10/23/25 09:45:03] debug    Receiver ping: pong
+[10/23/25 09:45:13] debug    Receiver ping: pong
+[10/23/25 09:45:23] debug    Receiver ping: pong
+[10/23/25 09:45:33] debug    Receiver ping: pong
+[10/23/25 09:45:43] debug    Receiver ping: pong
+[10/23/25 09:45:53] debug    Receiver ping: pong
+[10/23/25 09:46:03] debug    Receiver ping: pong
+[10/23/25 09:46:13] debug    Receiver ping: pong
+[10/23/25 09:46:23] debug    Receiver ping: pong
+[10/23/25 09:46:33] debug    Receiver ping: pong
+[10/23/25 09:46:43] debug    Receiver ping: pong
+[10/23/25 09:46:53] debug    Receiver ping: pong
+[10/23/25 09:47:03] debug    Receiver ping: pong
+[10/23/25 09:47:13] debug    Receiver ping: pong
+[10/23/25 09:47:23] debug    Receiver ping: pong
+[10/23/25 09:47:33] debug    Receiver ping: pong
+[10/23/25 09:47:43] debug    Receiver ping: pong
+[10/23/25 09:47:53] debug    Receiver ping: pong
+[10/23/25 09:48:03] debug    Receiver ping: pong
+[10/23/25 09:48:13] debug    Receiver ping: pong
+[10/23/25 09:48:23] debug    Receiver ping: pong
+[10/23/25 09:48:33] debug    Receiver ping: pong
+[10/23/25 09:48:43] debug    Receiver ping: pong
+[10/23/25 09:48:53] debug    Receiver ping: pong
+[10/23/25 09:49:03] debug    Receiver ping: pong
+[10/23/25 09:49:13] debug    Receiver ping: pong
+[10/23/25 09:49:23] debug    Receiver ping: pong
+[10/23/25 09:49:33] debug    Receiver ping: pong
+[10/23/25 09:49:43] debug    Receiver ping: pong
+[10/23/25 09:49:53] debug    Receiver ping: pong
+[10/23/25 09:50:03] debug    Receiver ping: pong
+[10/23/25 09:50:13] debug    Receiver ping: pong
+[10/23/25 09:50:23] debug    Receiver ping: pong
+[10/23/25 09:50:33] debug    Receiver ping: pong
+[10/23/25 09:50:43] debug    Receiver ping: pong
+[10/23/25 09:50:53] debug    Receiver ping: pong
+[10/23/25 09:51:03] debug    Receiver ping: pong
+[10/23/25 09:51:13] debug    Receiver ping: pong
+[10/23/25 09:51:23] debug    Receiver ping: pong
+[10/23/25 09:51:33] debug    Receiver ping: pong
+[10/23/25 09:51:44] debug    Receiver ping: pong
+[10/23/25 09:51:54] debug    Receiver ping: pong
+[10/23/25 09:52:04] debug    Receiver ping: pong
+[10/23/25 09:52:14] debug    Receiver ping: pong
+[10/23/25 09:52:24] debug    Receiver ping: pong
+[10/23/25 09:52:34] debug    Receiver ping: pong
+[10/23/25 09:52:44] debug    Receiver ping: pong
+[10/23/25 09:52:54] debug    Receiver ping: pong
+[10/23/25 09:53:04] debug    Receiver ping: pong
+[10/23/25 09:53:14] debug    Receiver ping: pong
+[10/23/25 09:53:24] debug    Receiver ping: pong
+[10/23/25 09:53:34] debug    Receiver ping: pong
+[10/23/25 09:53:44] debug    Receiver ping: pong
+[10/23/25 09:53:54] debug    Receiver ping: pong
+[10/23/25 09:54:04] debug    Receiver ping: pong
+[10/23/25 09:56:17] debug    Receiver ping: pong
+[10/23/25 09:56:27] debug    Receiver ping: pong
+[10/23/25 09:56:37] debug    Receiver ping: pong
+[10/23/25 09:56:47] debug    Receiver ping: pong
+[10/23/25 09:56:57] debug    Receiver ping: pong
+[10/23/25 09:57:07] debug    Receiver ping: pong
+[10/23/25 09:57:17] debug    Receiver ping: pong
+[10/23/25 09:57:27] debug    Receiver ping: pong
+[10/23/25 09:57:37] debug    Receiver ping: pong
+[10/23/25 09:57:47] debug    Receiver ping: pong
+[10/23/25 09:57:57] debug    Receiver ping: pong
+[10/23/25 09:58:07] debug    Receiver ping: pong
+[10/23/25 09:58:17] debug    Receiver ping: pong
+[10/23/25 09:58:27] debug    Receiver ping: pong
+[10/23/25 09:58:37] debug    Receiver ping: pong
+[10/23/25 09:58:47] debug    Receiver ping: pong
+[10/23/25 09:58:57] debug    Receiver ping: pong
+[10/23/25 09:59:07] debug    Receiver ping: pong
+[10/23/25 09:59:56] debug    Receiver ping: pong
+[10/23/25 10:00:06] debug    Receiver ping: pong
+[10/23/25 10:00:16] debug    Receiver ping: pong
+[10/23/25 10:00:26] debug    Receiver ping: pong
+[10/23/25 10:00:36] debug    Receiver ping: pong
+[10/23/25 10:00:46] debug    Receiver ping: pong
+[10/23/25 10:00:56] debug    Receiver ping: pong
+[10/23/25 10:01:06] debug    Receiver ping: pong
+[10/23/25 10:01:16] debug    Receiver ping: pong
+[10/23/25 10:01:26] debug    Receiver ping: pong
+[10/23/25 10:01:36] debug    Receiver ping: pong
+[10/23/25 10:01:46] debug    Receiver ping: pong
+[10/23/25 10:01:56] debug    Receiver ping: pong
+[10/23/25 10:02:06] debug    Receiver ping: pong
+[10/23/25 10:02:16] debug    Receiver ping: pong
+[10/23/25 10:02:26] debug    Receiver ping: pong
+[10/23/25 10:02:37] debug    Receiver ping: pong
+[10/23/25 10:02:47] debug    Receiver ping: pong
+[10/23/25 10:02:57] debug    Receiver ping: pong
+[10/23/25 10:03:07] debug    Receiver ping: pong
+[10/23/25 10:03:17] debug    Receiver ping: pong
+[10/23/25 10:03:27] debug    Receiver ping: pong
+[10/23/25 10:03:37] debug    Receiver ping: pong
+[10/23/25 10:03:47] debug    Receiver ping: pong
+[10/23/25 10:03:57] debug    Receiver ping: pong
+[10/23/25 10:04:07] debug    Receiver ping: pong
+[10/23/25 10:04:17] debug    Receiver ping: pong
+[10/23/25 10:04:27] debug    Receiver ping: pong
+[10/23/25 10:04:37] debug    Receiver ping: pong
+[10/23/25 10:04:47] debug    Receiver ping: pong
+[10/23/25 10:04:57] debug    Receiver ping: pong
+[10/23/25 10:05:07] debug    Receiver ping: pong
+[10/23/25 10:05:17] debug    Receiver ping: pong
+[10/23/25 10:05:27] debug    Receiver ping: pong
+[10/23/25 10:05:37] debug    Receiver ping: pong
+[10/23/25 10:05:47] debug    Receiver ping: pong
+[10/23/25 10:05:57] debug    Receiver ping: pong
+[10/23/25 10:06:07] debug    Receiver ping: pong
+[10/23/25 10:06:17] debug    Receiver ping: pong
+[10/23/25 10:06:27] debug    Receiver ping: pong
+[10/23/25 10:06:37] debug    Receiver ping: pong
+[10/23/25 10:06:47] debug    Receiver ping: pong
+[10/23/25 10:06:57] debug    Receiver ping: pong
+[10/23/25 10:07:07] debug    Receiver ping: pong
+[10/23/25 10:07:17] debug    Receiver ping: pong
+[10/23/25 10:07:27] debug    Receiver ping: pong
+[10/23/25 10:07:37] debug    Receiver ping: pong
+[10/23/25 10:07:47] debug    Receiver ping: pong
+[10/23/25 10:08:02] debug    Receiver ping: pong
+[10/23/25 10:08:12] debug    Receiver ping: pong
+[10/23/25 10:08:22] debug    Receiver ping: pong
+[10/23/25 10:08:32] debug    Receiver ping: pong
+[10/23/25 10:08:42] debug    Receiver ping: pong
+[10/23/25 10:08:52] debug    Receiver ping: pong
+[10/23/25 10:09:02] debug    Receiver ping: pong
+[10/23/25 10:09:12] debug    Receiver ping: pong
+[10/23/25 10:09:22] debug    Receiver ping: pong
+[10/23/25 10:09:32] debug    Receiver ping: pong
+[10/23/25 10:09:42] debug    Receiver ping: pong
+[10/23/25 10:09:52] debug    Receiver ping: pong
+[10/23/25 10:10:02] debug    Receiver ping: pong
+[10/23/25 10:10:12] debug    Receiver ping: pong
+[10/23/25 10:10:22] debug    Receiver ping: pong
+[10/23/25 10:10:32] debug    Receiver ping: pong
+[10/23/25 10:10:42] debug    Receiver ping: pong
+[10/23/25 10:10:52] debug    Receiver ping: pong
+[10/23/25 10:11:02] debug    Receiver ping: pong
+[10/23/25 10:11:12] debug    Receiver ping: pong
+[10/23/25 10:11:22] debug    Receiver ping: pong
+[10/23/25 10:11:32] debug    Receiver ping: pong
+[10/23/25 10:11:42] debug    Receiver ping: pong
+[10/23/25 10:11:52] debug    Receiver ping: pong
+[10/23/25 10:12:02] debug    Receiver ping: pong
+[10/23/25 10:12:12] debug    Receiver ping: pong
+[10/23/25 10:12:22] debug    Receiver ping: pong
+[10/23/25 10:12:32] debug    Receiver ping: pong
+[10/23/25 10:12:42] debug    Receiver ping: pong
+[10/23/25 10:12:53] debug    Receiver ping: pong
+[10/23/25 10:13:03] debug    Receiver ping: pong
+[10/23/25 10:13:13] debug    Receiver ping: pong
+[10/23/25 10:13:23] debug    Receiver ping: pong
+[10/23/25 10:13:33] debug    Receiver ping: pong
+[10/23/25 10:13:43] debug    Receiver ping: pong
+[10/23/25 10:13:53] debug    Receiver ping: pong
+[10/23/25 10:14:03] debug    Receiver ping: pong
+[10/23/25 10:14:13] debug    Receiver ping: pong
+[10/23/25 10:14:23] debug    Receiver ping: pong
+[10/23/25 10:14:33] debug    Receiver ping: pong
+[10/23/25 10:14:43] debug    Receiver ping: pong
+[10/23/25 10:14:53] debug    Receiver ping: pong
+[10/23/25 10:15:03] debug    Receiver ping: pong
+[10/23/25 10:15:13] debug    Receiver ping: pong
+[10/23/25 10:15:23] debug    Receiver ping: pong
+[10/23/25 10:15:33] debug    Receiver ping: pong
+[10/23/25 10:15:43] debug    Receiver ping: pong
+[10/23/25 10:15:53] debug    Receiver ping: pong
+[10/23/25 10:16:03] debug    Receiver ping: pong
+[10/23/25 10:16:13] debug    Receiver ping: pong
+[10/23/25 10:16:23] debug    Receiver ping: pong
+[10/23/25 10:16:33] debug    Receiver ping: pong
+[10/23/25 10:16:43] debug    Receiver ping: pong
+[10/23/25 10:16:53] debug    Receiver ping: pong
+[10/23/25 10:17:03] debug    Receiver ping: pong
+[10/23/25 10:17:13] debug    Receiver ping: pong
+[10/23/25 10:17:23] debug    Receiver ping: pong
+[10/23/25 10:17:33] debug    Receiver ping: pong
+[10/23/25 10:17:43] debug    Receiver ping: pong
+[10/23/25 10:17:53] debug    Receiver ping: pong
+[10/23/25 10:18:03] debug    Receiver ping: pong
+[10/23/25 10:18:13] debug    Receiver ping: pong
+[10/23/25 10:18:23] debug    Receiver ping: pong
+[10/23/25 10:18:33] debug    Receiver ping: pong
+[10/23/25 10:18:43] debug    Receiver ping: pong
+[10/23/25 10:18:54] debug    Receiver ping: pong
+[10/23/25 10:19:04] debug    Receiver ping: pong
+[10/23/25 10:19:14] debug    Receiver ping: pong
+[10/23/25 10:19:24] debug    Receiver ping: pong
+[10/23/25 10:19:27] info     ================= cer stopped =================

@@ -1,0 +1,10 @@
+﻿2025-01-31 17:13:45.775 20624:00000001 (Unknown) INFO: Finding closest locale match to en-SG
+2025-01-31 17:13:45.776 20624:00000001 (BlueStacksInstaller) INFO: Match found by ISO language name: en-US
+2025-01-31 17:13:46.292 20624:00000001 (BlueStacksInstaller) INFO: UserCountry resp: {"country": "SG", "latlong": "1.281187,103.850340"}
+2025-01-31 17:13:46.306 20624:00000001 (BlueStacksInstaller) INFO: Using cloud host: https://cloud.bluestacks.com
+2025-01-31 17:13:46.307 20624:00000001 (BlueStacksInstaller) INFO: Using Nowgg cloud host: https://wallet.now.gg
+2025-01-31 17:13:50.098 18056:00000001 (Unknown) INFO: Finding closest locale match to en-SG
+2025-01-31 17:13:50.099 18056:00000001 (BlueStacksInstaller) INFO: Match found by ISO language name: en-US
+2025-01-31 17:13:50.485 18056:00000001 (BlueStacksInstaller) INFO: UserCountry resp: {"country": "SG", "latlong": "1.281187,103.850340"}
+2025-01-31 17:13:50.501 18056:00000001 (BlueStacksInstaller) INFO: Using cloud host: https://cloud.bluestacks.com
+2025-01-31 17:13:50.501 18056:00000001 (BlueStacksInstaller) INFO: Using Nowgg cloud host: https://wallet.now.gg

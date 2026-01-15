@@ -1,0 +1,214 @@
+Log started 10/23/2025 at 10:34:33
+Preferred installation mode : unattended
+Trying to init installer in mode unattended
+Mode unattended successfully initialized
+adskPrintConfigParameters build_mode: Release
+adskPrintConfigParameters platform: x64
+adskPrintConfigParameters prefix: 
+adskPrintConfigParameters extractFiles: 0
+adskPrintConfigParameters autoKill: 1
+adskPrintConfigParameters UPI2: {164A8C21-443A-34B6-B655-25A72C82498B}
+adskPrintConfigParameters base_install_dir #2: 
+adskPrintConfigParameters installdir: 
+adskSetInstallerPath install base_install_dir: C:\Program Files\Autodesk\AdskIdentityManager
+adskSetInstallerPath installdir: C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5
+adskSetInstallerPath project.windowsSoftwareRegistryPrefix: 
+Setting variable tmp_directory_list from cmd /c dir /AD /B "C:\Program Files\Autodesk\AdskIdentityManager"
+Script exit code: 1
+
+Script output:
+ 
+
+Script stderr:
+ File Not Found
+
+Error running cmd /c dir /AD /B "C:\Program Files\Autodesk\AdskIdentityManager": File Not Found
+Top Installed version 0.0.0.0
+Setting variable tmp_directory_list from cmd /c dir /AD /B "C:\Program Files\Autodesk\AdskIdentityManager"
+Script exit code: 1
+
+Script output:
+ 
+
+Script stderr:
+ File Not Found
+
+Error running cmd /c dir /AD /B "C:\Program Files\Autodesk\AdskIdentityManager": File Not Found
+Top Installed version 0.0.0.0
+Old version 0.0.0.0
+Preparing to Install
+Preparing to Install
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5
+Unpacking files
+Directory already exists: C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5
+Unpacking files
+Directory already exists: C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\CER
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\CER\dialog
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\CER\service
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\font
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\image
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\style
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\scripts
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\tests
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\cs-CZ
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\de-DE
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\en-GB
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\en-US
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\es-ES
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\fr-FR
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\hu-HU
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\it-IT
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\ja-JP
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\ko-KR
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\pl-PL
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\pt-BR
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\pt-PT
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\ru-RU
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\zh-CN
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\zh-TW
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\SSOPlugin
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\SSOPlugin\Current
+Creating directory C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\SSOPlugin\Current(WoW64)
+Unpacking files
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\AdIDSDKLog.dll
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\AdskProxyManager.dll
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\WebView2Loader.dll
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\font\Artifakt Element Bold.woff
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\font\Artifakt Element Regular.woff
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\font\Artifakt Element Semi Bold.woff
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\scripts\qrcode.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\SSOPlugin\Current\AdIDSDKLog.dll
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\SSOPlugin\Current(WoW64)\AdIDSDKLog.dll
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\AdskIdentityManager.ico
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\sign_in.html
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang\cs-CZ.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang\de-DE.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang\en-US.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang\es-ES.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang\fr-FR.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang\hu-HU.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang\it-IT.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang\ja-JP.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang\ko-KR.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\style\common.css
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\style\connecting.css
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\style\connection-error.css
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\style\login-warning.css
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\style\sign-in-browser.css
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\style\sign-in-device-error.css
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\style\sign-in-device-get-code.css
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\style\sign-in-device.css
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\style\sign-in-error.css
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\scripts\connecting-container.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\scripts\connection-error-container.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\AdskIdentityManager.config
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\AdskIdentityManagerInstall.config
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\IDSDKVersionCompatibility.config
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\SSOClient.config
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\environment_commercial.bat
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\environment_federal_us.bat
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang\nl-NL.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang\pl-PL.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang\pt-BR.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang\pt-PT.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang\ru-RU.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\scripts\language.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\scripts\login-warning-container.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\scripts\sign-in-browser-container.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\scripts\sign-in-browser-error-container.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\scripts\sign-in-device-container.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\scripts\sign-in-device-error-container.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\scripts\sign-in-device-get-code-container.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\image\alert.svg
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\image\arrow-right.svg
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\image\back.svg
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\image\close.svg
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\image\error.svg
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\image\icon.svg
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\image\logo.svg
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\image\one.svg
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\image\three.svg
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\image\two.svg
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang\zh-CN.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\lang\zh-TW.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\scripts\utility.js
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\cs-CZ\identity_manager.xml
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\de-DE\identity_manager.xml
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\en-GB\identity_manager.xml
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\en-US\identity_manager.xml
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\es-ES\identity_manager.xml
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\fr-FR\identity_manager.xml
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\hu-HU\identity_manager.xml
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\it-IT\identity_manager.xml
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\ja-JP\identity_manager.xml
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\ko-KR\identity_manager.xml
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\pl-PL\identity_manager.xml
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\pt-BR\identity_manager.xml
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\pt-PT\identity_manager.xml
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\ru-RU\identity_manager.xml
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\zh-CN\identity_manager.xml
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\ODISSetup\x64\AdskIdentityManager\locale\zh-TW\identity_manager.xml
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\IdServices.logconfig
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\AdskIdentityManager.upiconfig
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\AdpSDKWrapper.dll
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\AdskIdentityManager.exe
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\AdSSOServices.dll
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\cer.dll
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\IdServicesCore.dll
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\log4cplusU_Ad_2.dll
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\sqlite3.dll
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\CER\senddmp.exe
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\CER\UPI.dll
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\CER\upi.exe
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\CER\dialog\cer_dialog.exe
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\CER\dialog\dialog_lib.dll
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\CER\service\cer_rawdataviewer.exe
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\CER\service\cer_service.exe
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\html\assets\image\background.png
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\SSOPlugin\Current\IdSDKPlugin.dll
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\SSOPlugin\Current\log4cplusU_Ad_2.dll
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\SSOPlugin\Current(WoW64)\IdSDKPlugin.dll
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\SSOPlugin\Current(WoW64)\log4cplusU_Ad_2.dll
+Directory already exists: C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5
+Unpacking files
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\IdIPCServer.dll
+Directory already exists: C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5
+Unpacking files
+Unpacking C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5\custom_uninstall.exe
+Setting variable install_guid from cmd /c powershell -Command [guid]::NewGuid().ToString(); [Environment]::Exit($LASTEXITCODE)
+Script exit code: 0
+
+Script output:
+ b0aae0fb-8c5a-4c9b-992c-44eb767ae257
+
+Script stderr:
+ 
+
+Create link to installer version folder
+Executing cmd  /c mklink /D "C:\Program Files\Autodesk\AdskIdentityManager\Current" "C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5"
+Script exit code: 0
+
+Script output:
+ symbolic link created for C:\Program Files\Autodesk\AdskIdentityManager\Current <<===>> C:\Program Files\Autodesk\AdskIdentityManager\1.15.3.5
+
+Script stderr:
+ 
+
+Creating Uninstaller
+Creating uninstaller 25%
+Creating uninstaller 50%
+Creating uninstaller 75%
+Creating uninstaller 100%
+Installation completed
+WebView2 already installed on the system.
+Log finished 10/23/2025 at 10:34:50
+Exiting with code 0

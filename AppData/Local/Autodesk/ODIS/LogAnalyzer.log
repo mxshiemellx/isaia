@@ -1,0 +1,36 @@
+2025-10-23T09:25:01.983 [Log Analyzer: 13912, single] [LogAnalyzer INFO] ======================== Start LogAnalyzer ========================
+2025-10-23T09:25:01.984 [Log Analyzer: 13912, single] [LogAnalyzer INFO] Version : 2.18.0.2
+2025-10-23T09:25:01.984 [Log Analyzer: 13912, single] [LogAnalyzer INFO] OS-Name : Windows
+2025-10-23T09:25:01.984 [Log Analyzer: 13912, single] [LogAnalyzer INFO] OS-Version : 10.0.26100
+2025-10-23T09:25:01.984 [Log Analyzer: 13912, single] [LogAnalyzer INFO] OS-Locale : en-SG
+2025-10-23T09:25:01.984 [Log Analyzer: 13912, single] [LogAnalyzer INFO] Running-Mode : admin
+2025-10-23T09:25:01.985 [Log Analyzer: 13912, single] [LogAnalyzer INFO] Build-Mode : Release
+2025-10-23T09:25:01.985 [Log Analyzer: 13912, single] [LogAnalyzer INFO] ==================================================================
+2025-10-23T09:25:01.986 [Log Analyzer: 13912, single] [LogAnalyzer DEBUG] [ Autodesk::LogAnalyzerClient::Initialize ]   Autodesk::LogAnalyzerClient::Initialize 
+2025-10-23T09:25:01.986 [Log Analyzer: 13912, single] [LogAnalyzer DEBUG] [ Autodesk::LogAnalyzerClient::Initialize ]   connecting to IPC channel... 
+2025-10-23T09:25:01.987 [Log Analyzer: 13912, single] [LogAnalyzer DEBUG] [ Autodesk::LogAnalyzerClient::Connected ]   Autodesk::LogAnalyzerClient::Connected 
+2025-10-23T09:25:01.988 [Log Analyzer: 13912, single] [LogAnalyzer DEBUG] [ Autodesk::LogAnalyzerClient::WaitForConnection ]   waiting for connection... 
+2025-10-23T10:19:25.236 [Log Analyzer: 13912, single] [LogAnalyzer DEBUG] [ Autodesk::LogAnalyzerClient::NewMessageAvailable ]   NewMessageAvailable: {"command":"EXIT_REQUEST","request":{"eventSource":7,"eventTarget":5},"source":"DDA_CORE","target":"DDA_LA","version":"DDA_V1"} 
+2025-10-23T10:19:25.245 [Log Analyzer: 13912, single] [LogAnalyzer INFO] [ Autodesk::LogAnalyzerClient::HandleIPCMessage ]   Exit command received. Stop LogAnalyzer 
+2025-10-23T10:19:25.245 [Log Analyzer: 13912, single] [LogAnalyzer DEBUG] [ Autodesk::LogAnalyzerClient::BreakConnection ]   Autodesk::LogAnalyzerClient::BreakConnection 
+2025-10-23T10:19:25.246 [Log Analyzer: 13912, single] [LogAnalyzer DEBUG] [ Autodesk::LogAnalyzerClient::BreakConnection ]   destroying IPC channel... 
+2025-10-23T10:19:25.246 [Log Analyzer: 13912, single] [LogAnalyzer INFO] [ Autodesk::LogAnalyzerClient::WaitForConnection ]   Finish waiting for connection... 
+2025-10-23T10:19:25.246 [Log Analyzer: 13912, single] [LogAnalyzer INFO] [ main ]   Log Analyzer exited 
+2025-10-23T10:20:35.341 [Log Analyzer: 22204, single] [LogAnalyzer INFO] ======================== Start LogAnalyzer ========================
+2025-10-23T10:20:35.343 [Log Analyzer: 22204, single] [LogAnalyzer INFO] Version : 2.18.0.2
+2025-10-23T10:20:35.343 [Log Analyzer: 22204, single] [LogAnalyzer INFO] OS-Name : Windows
+2025-10-23T10:20:35.343 [Log Analyzer: 22204, single] [LogAnalyzer INFO] OS-Version : 10.0.26100
+2025-10-23T10:20:35.343 [Log Analyzer: 22204, single] [LogAnalyzer INFO] OS-Locale : en-SG
+2025-10-23T10:20:35.343 [Log Analyzer: 22204, single] [LogAnalyzer INFO] Running-Mode : admin
+2025-10-23T10:20:35.343 [Log Analyzer: 22204, single] [LogAnalyzer INFO] Build-Mode : Release
+2025-10-23T10:20:35.344 [Log Analyzer: 22204, single] [LogAnalyzer INFO] ==================================================================
+2025-10-23T10:20:35.344 [Log Analyzer: 22204, single] [LogAnalyzer DEBUG] [ Autodesk::LogAnalyzerClient::Initialize ]   Autodesk::LogAnalyzerClient::Initialize 
+2025-10-23T10:20:35.344 [Log Analyzer: 22204, single] [LogAnalyzer DEBUG] [ Autodesk::LogAnalyzerClient::Initialize ]   connecting to IPC channel... 
+2025-10-23T10:20:35.346 [Log Analyzer: 22204, single] [LogAnalyzer DEBUG] [ Autodesk::LogAnalyzerClient::Connected ]   Autodesk::LogAnalyzerClient::Connected 
+2025-10-23T10:20:35.346 [Log Analyzer: 22204, single] [LogAnalyzer DEBUG] [ Autodesk::LogAnalyzerClient::WaitForConnection ]   waiting for connection... 
+2025-10-23T10:23:09.939 [Log Analyzer: 22204, single] [LogAnalyzer DEBUG] [ Autodesk::LogAnalyzerClient::NewMessageAvailable ]   NewMessageAvailable: {"command":"EXIT_REQUEST","request":{"eventSource":7,"eventTarget":5},"source":"DDA_CORE","target":"DDA_LA","version":"DDA_V1"} 
+2025-10-23T10:23:09.941 [Log Analyzer: 22204, single] [LogAnalyzer INFO] [ Autodesk::LogAnalyzerClient::HandleIPCMessage ]   Exit command received. Stop LogAnalyzer 
+2025-10-23T10:23:09.941 [Log Analyzer: 22204, single] [LogAnalyzer DEBUG] [ Autodesk::LogAnalyzerClient::BreakConnection ]   Autodesk::LogAnalyzerClient::BreakConnection 
+2025-10-23T10:23:09.941 [Log Analyzer: 22204, single] [LogAnalyzer DEBUG] [ Autodesk::LogAnalyzerClient::BreakConnection ]   destroying IPC channel... 
+2025-10-23T10:23:09.941 [Log Analyzer: 22204, single] [LogAnalyzer INFO] [ Autodesk::LogAnalyzerClient::WaitForConnection ]   Finish waiting for connection... 
+2025-10-23T10:23:09.942 [Log Analyzer: 22204, single] [LogAnalyzer INFO] [ main ]   Log Analyzer exited 

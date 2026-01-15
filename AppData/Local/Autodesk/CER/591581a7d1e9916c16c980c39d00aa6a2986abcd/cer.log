@@ -1,0 +1,39 @@
+[10/23/25 10:20:35] info     ================= cer started =================
+[10/23/25 10:20:35] info     C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\cer.dll, 7.1.9+20250520.6d322d90.883
+[10/23/25 10:20:35] info     Setting key SP/SDK_VERSION, value 7.1.9+20250520.6d322d90.883 (maxCount 1)
+[10/23/25 10:20:35] info     Setting key SP/PRODUCT_NAME_HASH, value 591581a7d1e9916c16c980c39d00aa6a2986abcd (maxCount 1)
+[10/23/25 10:20:35] info     Setting key SP/RUNTIME_ARCH, value 1 (maxCount 1)
+[10/23/25 10:20:35] info     Set senddmp exe path to C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\CER\senddmp.exe
+[10/23/25 10:20:35] info     The cer_service exe C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\CER\service\cer_service.exe is in sandbox folder C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\CER\
+[10/23/25 10:20:35] info     Write sandbox senddmp location "C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\CER\senddmp.exe" to C:\Users\isaia\AppData\Local\Autodesk\CER\cache\sandbox_senddmp.location
+[10/23/25 10:20:35] info     Set upi exe path to C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\CER\upi.exe
+[10/23/25 10:20:35] info     launching C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\CER\upi.exe --cmd=get-device-id C:\Users\isaia\AppData\Local\Temp\upi_deviceid2
+[10/23/25 10:20:35] info     Set deviceID2 to CC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928
+[10/23/25 10:20:35] info     Setting key SP/DEVICEID2, value CC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928 (maxCount 1)
+[10/23/25 10:20:35] info     Setting key SP/UUID, value 591581a7d1e9916c16c980c39d00aa6a2986abcdCC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928 (maxCount 1)
+[10/23/25 10:20:35] info     Setting key SP/THEME_TYPE, value Dark (maxCount 1)
+[10/23/25 10:20:35] info     launching C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\CER\upi.exe "C:\Program Files\Autodesk\AdODIS\V1\Setup\CER\upiconfig.xml" C:\Users\isaia\AppData\Local\Temp\upi_info.xml
+[10/23/25 10:20:35] info     Setting key SP/UPI_PRODUCT, value AUTODESKINSTALLSERVICE (maxCount 1)
+[10/23/25 10:20:35] info     Setting key SP/UPI_RELEASE, value 1.0 (maxCount 1)
+[10/23/25 10:20:35] info     Setting key SP/UPI_MASTER, value AUTODESKINSTALLSERVICE_X64 (maxCount 1)
+[10/23/25 10:20:35] info     Setting key SP/UPI_BUILD, value 2.18.0.111 (maxCount 1)
+[10/23/25 10:20:35] info     Setting key SP/UPI_FULL_XML, value <?xml version="1.0"?><upipackage><upivalue version="2.18.0.111" type="product" requestingapp="true"><level name="productline" id="AUTODESKINSTALLSERVICE"><level name="release" id="1.0"><level name="master" id="AUTODESKINSTALLSERVICE_X64"><level name="build" id="2.18.0.111"/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id="MAYA"><level name="release" id="2026"><level name="master" id="Win64"><level name="build" id="202507081222-4d6919b75c"/></level></level></level></upivalue>
+</upipackage> (maxCount 1)
+[10/23/25 10:20:35] debug    Receiver ping: pong
+[10/23/25 10:20:45] debug    Receiver ping: pong
+[10/23/25 10:20:55] debug    Receiver ping: pong
+[10/23/25 10:21:05] debug    Receiver ping: pong
+[10/23/25 10:21:15] debug    Receiver ping: pong
+[10/23/25 10:21:25] debug    Receiver ping: pong
+[10/23/25 10:21:35] debug    Receiver ping: pong
+[10/23/25 10:21:46] debug    Receiver ping: pong
+[10/23/25 10:21:56] debug    Receiver ping: pong
+[10/23/25 10:22:06] debug    Receiver ping: pong
+[10/23/25 10:22:16] debug    Receiver ping: pong
+[10/23/25 10:22:26] debug    Receiver ping: pong
+[10/23/25 10:22:36] debug    Receiver ping: pong
+[10/23/25 10:22:46] debug    Receiver ping: pong
+[10/23/25 10:22:56] debug    Receiver ping: pong
+[10/23/25 10:23:06] debug    Receiver ping: pong
+[10/23/25 10:23:10] info     ================= cer stopped =================

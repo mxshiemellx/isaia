@@ -1,0 +1,272 @@
+{
+    "Version": "0.0.1",
+    "UsedAPIsUI32": 755,
+    "Devices": [
+        {
+            "Name": "Intel(R) Iris(R) Xe Graphics",
+            "AdapterIndex": 1,
+            "DriverVersion": "32.0.101.5768",
+            "DriverVersionRaw": 9007199261365896,
+            "DriverInfo": {
+                "DriverDesc": "Intel(R) Iris(R) Xe Graphics",
+                "DeviceDesc": "Intel(R) Iris(R) Xe Graphics",
+                "DriverVersion": "32.0.101.5768",
+                "DriverInfSection": "iRPLPD_w10_DS",
+                "DeviceInstanceId": "PCI\\VEN_8086&DEV_A7A0&SUBSYS_3C8217AA&REV_04\\3&11583659&1&10",
+                "LocationInfo": {
+                    "domain": 0,
+                    "bus": 0,
+                    "device": 2,
+                    "function": 0
+                },
+                "DriverDate": 133662528000000000,
+                "DriverDateString": "2024-07-24",
+                "InstallDate": 133831686365340000,
+                "InstallDateString": "2025-02-04"
+            },
+            "Type": 2,
+            "DedicatedMemory": 134217728,
+            "SharedMemory": 8445685760,
+            "MemoryBandWidthMax": -1,
+            "FreqMaxMHz": 1500,
+            "FreqMinMHz": 100,
+            "dxgiDesc": {
+                "VendorID": 32902,
+                "DeviceID": 42912,
+                "SubSysID": 1015158698,
+                "Revision": 4,
+                "DedicatedVideoMemory": 134217728,
+                "DedicatedSystemMemory": 0,
+                "SharedSystemMemory": 8445685760,
+                "AdapterLuid": 77950,
+                "Flags": 0
+            },
+            "GenerationID": 37,
+            "DeviceIPVersion": 50380800,
+            "GenerationName": "Alder Lake P",
+            "GenerationAPI": 2,
+            "ComputeUnits": 96,
+            "ComputeUnitsSIMDWidth": 8,
+            "PackageTDP": 45,
+            "validAPIs": 115,
+            "UMA": 1,
+            "PCIAddress": {
+                "domain": 0,
+                "bus": 0,
+                "device": 2,
+                "function": 0
+            },
+            "PCIDeviceGen": -1,
+            "PCIDeviceWidth": -1,
+            "PCICurrentGen": -1,
+            "PCICurrentWidth": -1,
+            "MediaFreqMaxMHz": -1,
+            "MediaFreqMinMHz": -1,
+            "MemoryFreqMaxMHz": -1,
+            "MemoryFreqMinMHz": -1,
+            "VendorFlags": 0,
+            "IsHighPerformance": 0,
+            "IsMinimumPower": 0,
+            "IsDetachable": 0
+        },
+        {
+            "Name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+            "AdapterIndex": 0,
+            "DriverVersion": "32.0.15.5599",
+            "DriverVersionRaw": 9007199255729631,
+            "DriverInfo": {
+                "DriverDesc": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+                "DeviceDesc": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+                "DriverVersion": "32.0.15.5599",
+                "DriverInfSection": "Section350",
+                "DeviceInstanceId": "PCI\\VEN_10DE&DEV_25AC&SUBSYS_3C8217AA&REV_A1\\4&12A7B9A&0&0008",
+                "LocationInfo": {
+                    "domain": 0,
+                    "bus": 1,
+                    "device": 0,
+                    "function": 0
+                },
+                "DriverDate": 133616736000000000,
+                "DriverDateString": "2024-06-01",
+                "InstallDate": 133831686494020000,
+                "InstallDateString": "2025-02-04"
+            },
+            "Type": 2,
+            "DedicatedMemory": 6296698880,
+            "SharedMemory": 8445685760,
+            "MemoryBandWidthMax": -1,
+            "FreqMaxMHz": 2100,
+            "FreqMinMHz": -1,
+            "dxgiDesc": {
+                "VendorID": 4318,
+                "DeviceID": 9644,
+                "SubSysID": 1015158698,
+                "Revision": 161,
+                "DedicatedVideoMemory": 6296698880,
+                "DedicatedSystemMemory": 0,
+                "SharedSystemMemory": 8445685760,
+                "AdapterLuid": 79154,
+                "Flags": 0
+            },
+            "GenerationID": 7,
+            "DeviceIPVersion": 0,
+            "GenerationName": "Ampere",
+            "GenerationAPI": 128,
+            "ComputeUnits": 2560,
+            "ComputeUnitsSIMDWidth": -1,
+            "PackageTDP": 25,
+            "validAPIs": 225,
+            "UMA": 2,
+            "PCIAddress": {
+                "domain": 0,
+                "bus": 1,
+                "device": 0,
+                "function": 0
+            },
+            "PCIDeviceGen": -1,
+            "PCIDeviceWidth": -1,
+            "PCICurrentGen": 4,
+            "PCICurrentWidth": 8,
+            "MediaFreqMaxMHz": -1,
+            "MediaFreqMinMHz": -1,
+            "MemoryFreqMaxMHz": -1,
+            "MemoryFreqMinMHz": -1,
+            "VendorFlags": 0,
+            "cudaComputeCapability_Major": 8,
+            "cudaComputeCapability_Minor": 6,
+            "IsHighPerformance": 0,
+            "IsMinimumPower": 0,
+            "IsDetachable": 0
+        }
+    ],
+    "CPU": {
+        "Name": "13th Gen Intel(R) Core(TM) i7-13700H",
+        "VendorID": "GenuineIntel",
+        "Cores": 14,
+        "LogicalProcessors": 20,
+        "Hybrid": true,
+        "FeatureFlagsUI64": 532479,
+        "CPUID_1_EAX": 722594,
+        "cpuSets": {
+            "0": [],
+            "16": [],
+            "32": [
+                268,
+                269,
+                270,
+                271,
+                272,
+                273,
+                274,
+                275
+            ],
+            "48": [],
+            "64": [
+                256,
+                257,
+                258,
+                259,
+                260,
+                261,
+                262,
+                263,
+                264,
+                265,
+                266,
+                267
+            ],
+            "4294967295": [
+                256,
+                257,
+                258,
+                259,
+                260,
+                261,
+                262,
+                263,
+                264,
+                265,
+                266,
+                267,
+                268,
+                269,
+                270,
+                271,
+                272,
+                273,
+                274,
+                275
+            ]
+        },
+        "coreMasks": {
+            "-1": 1048575,
+            "0": 0,
+            "16": 0,
+            "32": 1044480,
+            "48": 0,
+            "64": 4095
+        }
+    },
+    "RuntimeVersionInfo": [
+        {
+            "Microsoft.AI.MachineLearning.dll": "1.23.0",
+            "productVersion": "1.23.0"
+        },
+        {
+            "DirectML.dll": "1.15.4",
+            "productVersion": "1.15.4+241025-1615.1.dml-1.15.fac7597"
+        },
+        {
+            "onnxruntime.dll": "1.23.0",
+            "productVersion": "1.23.0"
+        },
+        {
+            "OpenVino.dll": "2025.2.1",
+            "productVersion": "2025.2.1-19180-b76ccb46ae6-epalmer/2025_2_patch_mem_weights"
+        },
+        {
+            "onnxruntime_providers_shared.dll": "1.23.0",
+            "productVersion": "1.23.0"
+        },
+        {
+            "onnxruntime_providers_openvino.dll": "1.23.0",
+            "productVersion": "1.23.0"
+        }
+    ],
+    "System": {
+        "Manufacturer": "LENOVO",
+        "Model": "82Y7",
+        "NumberOfLogicalProcessors": 20,
+        "NumberOfProcessors": 1,
+        "TotalPhysicalMemory": 16891371520,
+        "OS": {
+            "BuildNumber": "26200",
+            "Caption": "Microsoft Windows 11 Home",
+            "CodeSet": "1252",
+            "CountryCode": "1",
+            "Name": "Microsoft Windows 11 Home|C:\\WINDOWS|\\Device\\Harddisk0\\Partition3",
+            "LastBootUpDate": "2026-01-14",
+            "LocalDate": "2026-01-14"
+        },
+        "BIOS": {
+            "Name": "LWCN22WW",
+            "Manufacturer": "LENOVO",
+            "Version": "LENOVO - 1",
+            "ReleaseDate": "2023-03-07"
+        },
+        "m_mapMemSize": [
+            {
+                "SpeedMHz": 5200,
+                "Capacity": 2147483648,
+                "Count": 8
+            }
+        ]
+    },
+    "Memory": {
+        "InstalledPhysicalMemory": 17179869184,
+        "TotalPhysicalMemory": 16891371520,
+        "AvailablePhysicalMemoryAtInit": 1560895488,
+        "PageSize": 4096
+    },
+    "XPUInfoInitSecs": 13.630215999999999
+}

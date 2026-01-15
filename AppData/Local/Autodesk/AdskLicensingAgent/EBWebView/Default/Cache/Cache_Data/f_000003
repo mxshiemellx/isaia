@@ -1,0 +1,1115 @@
+{
+   "@@locale": "en-US",
+   "title_service_unavailable": "System Maintenance",
+   "@title_service_unavailable": {
+      "description": "Other system error message title"
+   },
+   "msg_old_ie_version": "This Autodesk product requires Internet Explorer 11 or higher.",
+   "@msg_old_ie_version": {
+      "description": "Detected version of IE lower than 11"
+   },
+   "msg_old_ie_version_link": "https://www.autodesk.com/internet-explorer-requirement-eng",
+   "@msg_old_ie_version_link": {
+      "description": "Link to Autodesk.com page for IE requirements"
+   },
+   "msg_old_ie_version_linkTxt": "Learn more about this requirement.",
+   "@msg_old_ie_version_linkTxt": {
+      "description": "Text to link to Autodesk.com page for IE requirements"
+   },
+   "msg_service_unavailable": "Something has gone wrong on our end. We apologize for the inconvenience.",
+   "@msg_service_unavailable": {
+      "description": "IPM error message content"
+   },
+   "title_back_soon": "System Error Repair",
+   "@title_back_soon": {
+      "description": "back soon error message title"
+   },
+   "msg_prd_unavailable": "The application is currently unavailable. We apologize for the inconvenience.",
+   "@msg_prd_unavailable": {
+      "description": "back soon error message content"
+   },
+   "title_establish_connection": "Connect to the Internet",
+   "@title_establish_connection": {
+      "description": "product offline allowance expired message title"
+   },
+   "msg_establish_connection": "If you don’t connect before then, you’ll be denied access until you go online.",
+   "@msg_establish_connection": {
+      "description": "product offline allowance expired message content"
+   },
+   "title_already_have_license": "Already Have a License",
+   "@title_already_have_license": {
+      "description": "LGS WAMO screen"
+   },
+   "msg_connect_soon": "{NO_OF_DAYS, plural, one {You have {NO_OF_DAYS} day remaining to connect to the Internet} other {You have {NO_OF_DAYS} days remaining to connect to the Internet}}",
+   "@msg_connect_soon": {
+      "description": "Connect soon error message. Note: one, two, few, many and other are special keywords and remain in English.  Depending on language grammatical rules add the plural form(s) according to http://cldr.unicode.org/index/cldr-spec/plural-rules and update the translations. Plural syntax:  <keywords>  {<string to translate>} (make sure there is at least one space before and after the keyword)."
+   },
+   "msg_update_soon": "{NO_OF_DAYS, plural, one {You have {NO_OF_DAYS} day remaining to update this application} other {You have {NO_OF_DAYS} days remaining to update this application}}",
+   "@msg_update_soon": {
+      "description": "require update soon message. Note: one, two, few, many and other are special keywords and remain in English.  Depending on language grammatical rules add the plural form(s) according to http://cldr.unicode.org/index/cldr-spec/plural-rules and update the translations. Plural syntax:  <keywords>  {<string to translate>} (make sure there is at least one space before and after the keyword)."
+   },
+   "btn_offline_text": "Offline",
+   "@btn_offline_text": {
+      "description": "IPM button text shown in product for all users when offline"
+   },
+   "btn_model_trial_text": "{NO_OF_DAYS, plural, one {Trial ends in {NO_OF_DAYS} day} other {Trial ends in {NO_OF_DAYS} days}}",
+   "@btn_model_trial_text": {
+      "description": "Button text to be shown in IPM button text when license model is 'Trial'. E.g. Trial ends in 3 days. Note: one, two, few, many and other are special keywords and remain in English.  Depending on language grammatical rules add the plural form(s) according to http://cldr.unicode.org/index/cldr-spec/plural-rules and update the translations. Plural syntax:  <keywords>  {<string to translate>} (make sure there is at least one space before and after the keyword)."
+   },
+   "btn_model_rental_text": "{NO_OF_DAYS, plural, one {Subscription ends in {NO_OF_DAYS} day} other {Subscription ends in {NO_OF_DAYS} days}}",
+   "@btn_model_rental_text": {
+      "description": "Button text to be shown in IPM button text when license model is 'Rental'. E.g. Subscription ends in 3 days. Note: one, two, few, many and other are special keywords and remain in English.  Depending on language grammatical rules add the plural form(s) according to http://cldr.unicode.org/index/cldr-spec/plural-rules and update the translations. Plural syntax:  <keywords>  {<string to translate>} (make sure there is at least one space before and after the keyword)."
+   },
+   "btn_model_default_text": "{NO_OF_DAYS, plural, one {License ends in {NO_OF_DAYS} day} other {License ends in {NO_OF_DAYS} days}}",
+   "@btn_model_default_text": {
+      "description": "Button text to be shown in IPM button text when license model is 'Student', 'Enthusiast'. This text will be shown as default for all other license models. E.g. License ends in 3 days. Note: one, two, few, many and other are special keywords and remain in English.  Depending on language grammatical rules add the plural form(s) according to http://cldr.unicode.org/index/cldr-spec/plural-rules and update the translations. Plural syntax:  <keywords>  {<string to translate>} (make sure there is at least one space before and after the keyword)."
+   },
+   "btn_try_again_text": "Try again",
+   "@btn_try_again_text": {
+      "description": "Button shown to try establishing internet connection"
+   },
+   "btn_start_trial_text": "Start Trial Now",
+   "@btn_start_trial_text": {
+      "description": "Button shown to start product trial"
+   },
+   "btn_purchase_now_text": "Purchase Now",
+   "@btn_purchase_now_text": {
+      "description": "Button shown to purchase product"
+   },
+   "btn_try_again": "Try Again",
+   "@btn_try_again": {
+      "description": "Button shown to retry to connect to the internet"
+   },
+   "lgsScreenCommonHeaderText": "Welcome",
+   "@lgsScreenCommonHeaderText": {
+      "description": "Common text shown in header for all Lets Get Started screens"
+   },
+   "lgsSplashScreenHeaderText": "Let’s Get Started",
+   "@lgsSplashScreenHeaderText": {
+      "description": "Lets Get Started splash screen header text"
+   },
+   "lgsWeDidNotFindLicText": "No License Found",
+   "@lgsWeDidNotFindLicText": {
+      "description": "We did not find license header text"
+   },
+   "lgsSplashScreenDescription": "Select how you want to run your application",
+   "@lgsSplashScreenDescription": {
+      "description": "Lets Get Started splash screen select license option text"
+   },
+   "lgsUserLicenseLinkText": "Sign In",
+   "@lgsUserLicenseLinkText": {
+      "description": "Lets Get Started splash screen User License Header text"
+   },
+   "lgsUserLicenseChangeUserLinkText": "Switch User",
+   "@lgsUserLicenseChangeUserLinkText": {
+      "description": "Already Have a User License and wants to Change License, User License Header text"
+   },
+   "lgsStandAloneLicenseLinkText": "Enter a Serial Number",
+   "@lgsStandAloneLicenseLinkText": {
+      "description": "Lets Get Started splash screen Stand-alone License Header text"
+   },
+   "lgsNetworkLicenseLinkText": "Use a Network License",
+   "@lgsNetworkLicenseLinkText": {
+      "description": "Lets Get Started splash screen Network License Header text"
+   },
+   "lgsHelpUserLicenseDescHeaderText": "Do you have an Autodesk ID assigned to this application?",
+   "@lgsHelpUserLicenseDescHeaderText": {
+      "description": " Help Me Choose screen user license help header text"
+   },
+   "lgsHelpUserLicenseDescText1": "Simply sign in to access a product if your confirmation email does not include a serial number or product key. If in doubt, go this route; it’s the type most people have.",
+   "@lgsHelpUserLicenseDescText1": {
+      "description": " Help Me Choose screen user license help description text paragraph 1"
+   },
+   "lgsHelpStandAloneLicenseDescHeaderText": "Do you have a serial number and product key?",
+   "@lgsHelpStandAloneLicenseDescHeaderText": {
+      "description": "Lets Get Started Help screen user stand-alone license help header text"
+   },
+   "lgsHelpStandAloneLicenseDescText": "If you have a serial number or product key from an email or Autodesk Account, enter it now to run the product on this device. You might be asked for your Autodesk ID the first time you use the product.",
+   "@lgsHelpStandAloneLicenseDescText": {
+      "description": "Lets Get Started Help screen stand-alone license help description text"
+   },
+   "lgsHelpNetworkLicenseDescHeaderText": "Do you use a network server to manage licenses?",
+   "@lgsHelpNetworkLicenseDescHeaderText": {
+      "description": "Lets Get Started Help screen network license help header text"
+   },
+   "lgsHelpNetworkLicenseDescText": "Do you use a network server to manage licenses? Ask your network administrator for the server name to enter for the network license.",
+   "@lgsHelpUserLicenseDescText": {
+      "description": "Lets Get Started Help screen network license help description text"
+   },
+   "lgsHelpStartTrialDescHeaderText": "Do you want to use the application on a trial basis?",
+   "@lgsHelpStartTrialDescHeaderText": {
+      "description": "Lets Get Started Help screen Start Trial help header text"
+   },
+   "lgsHelpStartTrialLicenseDescText": "If yes, start here.",
+   "@lgsHelpStartTrialLicenseDescText": {
+      "description": "Lets Get Started Help screen Start Trial help description text"
+   },
+   "lgsSplashScreenFooterText": "Not Sure?",
+   "@lgsSplashScreenFooterText": {
+      "description": "Lets Get Started footer link text"
+   },
+   "lgsStartTrialText": "Select your license type or",
+   "@lgsStartTrialText": {
+      "description": "Start a Trial invitation footer text"
+   },
+   "lgsStartTrialLinkText": "start a trial",
+   "@lgsStartTrialLinkText": {
+      "description": "Start a Trial link text"
+   },
+   "lgsStartTrialHMCLinkText": "Start a Trial",
+   "@lgsStartTrialHMCLinkText": {
+      "description": "Start a Trial link text for Help Me Choose"
+   },
+   "lgsSelectYouLicText": "Select your license type.",
+   "@lgsSelectYouLicText": {
+      "description": "Select license main text"
+   },
+   "lgsNeedLicText": "Contact your license administrator if you need a license.",
+   "@lgsNeedLicText": {
+      "description": "Need a license text"
+   },
+   "lgsHelpMeChooseText": "What's my license type?",
+   "@lgsHelpMeChooseText": {
+      "description": "Lets Get Started Help screen header text"
+   },
+   "lgsHelpScreenFooterText": "Back",
+   "@lgsHelpScreenFooterText": {
+      "description": "Lets Get Started Help screen footer link text"
+   },
+   "lgsContinueReadingText": "Continue Reading",
+   "@lgsContinueReadingText": {
+      "description": "Lets Get Started Help screen 'Continue Reading' link text"
+   },
+   "lgsStartTrialHeaderText": "Start a Trial",
+   "@lgsStartTrialHeaderText": {
+      "description": "Start a trial Help screen header text"
+   },
+   "lgsStartTrialDescText": "Get started with your free trial today.",
+   "@lgsStartTrialDescText": {
+      "description": "Product trial first day description text"
+   },
+   "lgsTrialExpiredText": "Trial Expired",
+   "@lgsTrialExpiredText": {
+      "description": "Trial expired text"
+   },
+   "lgsTrialExpiredDescText": "Your trial for this product has expired.",
+   "@lgsTrialExpiredDescText": {
+      "description": "Trial expired description text"
+   },
+   "lgsRentalExpiredText": "Subscription Expired",
+   "@lgsRentalExpiredText": {
+      "description": "Rental subscription expired text"
+   },
+   "lgsRentalExpiredDescText": "Your subscription for this product has expired.",
+   "@lgsRentalExpiredDescText": {
+      "description": "Rental subscription expired description text"
+   },
+   "lgsDefaultLicenseExpiredText": "License Expired",
+   "@lgsDefaultLicenseExpiredText": {
+      "description": "License expired text"
+   },
+   "lgsDefaultLicenseExpiredDescText": "Your license for this product has expired.",
+   "@lgsDefaultLicenseExpiredDescText": {
+      "description": "License expired description text"
+   },
+   "lgsDaysText": "Days",
+   "@lgsDaysText": {
+      "description": "Start your 30 'Days' Trial"
+   },
+   "lgsExpiredText": "Expired",
+   "@lgsExpiredText": {
+      "description": "Trial 'Expired'"
+   },
+   "lgsTrialOrText": "Or…",
+   "@lgsTrialOrText": {
+      "description": "Text shown to choose option from whether to continue Trial 'Or' Purchase and other options"
+   },
+   "lgsSingInLinkText": "Sign in as a different user",
+   "@lgsSingInLinkText": {
+      "description": "Sign in link text"
+   },
+   "lgsEnterSerialNoLinkText": "Enter a Serial Number and Product Key",
+   "@lgsEnterSerialNoLinkText": {
+      "description": "Enter serial number link text"
+   },
+   "lgsConfigureNetworkLicenseLinkText": "Configure a Network License",
+   "@lgsConfigureNetworkLicenseLinkText": {
+      "description": "Configure network license text"
+   },
+   "lgsPurchaseLinkText": "Purchase",
+   "@lgsPurchaseLinkText": {
+      "description": "purchase link text"
+   },
+   "lgsNeedLicenseFooterText": "Need a license? Contact your license administrator to request permission.",
+   "@lgsNeedLicenseFooterText": {
+      "description": "license help text"
+   },
+   "lgsNotSureLinkText": "Not sure why?",
+   "@lgsNotSureLinkText": {
+      "description": "Not sure which license to choose link text"
+   },
+   "lgsHelpUnderstandText": "Help me understand",
+   "@lgsHelpUnderstandText": {
+      "description": "Help me understand link text"
+   },
+   "lgsHelpUnderstandDescText1": "Based on the Autodesk ID you used to log in, it looks like you’ve been running the trial version of this application, and the time limit is up.",
+   "@lgsHelpUnderstandDescText1": {
+      "description": "Help in understanding & selecting license type desciprion paragraph 1"
+   },
+   "lgsHelpUnderstandDescText2": "If you’ve already purchased a license, for example if you have a serial number & product key, or you know the name of the license server where you’ll get your license, you can simply enter that information now to start running the application again.",
+   "@lgsHelpUnderstandDescText2": {
+      "description": "Help in understanding & selecting license type desciprion paragraph 2"
+   },
+   "lgsHelpUnderstandDescText3": "If you’re running the application with a network license, contact your administrator to make sure they have your Autodesk ID added properly in the company account.",
+   "@lgsHelpUnderstandDescText3": {
+      "description": "Help in understanding & selecting license type desciprion paragraph 3"
+   },
+   "lgsOxygenTimeMismatchTitle": "Connection Error",
+   "@lgsOxygenTimeMismatchTitle": {
+      "description": "Header text shown when there is an Oxygen time mismatch error or any oxygen service connect error"
+   },
+   "lgsOxygenClockErrorTitle": "Clock Error",
+   "@lgsOxygenClockErrorTitle": {
+      "description": "Header text shown when there is an Oxygen clock error."
+   },
+   "lgsOxygenTimeMismatchMsg": "Check that your system clock is set to the current date and time before you try again.",
+   "@lgsOxygenTimeMismatchMsg": {
+      "description": "Description text shown when there is an Oxygen time mismatch error"
+   },
+   "lgsOxygenConnectionErrorMsg": "An Autodesk server may be down. Please try again later.",
+   "@lgsOxygenConnectionErrorMsg": {
+      "description": "Description text shown when there is an Oxygen connection error"
+   },
+   "lgsConnectNowTitle": "Connect to the Internet",
+   "@lgsConnectNowTitle": {
+      "description": "Go online in order to continue using the product screen message title"
+   },
+   "lgsConnectNowMsg": "You must go online to continue. Please connect now.",
+   "@lgsConnectNowMsg": {
+      "description": "Go online in order to continue using the product screen message text"
+   },
+   "switchLicenseConfirmationDialogTitle": "Change License Type",
+   "@switchLicenseconfirmationDialogTitle": {
+      "description": "Change license Confirmation dialog screen message title"
+   },
+   "switchLicenseConfirmationDialogMsg1": "Do you have a different license type that you would like to use?",
+   "@switchLicenseConfirmationDialogMsg1": {
+      "description": "Change license Confirmation dialog description text"
+   },
+   "switchLicenseConfirmationDialogMsg2": "If you change the type now, you won’t lose your work. You can save it before the application closes. The next time you start the application you can select a different license type.",
+   "@switchLicenseConfirmationDialogMsg2": {
+      "description": "Change license confirmation dialog description text"
+   },
+   "activateLicenseConfirmationDialogTitle": "Activate",
+   "@activateLicenseConfirmationDialogTitle": {
+      "description": "Activate license Confirmation dialog screen message title"
+   },
+   "activateLicenseConfirmationDialogMsg1": "Do you have a license you would like to use?",
+   "@activateLicenseConfirmationDialogMsg1": {
+      "description": "Activate license Confirmation dialog description text"
+   },
+   "activateLicenseConfirmationDialogMsg2": "If you continue now, you won’t lose your work. You can save it before the application closes. The next time you start the application you can select your license type and follow the steps to use a new license.",
+   "@activateLicenseConfirmationDialogMsg2": {
+      "description": "Activate confirmation dialog description text"
+   },
+   "signOutQuitDialogTitle": "Sign Out & Quit",
+   "@signOutQuitDialogTitle": {
+      "description": "Sign out & quit dialog screen message title"
+   },
+   "signOutQuitDialogMsg": "The next time you start the application, you will need to enter your Autodesk ID and password.",
+   "@signOutQuitDialogMsg": {
+      "description": "Sign out & quit dialog description text"
+   },
+   "accountButtonTooltipBody": "Manage the details of your account and access online services that integrate with you desktop software.",
+   "@accountButtonTooltipBody": {
+      "description": "tooltip body"
+   },
+   "accountButtonTooltipTitle": "Autodesk Account Details",
+   "@accountButtonTooltipTitle": {
+      "description": "tooltip title"
+   },
+   "accountMenuUseDifferentLicense": "Use a different license...",
+   "@accountMenuUseDifferentLicense": {
+      "description": "use a different license option"
+   },
+   "accountMenuActivateProduct": "Activate Product...",
+   "@accountMenuActivateProduct": {
+      "description": "activate product option"
+   },
+   "accountMenuManageLicense": "Manage License...",
+   "@accountMenuManageLicense": {
+      "description": "manage license option"
+   },
+   "accountMenuExplorePurchaseOptions": "Explore Purchase Options...",
+   "@accountMenuExplorePurchaseOptions": {
+      "description": "explore in-product purchase options"
+   },
+   "accountMenuSignOut": "Sign Out",
+   "@accountMenuSignOut": {
+      "description": "sign out option"
+   },
+   "accountMenuSignIn": "Sign In",
+   "@accountMenuSignIn": {
+      "description": "sign in option"
+   },
+   "accountMenuSignOutAndQuit": "Sign Out & Quit",
+   "@accountMenuSignOutAndQuit": {
+      "description": "sign out and quit option"
+   },
+   "btn_confirmation_continue": "Continue",
+   "@btn_confirmation_continue": {
+      "description": "Continue option button text"
+   },
+   "btn_switchLicenseConfirmation_continue": "Change",
+   "@btn_switchLicenseConfirmation_continue": {
+      "description": "Continue option button text"
+   },
+   "btn_activateLicenseConfirmation_continue": "Activate",
+   "@btn_activateLicenseConfirmation_continue": {
+      "description": "Continue option button text"
+   },
+   "btn_signOutLicenseConfirmation_continue": "Sign Out",
+   "@btn_signOutLicenseConfirmation_continue": {
+      "description": "Continue option button text"
+   },
+   "btn_confirmation_cancel": "Cancel",
+   "@btn_confirmation_cancel": {
+      "description": "Cancel button text"
+   },
+   "lgsNetworkScreenHeaderText": "Specify a license server",
+   "@lgsNetworkScreenHeaderText": {
+      "description": "LGS network screen header text"
+   },
+   "lgsNetworkScreenSelectionCaption": "Select your license server model:",
+   "@lgsNetworkScreenSelectionCaption": {
+      "description": "LGS network screen caption for selecting license server model in dropdown list"
+   },
+   "lgsNetworkScreenSingleText@label": "Single License Server",
+   "@lgsNetworkScreenSingleText": {
+      "description": "LGS network screen text for single license server option in dropdown list"
+   },
+   "lgsNetworkScreenRedundantText@label": "Redundant License Server",
+   "@lgsNetworkScreenRedundantText": {
+      "description": "LGS network screen text for redundant license server option in dropdown list"
+   },
+   "lgsNetworkScreenDistributedText@label": "Distributed License Server",
+   "@lgsNetworkScreenDistributedText": {
+      "description": "LGS network screen text for distributed license server option in dropdown list"
+   },
+   "lgsNetworkScreenServerNameCaption": "Server Name",
+   "@lgsNetworkScreenServerNameCaption": {
+      "description": "LGS network screen caption for entering the server name"
+   },
+   "lgsNetworkScreenSingleServerHelpText": "Enter the name of the server running the Network License Manager. Use port@servername to specify a port (for example, 2080@LICENSE-SERVER).",
+   "@lgsNetworkScreenSingleServerHelpText": {
+      "description": "LGS network screen help text displayed within tool tip for entering server name in single license server"
+   },
+   "lgsNetworkScreenSingleServer@placeholder": "Enter server name",
+   "@lgsNetworkScreenSingleServer": {
+      "description": "LGS network screen placeholder for entering server name in single license server"
+   },
+   "lgsNetworkScreenRedundantServerHelpText": "Enter the names of the three servers running the Network License Manager. Use port@servername to specify a port (for example, 2080@LICENSE-SERVER). ",
+   "@lgsNetworkScreenRedundantServerHelpText": {
+      "description": "LGS network screen help text displayed within tool tip for entering server name in redundant license server"
+   },
+   "lgsNetworkScreenRedundantServer1@placeholder": "Enter first server name",
+   "@lgsNetworkScreenRedundantServer1": {
+      "description": "LGS network screen placeholder for entering first server name in redundant license server"
+   },
+   "lgsNetworkScreenRedundantServer2@placeholder": "Enter second server name",
+   "@lgsNetworkScreenRedundantServer2": {
+      "description": "LGS network screen placeholder for entering second server name in redundant license server"
+   },
+   "lgsNetworkScreenRedundantServer3@placeholder": "Enter third server name",
+   "@lgsNetworkScreenRedundantServer3": {
+      "description": "LGS network screen placeholder for entering third server name in redundant license server"
+   },
+   "lgsNetworkScreenDistributedServerHelpText": "Enter the name of each server running the Network License Manager. Use port@servername to specify a port (for example, 2080@LICENSE-SERVER. Click Add to add this server to the server pool. Add other server names to the pool as required. ",
+   "@lgsNetworkScreenDistributedServerHelpText": {
+      "description": "LGS network screen help text displayed within tool tip for entering server name in distributed license server"
+   },
+   "lgsNetworkScreenDistributedServerPoolCaption": "Server pool",
+   "@lgsNetworkScreenDistributedServerPoolCaption": {
+      "description": "LGS network screen caption for list of server in distributed license model"
+   },
+   "lgsSplashScreenBannerText": "The required connection to Autodesk for license validation could not be established, blocking the named user licensing workflows. Please check your internet settings or click <a href=\"https://knowledge.autodesk.com/support/autocad/troubleshooting/caas/sfdcarticles/sfdcarticles/What-URLs-protocols-should-be-accessible-for-Desktop-Subscription-to-work-html.html\" target=\"_blank\">here</a> to know more.",
+   "@lgsSplashScreenBannerText": {
+      "description": "Lets Get Started banner appears when user is offline"
+   },
+   "lgsNetworkScreenDistributedServerPoolHelpText": "Drag server names to control the order in which servers are processed.",
+   "@lgsNetworkScreenDistributedServerPoolHelpText": {
+      "description": "LGS network screen help text displayed within tool tip for editing the server pool order in distributed license server"
+   },
+   "btn_browse": "Browse...",
+   "@btn_browse": {
+      "description": "Caption for browse button"
+   },
+   "btn_add": "Add",
+   "@btn_add": {
+      "description": "Caption for add button"
+   },
+   "btn_done": "Done",
+   "@btn_done": {
+      "description": "Caption for done button"
+   },
+   "removeCaption": "remove",
+   "@removeCaption": {
+      "description": "Caption for remove"
+   },
+   "lcpLicenseAgreementActionText": "License Agreement",
+   "@lcpLicenseAgreementActionText": {
+      "description": "view the license agreement"
+   },
+   "lcpBorrowLicenseActionText": "Borrow",
+   "@lcpBorrowLicenseActionText": {
+      "description": "To borrow a license"
+   },
+   "lcpReturnLicenseActionText": "Return",
+   "@lcpReturnLicenseActionText": {
+      "description": "To return a borrowed license"
+   },
+   "lcpUseDiffLicenseActionText": "Change license type",
+   "@lcpUseDiffLicenseActionText": {
+      "description": "To switch license types"
+   },
+   "lcpActivateProductActionText": "Activate",
+   "@lcpActivateProductActionText": {
+      "description": "To activate a new product"
+   },
+   "lcpLicenseNameLabelText": "License Name",
+   "@lcpLicenseNameLabelText": {
+      "description": "Caption to display License Name"
+   },
+   "lcpAutodeskIDLabelText": "Autodesk ID",
+   "@lcpAutodeskIDLabelText": {
+      "description": "Caption to display Autodesk ID"
+   },
+   "lcpLicenseTypeLabelText": "License Type",
+   "@lcpLicenseTypeLabelText": {
+      "description": "Caption to display License Type"
+   },
+   "lcpLicenseBehaviorLabelText": "License behavior",
+   "@lcpLicenseBehaviorLabelText": {
+      "description": "Caption to display License Behavior"
+   },
+   "lcpLicenseExpirationDateLabelText": "License expiration date",
+   "@lcpLicenseExpirationDateLabelText": {
+      "description": "Caption to display License Expiration Date"
+   },
+   "lcpProductKeyLabelText": "Product key",
+   "@lcpProductKeyLabelText": {
+      "description": "Caption to display Product key"
+   },
+   "lcpLicenseIDLabelText": "License ID",
+   "@lcpLicenseIDLabelText": {
+      "description": "Caption to display License ID"
+   },
+   "lcpSerialNumberLabelText": "Serial number",
+   "@lcpSerialNumberLabelText": {
+      "description": "Caption to display Serial Number"
+   },
+   "lcpSubscriptionIDLabelText": "Subscription ID",
+   "@lcpSubscriptionIDLabelText": {
+      "description": "Caption to display Subscription ID"
+   },
+   "lcpServerHostNameLabelText": "Server name",
+   "@lcpServerHostNameLabelText": {
+      "description": "Caption to display Server Host Name"
+   },
+   "lcpComputerHostNameLabelText": "Device name",
+   "@lcpComputerHostNameLabelText": {
+      "description": "Caption to display Computer Host Name"
+   },
+   "lcpLicenseUsageTypeLabelText": "License Usage Type",
+   "@lcpLicenseUsageTypeLabelText": {
+      "description": "Caption to display License Usage Type"
+   },
+   "lcpLicenseModelLabelText": "License models",
+   "@lcpLicenseModelLabelText": {
+      "description": "Caption to display License Model"
+   },
+   "lcpLicenseServerIDLabelText": "Server ID",
+   "@lcpLicenseServerIDLabelText": {
+      "description": "Caption to display License Server ID"
+   },
+   "lcpLicenseServerLabelText": "License server",
+   "@lcpLicenseServerLabelText": {
+      "description": "Caption to display License Server"
+   },
+   "lcpLicensesInUseText": "Licenses currently in use in this application",
+   "@lcpLicensesInUseText": {
+      "description": "Caption to display 'Licenses currently in use in this application'"
+   },
+   "lcpAutodeskPluginsText": "Autodesk Plugins, Add-ons and Extensions",
+   "@lcpAutodeskPluginsText": {
+      "description": "Caption to display 'Autodesk Plugins, Add-ons and Extensions'"
+   },
+   "lcpLicenseManagerTitleText": "License Manager",
+   "@lcpLicenseManagerTitleText": {
+      "description": "Caption to display 'License Manager'"
+   },
+   "lcpLicenseManagerPluginsSectionEmptyText": "Additional licenses appear when you use a plugin, add-on, or extension.",
+   "@lcpLicenseManagerPluginsSectionEmptyText": {
+      "description": "Caption to display 'Additional licenses appear when you use a plugin, add-on, or extension.'"
+   },
+   "lcpTextTrial": "Trial",
+   "@lcpTextTrial": {
+      "description": " Text to indicate that the license in 'Trial'"
+   },
+   "lcpTextTermExtendable": "Term Extendable",
+   "@lcpTextTermExtendable": {
+      "description": " Text to indicate that the license behavior is 'Term extendable'"
+   },
+   "lcpTextNone": "None",
+   "@lcpTextNone": {
+      "description": " Text to indicate that the license server/license model/license expiration date is 'none'"
+   },
+   "lcpTextTemporary": "Temporary",
+   "@lcpTextTemporary": {
+      "description": " Text to indicate that the license behavior is 'Temporary'"
+   },
+   "lcpLicMethodUnknown": "License Type Unavailable",
+   "@lcpLicMethodUnknown": {
+      "description": " Text to indicate that the license type is 'Unknown'"
+   },
+   "lcpLicMethodUserLicense": "User License",
+   "@lcpLicMethodUserLicense": {
+      "description": " Text to indicate that the license method is 'User License'"
+   },
+   "lcpLicMethodDeviceLicense": "Device License",
+   "@lcpLicMethodDeviceLicense": {
+      "description": " Text to indicate that the license method is 'Device License'"
+   },
+   "lcpLicMethodNetworkLicense": "Network License",
+   "@lcpLicMethodNetworkLicense": {
+      "description": " Text to indicate that the license method is 'Network License'"
+   },
+   "lcpLicMethodBorrowedNetworkLicense": "Borrowed Network License",
+   "@lcpLicMethodBorrowedNetworkLicense": {
+      "description": " Text to indicate that the license method is 'Borrowed Network License'"
+   },
+   "lcpLicUsageUnkown": ": Unknown",
+   "@lcpLicUsageUnkown": {
+      "description": " Text to indicate that the license usage is 'Unknown'"
+   },
+   "lcpLicUsageUnavailable": ": License Usage Unavailable",
+   "@lcpLicUsageUnavailable": {
+      "description": " Text to indicate that the license usage is 'Unknown'"
+   },
+   "lcpLicUsageCommercial": ": Commercial",
+   "@lcpLicUsageCommercial": {
+      "description": " Text to indicate that the license usage is 'Commercial'"
+   },
+   "lcpLicUsageEducational": ": Educational institution",
+   "@lcpLicUsageEducational": {
+      "description": " Text to indicate that the license usage is 'Educational institution'"
+   },
+   "lcpLicUsageStudent": ": Student Version",
+   "@lcpLicUsageStudent": {
+      "description": " Text to indicate that the license usage is 'Student Version'"
+   },
+   "lcpLicUsageNFR": ": Not for resale version",
+   "@lcpLicUsageNFR": {
+      "description": " Text to indicate that the license usage is 'Not for resale version'"
+   },
+   "lcpLicUsageInTrial": ": In Trial",
+   "@lcpLicUsageInTrial": {
+      "description": " Text to indicate that the license usage is 'In Trial'"
+   },
+   "lcpLicUsageTrial": ": Trial",
+   "@lcpLicUsageTrial": {
+      "description": " Text to indicate that the license usage is 'Trial'"
+   },
+   "lcpLicUsageTemporary": ": Temporary",
+   "@lcpLicUsageTemporary": {
+      "description": " Text to indicate that the license usage is 'Temporary'"
+   },
+   "lcpLicUsageStartup": ": Startup",
+   "@lcpLicUsageStartup": {
+      "description": " Text to indicate that the license usage is 'Startup'"
+   },
+   "lcpLicUsageOpenAccess": ": Open Access",
+   "@lcpLicUsageOpenAccess": {
+      "description": " Text to indicate that the license usage is 'Open Access'"
+   },
+   "lcpLicUsageHobbyist": ": Hobbyist",
+   "@lcpLicUsageHobbyist": {
+      "description": " Text to indicate that the license usage is 'Hobbyist'"
+   },
+   "lcpLicUsagePayPerUsage": ": Pay Per Usage",
+   "@lcpLicUsagePayPerUsage": {
+      "description": " Text to indicate that the license usage is 'Pay Per Usage'"
+   },
+   "lcpLicUsageFlexAccess": ": Flex",
+   "@lcpLicUsageFlexAccess": {
+      "description": " Text to indicate that the license usage is 'Flex'"
+   },
+   "lcpLicUsageGovernment": ": Government",
+   "@lcpLicUsageGovernment": {
+      "description": " Text to indicate that the license usage is 'Government'"
+   },
+   "lcpLicBehaviorUnkown": "Unknown",
+   "@lcpLicBehaviorUnkown": {
+      "description": " Text to indicate that the license behavior is 'Unknown'"
+   },
+   "lcpLicBehaviorPermanent": "Permanent",
+   "@lcpLicBehaviorPermanent": {
+      "description": " Text to indicate that the license behavior is 'Permanent'"
+   },
+   "lcpLicBehaviorTermExtendable": "Extendable",
+   "@lcpLicBehaviorTermExtendable": {
+      "description": " Text to indicate that the license behavior is 'Extendable'"
+   },
+   "lcpLicBehaviorLimitedTerm": "Limited Term",
+   "@lcpLicBehaviorLimitedTerm": {
+      "description": " Text to indicate that the license behavior is 'Limited Term'"
+   },
+   "lcpLicBehaviorTrial": "Unregistered Version",
+   "@lcpLicBehaviorTrial": {
+      "description": " Text to indicate that the license behavior is 'Unregistered Version'"
+   },
+   "lcpLicModelStandard": "Standard",
+   "@lcpLicModelStandard": {
+      "description": " Text to indicate that the license model is 'Standard'"
+   },
+   "lcpLicModelCapacity": "Capacity",
+   "@lcpLicModelCapacity": {
+      "description": " Text to indicate that the license model is 'Capacity'"
+   },
+   "lcpLicModelNetwork": "Network",
+   "@lcpLicModelNetwork": {
+      "description": " Text to indicate that the license model is 'Network'"
+   },
+   "lcpLicModelTerm": "Term",
+   "@lcpLicModelTerm": {
+      "description": " Text to indicate that the license model is 'Term'"
+   },
+   "lcpLicModelUser": "User",
+   "@lcpLicModelUser": {
+      "description": " Text to indicate that the license model is 'User'"
+   },
+   "lcpNoAdditionalLicensesText": "There are currently no additional licenses in use in this session. Use an associated feature to manage a plugin, add-on or extension license.",
+   "@lcpNoAdditionalLicensesText": {
+      "description": " Text to indicate that there are no addtional licenses or plugins in the session."
+   },
+   "lcpExpDateSunday": "Sunday",
+   "@lcpExpDateSunday": {
+      "description": " Text to show the day 'Sunday' in 'License expiration date'"
+   },
+   "lcpExpDateMonday": "Monday",
+   "@lcpExpDateMonday": {
+      "description": " Text to show the day 'Monday' in 'License expiration date'"
+   },
+   "lcpExpDateTuesday": "Tuesday",
+   "@lcpExpDateTuesday": {
+      "description": " Text to show the day 'Tuesday' in 'License expiration date'"
+   },
+   "lcpExpDateWednesday": "Wednesday",
+   "@lcpExpDateWednesday": {
+      "description": " Text to show the day 'Wednesday' in 'License expiration date'"
+   },
+   "lcpExpDateThursday": "Thursday",
+   "@lcpExpDateThursday": {
+      "description": " Text to show the day 'Thursday' in 'License expiration date'"
+   },
+   "lcpExpDateFriday": "Friday",
+   "@lcpExpDateFriday": {
+      "description": " Text to show the day 'Friday' in 'License expiration date'"
+   },
+   "lcpExpDateSaturday": "Saturday",
+   "@lcpExpDateSaturday": {
+      "description": " Text to show the day 'Saturday' in 'License expiration date'"
+   },
+   "lcpExpDateJanuary": "January",
+   "@lcpExpDateJanuary": {
+      "description": " Text to show the month 'January' in 'License expiration date'"
+   },
+   "lcpExpDateFebruary": "February",
+   "@lcpExpDateFebruary": {
+      "description": " Text to show the month 'February' in 'License expiration date'"
+   },
+   "lcpExpDateMarch": "March",
+   "@lcpExpDateMarch": {
+      "description": " Text to show the month 'March' in 'License expiration date'"
+   },
+   "lcpExpDateApril": "April",
+   "@lcpExpDateApril": {
+      "description": " Text to show the month 'April' in 'License expiration date'"
+   },
+   "lcpExpDateMay": "May",
+   "@lcpExpDateMay": {
+      "description": " Text to show the month 'May' in 'License expiration date'"
+   },
+   "lcpExpDateJune": "June",
+   "@lcpExpDateJune": {
+      "description": " Text to show the month 'June' in 'License expiration date'"
+   },
+   "lcpExpDateJuly": "July",
+   "@lcpExpDateJuly": {
+      "description": " Text to show the month 'July' in 'License expiration date'"
+   },
+   "lcpExpDateAugust": "August",
+   "@lcpExpDateAugust": {
+      "description": " Text to show the month 'August' in 'License expiration date'"
+   },
+   "lcpExpDateSeptember": "September",
+   "@lcpExpDateSeptember": {
+      "description": " Text to show the month 'September' in 'License expiration date'"
+   },
+   "lcpExpDateOctober": "October",
+   "@lcpExpDateOctober": {
+      "description": " Text to show the month 'October' in 'License expiration date'"
+   },
+   "lcpExpDateNovember": "November",
+   "@lcpExpDateNovember": {
+      "description": " Text to show the month 'November' in 'License expiration date'"
+   },
+   "lcpExpDateDecember": "December",
+   "@lcpExpDateDecember": {
+      "description": " Text to show the month 'December' in 'License expiration date'"
+   },
+   "lcpExpDatelocalizedDateText": "",
+   "@lcpExpDatelocalizedDateText": {
+      "description": " Text to show the the localized text 'Date' in whichever language applicable"
+   },
+   "lcpExpDateSubjectToLicenseTerm": "Subject to license term",
+   "@lcpExpDateSubjectToLicenseTerm": {
+      "description": " Text to show 'Subject to license term' for a stand alone license with 'TERM' license model"
+   },
+   "lcpHardwareDetailsToolTipText": "Details about the computer using the license.",
+   "@lcpHardwareDetailsToolTipText": {
+      "description": " Text to show in the tool tip for Hardware Details"
+   },
+   "lcpServerDetailsToolTipText": "Details about the license server.",
+   "@lcpServerDetailsToolTipText": {
+      "description": " Text to show in the tool tip for Network License Server Details"
+   },
+   "lcpLicenseDetailsToolTipText": "Characteristics of the specific license currently issued. These values may be requested by Autodesk to help troubleshoot a problem with your license.",
+   "@lcpLicenseDetailsToolTipText": {
+      "description": " Text to show in the tool tip for License Details"
+   },
+   "lcpHardwareDetailsSectionLabelText": "Hardware Details",
+   "@lcpHardwareDetailsSectionLabelText": {
+      "description": " Text to show the section label 'Harware Details'"
+   },
+   "lcpServerDetailsSectionLabelText": "Network License Server Details",
+   "@lcpServerDetailsSectionLabelText": {
+      "description": " Text to show the section label 'Network License Server Details'"
+   },
+   "lcpLicenseDetailsSectionLabelText": "License Details",
+   "@lcpLicenseDetailsSectionLabelText": {
+      "description": " Text to show the section label 'License Details'"
+   },
+   "lcpUpdateSerialNumberText": "Update",
+   "@lcpUpdateSerialNumberText": {
+      "description": " Text to show the action 'Update'"
+   },
+   "lcpLicenseServerMoreText": "more",
+   "@lcpLicenseServerMoreText": {
+      "description": " Text to show the link 'more' when license server name is too long"
+   },
+   "lcpUpdateSerialNoToolTipText": "Update your current serial number with a new one.",
+   "@lcpUpdateSerialNoToolTipText": {
+      "description": " Text to show in the tool tip for 'Update' of serial number for a standalone license"
+   },
+   "lcpActivateSerialNumberText": "Activate",
+   "@lcpActivateSerialNumberText": {
+      "description": " Text to show the action 'Activate'"
+   },
+   "lcpFeaturesSectionLabelText": "Features",
+   "@lcpFeaturesSectionLabelText": {
+      "description": " Text to show the section label 'Features'"
+   },
+   "genericLicenseErrorTitle": "Licensing Error",
+   "@genericLicenseErrorTitle": {
+      "description": "Header text shown when there is any internal error occurred during license authorization"
+   },
+   "genericLicenseErrorMsg1": "A licensing error occurred opening this product.",
+   "@genericLicenseErrorMsg1": {
+      "description": "Description text shown when there is an error during license authorization. The full sentence is: A licensing error occurred opening this product. How can I fix this? If the problem continues, contact support."
+   },
+   "troubleShootingLinkText": "How can I fix this?",
+   "@troubleShootingLinkText": {
+      "description": "Description text shown for the link that takes the user to the Trouble Shooting page"
+   },
+   "troubleShootingLink": "https://knowledge.autodesk.com/support/autocad/troubleshooting/caas/sfdcarticles/sfdcarticles/Licensing-Error.html",
+   "@troubleShootingLink": {
+      "description": "link for the Trouble Shooting page, same for all language, don't need translate"
+   },
+   "genericLicenseErrorMsg2": "If the problem continues,",
+   "@genericLicenseErrorMsg2": {
+      "description": "Description text shown when there is an error during license authorization"
+   },
+   "customerSupportLinkText": "contact support.",
+   "@customerSupportLinkText": {
+      "description": "Description text shown for the link that takes the user to the Customer Support page"
+   },
+   "customerSupportLink": "http://www.autodesk.com/license-error-contact-en",
+   "@customerSupportLink": {
+      "description": "English link for the Customer Support page"
+   },
+   "btn_quit": "Quit",
+   "@btn_quit": {
+      "description": "Quit button text"
+   },
+   "updateRequiredTitle": "Update Required",
+   "@updateRequiredTitle": {
+      "description": "Header text shown when CLS block CLM in warning and error state"
+   },
+   "updateRequiredDesc1": "To run properly, the application requires this update: ",
+   "@updateRequiredDesc1": {
+      "description": "Description text shown when there is an error that CLS blocked CLM and need to upgrade now to unblock"
+   },
+   "updateRequiredDesc2": " Please apply it now.",
+   "@updateRequiredDesc2": {
+      "description": "Description text shown when there is an error that CLS blocked CLM and need to upgrade now to unblock"
+   },
+   "btn_getUpdate": "Get Update",
+   "@btn_getUpdate": {
+      "description": "Get Update Button text"
+   },
+   "startTrial_Title": "Welcome to your free trial",
+   "@startTrial_Title": {
+      "description": "Header text for the StartTrial UI dialog."
+   },
+   "startTrial_Days": "Days",
+   "@startTrial_Days": {
+      "description": "Days text to represent the duration of the trial period in the StartTrial UI dialog."
+   },
+   "startTrial_StartTrial": "Start Trial",
+   "@startTrial_StartTrial": {
+      "description": "Start Trial button text which wil start the Trial license."
+   },
+   "exportScreeningDialogTitle": "Export Screening",
+   "@exportScreeningDialogTitle": {
+      "description": "Export screening dialog title."
+   },
+   "exportScreeningDialogMsg1": "Your eligibility to use Autodesk products is undergoing standard export screening. You can visit our <a target=\"_blank\" href=\"https://www.autodesk.com/company/legal-notices-trademarks/compliance\">Export Compliance</a> page or <a target=\"_blank\" href=\"https://knowledge.autodesk.com/contact-support/purchases-returns\">contact us</a> for more information.",
+   "@exportScreeningDialogMsg1": {
+      "description": "Export screening dialog description text - line 1."
+   },
+   "lgsActivateProduct": "Activate Product",
+   "@lgsActivateProduct": {
+      "description": "Activate Product page title"
+   },
+   "lgsWeWillBeBackSoon": "We Will Be Back Soon",
+   "@lgsWeWillBeBackSoon": {
+      "description": "We will be back soon page title"
+   },
+   "btn_postpone": "Postpone",
+   "@btn_postpone": {
+      "description": "LGS postpone the update button title"
+   },
+   "lgsOfflineSelectLicenseType": "Select the license you purchased to run your application.",
+   "@lgsOfflineSelectLicenseType": {
+      "description": "LGS offline page, select license text"
+   },
+   "lgsNetworkLicenseErrorText1": "Please enter server name",
+   "@lgsNetworkLicenseErrorText1": {
+      "description": "LGS Network license form error for single or redundant license type"
+   },
+   "lgsNetworkLicenseErrorText2": "Please enter at least one server name",
+   "@lgsNetworkLicenseErrorText2": {
+      "description": "LGS Network license form error for distributed license type"
+   },
+   "lgsNetworkLicensePatternErrorText": "Please check the format of the server name. It should follow the format of one of these supported specifications: port@server; IPv4; IPv6; rfc952",
+   "@lgsNetworkLicensePatternErrorText": {
+      "description": "LGS Network license form error for mismatched pattern"
+   },
+   "lgsOtherLicenseTypesText": "Other license types",
+   "@lgsOtherLicenseTypesText": {
+      "description": "Text shown in stroke line to indicate user can choose other multiple license types"
+   },
+   "lgsOtherLicenseTypeText": "Other license type",
+   "@lgsOtherLicenseTypeText": {
+      "description": "Text shown in stroke line to indicate user can choose only 1 other license type"
+   },
+   "lgsSwitchUserTileText": "Switch user",
+   "@lgsSwitchUserTileText": {
+      "description": "Allow user to change their login account show on LGS dialog tile"
+   },
+   "lgsUserLicenseTileText": "Sign in with your Autodesk ID",
+   "@lgsUserLicenseTileText": {
+      "description": "LGS user license sign in text displayed on the tile"
+   },
+   "lgsNetworkLicenseTileText": "Use a network license",
+   "@lgsNetworkLicenseTileText": {
+      "description": "LGS 'Use a network license' text displayed on the tile"
+   },
+   "lgsNetworkLicenseText": "Network license",
+   "@lgsNetworkLicenseText": {
+      "description": "LGS 'network license' text displayed on help page"
+   },
+   "lgsEnterSerialTileText": "Enter a serial number",
+   "@lgsEnterSerialTileText": {
+      "description": "LGS 'Enter a serial number' text appears on the tile"
+   },
+   "lgsSelectButtonText": "Select",
+   "@lgsSelectButtonText": {
+      "description": "LGS 'select' text displayed in action button"
+   },
+   "ipmErrorText": "We're having trouble.",
+   "@ipmErrorText": {
+      "description": "If IPM fails to load or something is wrong this generic error is displayed."
+   },
+   "ipmErrorText1": "Please try again later.",
+   "@ipmErrorText1": {
+      "description": "text under 'we are having trouble' in IPM error case"
+   },
+   "native_ui_sign_in": "Sign In",
+   "@native_ui_sign_in": {
+      "description": "Button text to prompt user to Sign In "
+   },
+   "native_ui_sign_in_menu": "Sign In",
+   "@native_ui_sign_in_menu": {
+      "description": "Menu text to prompt user to Sign In"
+   },
+   "native_ui_sign_out_menu": "Sign Out",
+   "@native_ui_sign_out_menu": {
+      "description": "Menu text to prompt user to Sign out"
+   },
+   "native_ui_sign_out_and_quit_menu": "Sign Out and Quit",
+   "@native_ui_sign_out_and_quit_menu": {
+      "description": "Menu text to prompt user to Sign out and Quit application"
+   },
+   "native_ui_display_license_manager": "Manage License...",
+   "@native_ui_display_license_manager": {
+      "description": "Menu text for launching License Manager to view / manage license info"
+   },
+   "native_ui_explore_purchase": "Explore Purchase Options...",
+   "@native_ui_explore_purchase": {
+      "description": "Menu text for launching purchase options"
+   },
+   "native_ui_privacy_settings_menu": "Privacy Settings...",
+   "@native_ui_privacy_settings_menu": {
+      "description": "Menu text to prompt user to go to Privacy Settings page"
+   },
+   "lgsHelpScreenFooterStillNotSureText": "Still not sure?",
+   "@lgsHelpScreenFooterStillNotSureText": {
+      "description": "Lets Get Started Help screen footer link text asking if more help is needed"
+   },
+   "lgsHelpScreenFooterLearnMoreLinkText": "Learn more",
+   "@lgsHelpScreenFooterLearnMoreLinkText": {
+      "description": "Lets Get Started Help screen footer link text to go to a page on support website"
+   },
+   "souDeviceLimitTitleText": "Device limit reached",
+   "@souDeviceLimitTitleText": {
+      "description": "Text to warn the user that the device hard limit is reached"
+   },
+   "souDeviceLimitMessageText": "{PRODUCT_NAME} can run on a limited number of devices at a time based on your subscription. To use {PRODUCT_NAME} on this device, please pause it on another device.",
+   "@souDeviceLimitMessageText": {
+      "description": "Text to indicate that the product cannot be used on this device because the user has reached the device hard limit"
+   },
+   "souLearnMoreLinkText": "Learn more",
+   "@souLearnMoreLinkText": {
+      "description": "Link found in 'Device limit message text' to go to a page on support website"
+   },
+   "souUserInfoText": "User:",
+   "@souUserInfoText": {
+      "description": "User information text"
+   },
+   "souSignInAsDifferentUserLink": "Sign in as different user",
+   "@souSignInAsDifferentUserLink": {
+      "description": "Sign in as different user link text"
+   },
+   "souManageRemoteDevicesLinkText": "Manage remote devices",
+   "@souManageRemoteDevicesLinkText": {
+      "description": "Manage remote devices link text"
+   },
+   "souCheckAgainButton": "Check again",
+   "@souCheckAgainButton": {
+      "description": "Check Again button text"
+   },
+   "souProductOpenedText": "Product opened:",
+   "@souProductOpenedText": {
+      "description": "Text to indicate the time that the product was opened"
+   },
+   "souPauseProductText": "Pause product",
+   "@souPauseProductText": {
+      "description": "Pause product text"
+   },
+   "souProductPausedText": "Product is paused",
+   "@souProductPausedText": {
+      "description": "Text to indicate that the product is paused"
+   },
+   "errGenericTitle": "Licensing error",
+   "@errGenericTitle": {
+      "description": "Error message title"
+   },
+   "errGenericMainText": "An error occurred.",
+   "@errGenericMainText": {
+      "description": "Error message main text"
+   },
+   "errGenericContent": "Follow instructions in this <a target=\"_blank\" href=\"https://autode.sk/3v9hKf9\">troubleshooting tool</a> to fix this issue.",
+   "@errGenericContent": {
+      "description": "Error message content"
+   },
+   "errGenericHelpText": "<a target=\"_blank\" href=\"https://product-access.autodesk.com/licensing-generic-error\">How do I fix this?</a>",
+   "@errGenericHelpText": {
+      "description": "Error message help text"
+   },
+   "errNoLocalUserInfoTitle": "Licensing error",
+   "@errNoLocalUserInfoTitle": {
+      "description": "Error message title"
+   },
+   "errNoLocalUserInfoMainText": "It looks like you may not be connected to the internet. You must be online to verify your user information.",
+   "@errNoLocalUserInfoMainText": {
+      "description": "Error message main text"
+   },
+   "errNoLocalUserInfoContent": "Check your connection and try again.",
+   "@errNoLocalUserInfoContent": {
+      "description": "Error message content"
+   },
+   "errNoLocalUserInfoHelpText": "",
+   "@errNoLocalUserInfoHelpText": {
+      "description": "Error message help text"
+   },
+   "errAgentConnectTimedOutTitle": "Licensing Error",
+   "@errAgentConnectTimedOutTitle": {
+      "description": "Error message title"
+   },
+   "errAgentConnectTimedOutMainText": "Unable to connect with a Licensing component.",
+   "@errAgentConnectTimedOutMainText": {
+      "description": "Error message main text"
+   },
+   "errAgentConnectTimedOutContent": "Common causes include conflicting software such as antivirus software and firewall settings, permission issues, and internet connectivity.\n\nTo fix this issue, follow instructions in the link below.\n\nThe product will shut down.",
+   "@errAgentConnectTimedOutContent": {
+      "description": "Error message content"
+   },
+   "errAgentConnectTimedOutHelpText": "<a target=\"_blank\" href=\"https://www.autodesk.com/agent-30-sec-timeout\">How do I fix this?</a>",
+   "@errAgentConnectTimedOutHelpText": {
+      "description": "Error message help text"
+   },
+   "errLicenseRevokedAgentCrashTitle": "Licensing Error",
+   "@errLicenseRevokedAgentCrashTitle": {
+      "description": "Error message title"
+   },
+   "errLicenseRevokedAgentCrashMainText": "Unable to verify your license information.",
+   "@errLicenseRevokedAgentCrashMainText": {
+      "description": "Error message main text"
+   },
+   "errLicenseRevokedAgentCrashContent": "We need to make sure that you have a valid license to use this product.\nPlease select OK to quit and reopen the product to try to verify your license again.",
+   "@errLicenseRevokedAgentCrashContent": {
+      "description": "Error message content"
+   },
+   "errLicenseRevokedAgentCrashHelpText": "<a target=\"_blank\" href=\"https://www.autodesk.com/agent-disconnected\">How do I fix this?</a>",
+   "@errLicenseRevokedAgentCrashHelpText": {
+      "description": "Error message help text"
+   },
+   "errIdsdkClientObjectInvalidTitle": "Licensing Error",
+   "@errIdsdkClientObjectInvalidTitle": {
+      "description": "Error message title"
+   },
+   "errIdsdkClientObjectInvalidMainText": "We're unable to verify that you're signed in to use this product due to a system problem.",
+   "@errIdsdkClientObjectInvalidMainText": {
+      "description": "Error message main text"
+   },
+   "errIdsdkClientObjectInvalidContent": "",
+   "@errIdsdkClientObjectInvalidContent": {
+      "description": "Error message content"
+   },
+   "errIdsdkClientObjectInvalidHelpText": "<a target=\"_blank\" href=\"https://product-access.autodesk.com/identity-generic-error\">How do I fix this?</a>",
+   "@errIdsdkClientObjectInvalidHelpText": {
+      "description": "Error message help text"
+   }
+}

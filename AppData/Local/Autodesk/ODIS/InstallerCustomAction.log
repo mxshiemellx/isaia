@@ -1,0 +1,14 @@
+2025-10-23T09:32:12.245 [InstallerCustomAction: 33712, single] [InstallerCustomAction INFO] ======================== Start InstallerCustomAction ========================
+2025-10-23T09:32:12.245 [InstallerCustomAction: 33712, single] [InstallerCustomAction INFO] Version : 2.18.0.3
+2025-10-23T09:32:12.245 [InstallerCustomAction: 33712, single] [InstallerCustomAction INFO] OS-Name : Windows
+2025-10-23T09:32:12.246 [InstallerCustomAction: 33712, single] [InstallerCustomAction INFO] OS-Version : 10.0.26100
+2025-10-23T09:32:12.246 [InstallerCustomAction: 33712, single] [InstallerCustomAction INFO] OS-Locale : en-SG
+2025-10-23T09:32:12.246 [InstallerCustomAction: 33712, single] [InstallerCustomAction INFO] Running-Mode : admin
+2025-10-23T09:32:12.246 [InstallerCustomAction: 33712, single] [InstallerCustomAction INFO] Build-Mode : Release
+2025-10-23T09:32:12.246 [InstallerCustomAction: 33712, single] [InstallerCustomAction INFO] ==================================================================
+2025-10-23T09:32:12.246 [InstallerCustomAction: 33712, single] [InstallerCustomAction DEBUG] [ CustomActionManager::CustomActionManager ]   Printing parameters supplied to InstallerCustomAction [
+C:\PROGRA~1\Autodesk\AdODIS\V1\Setup\INSTAL~1.EXE --action postInstall --reboot 0  
+] 
+2025-10-23T09:32:12.247 [InstallerCustomAction: 33712, single] [InstallerCustomAction DEBUG] [ IsProcessAdmin ]   Unable to get token information to get buffer size. Error code: 122 
+2025-10-23T09:32:12.247 [InstallerCustomAction: 33712, single] [InstallerCustomAction DEBUG] [ Autodesk::DDAUtils::FileUtils::IsExecutableRunningFromKnownFolders ]   Executable is running from a known folder or its subdirectory: C:\Program Files 
+2025-10-23T09:32:12.316 [InstallerCustomAction: 33712, single] [InstallerCustomAction WARN] [ Autodesk::DDAUtils::SignatureUtils::IsSignedBySubjectName ]   CertQuery::File Name:[ C:\Program Files\Autodesk\AdODIS\V1\Setup\AdskAccessService.exe ] Subject:[ Autodesk, Inc ] Success 

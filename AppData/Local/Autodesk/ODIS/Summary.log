@@ -1,0 +1,262 @@
+******************** Install Summary ******************** 
+
+Bundle: Autodesk Maya 2026
+
+MtoA 5.5.3 for Windows (Core - Package)
+Install Error: 1035
+Error Context: 
+Install State: ABSENT
+
+Autodesk Maya 2026 (Core - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:35:35 2025
+		End time   : Thu Oct 23 09:45:03 2025
+		Total time : 9min28sec
+	install summary
+		Start time : Thu Oct 23 09:45:03 2025
+		End time   : Thu Oct 23 09:52:48 2025
+		Total time : 7min45sec
+
+Bifröst 2.14.1.0 (Optional - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:56:35 2025
+		End time   : Thu Oct 23 10:01:50 2025
+		Total time : 5min15sec
+	install summary
+		Start time : Thu Oct 23 10:01:51 2025
+		End time   : Thu Oct 23 10:02:32 2025
+		Total time : 41sec
+
+Substance (Core - Package)
+Install Error: 1035
+Error Context: 
+Install State: FAILED
+	download summary
+		Start time : Thu Oct 23 10:07:26 2025
+		End time   : Thu Jan  1 08:00:00 1970
+		Total time : 0sec
+
+Autodesk Installer (Core - Package)
+Install State: INSTALLED
+	install summary
+		Start time : Thu Oct 23 09:31:44 2025
+		End time   : Thu Oct 23 09:32:22 2025
+		Total time : 38sec
+
+Autodesk Access (Essential - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:52:48 2025
+		End time   : Thu Oct 23 09:56:19 2025
+		Total time : 3min31sec
+	install summary
+		Start time : Thu Oct 23 09:56:20 2025
+		End time   : Thu Oct 23 09:56:35 2025
+		Total time : 15sec
+
+Autodesk Genuine Service (Optional - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:56:35 2025
+		End time   : Thu Oct 23 10:07:05 2025
+		Total time : 10min30sec
+	install summary
+		Start time : Thu Oct 23 10:07:07 2025
+		End time   : Thu Oct 23 10:07:26 2025
+		Total time : 19sec
+
+Flow  Plugin for Maya (Optional - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:56:35 2025
+		End time   : Thu Oct 23 10:03:36 2025
+		Total time : 7min1sec
+	install summary
+		Start time : Thu Oct 23 10:03:36 2025
+		End time   : Thu Oct 23 10:04:03 2025
+		Total time : 27sec
+
+MayaUSD 0.33.0 (Optional - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:56:35 2025
+		End time   : Thu Oct 23 09:57:56 2025
+		Total time : 1min21sec
+	install summary
+		Start time : Thu Oct 23 09:57:57 2025
+		End time   : Thu Oct 23 09:58:30 2025
+		Total time : 33sec
+
+Flow (Optional - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:56:35 2025
+		End time   : Thu Oct 23 10:00:49 2025
+		Total time : 4min14sec
+	install summary
+		Start time : Thu Oct 23 10:00:50 2025
+		End time   : Thu Oct 23 10:01:01 2025
+		Total time : 11sec
+
+Flow Retopology for Maya 2026 (Optional - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:56:35 2025
+		End time   : Thu Oct 23 09:56:39 2025
+		Total time : 4sec
+	install summary
+		Start time : Thu Oct 23 09:56:40 2025
+		End time   : Thu Oct 23 09:56:45 2025
+		Total time : 5sec
+
+LookdevX (Optional - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:56:35 2025
+		End time   : Thu Oct 23 10:02:30 2025
+		Total time : 5min55sec
+	install summary
+		Start time : Thu Oct 23 10:02:32 2025
+		End time   : Thu Oct 23 10:02:34 2025
+		Total time : 2sec
+
+Identity Manager 1.0 1.15.3 English-US 64-Bit (Windows) (Core - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:33:16 2025
+		End time   : Thu Oct 23 09:34:31 2025
+		Total time : 1min15sec
+	install summary
+		Start time : Thu Oct 23 09:34:32 2025
+		End time   : Thu Oct 23 09:34:50 2025
+		Total time : 18sec
+
+Autodesk CER Service 7.1.9 Windows (Core - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:33:14 2025
+		End time   : Thu Oct 23 09:33:28 2025
+		Total time : 14sec
+	install summary
+		Start time : Thu Oct 23 09:33:28 2025
+		End time   : Thu Oct 23 09:33:31 2025
+		Total time : 3sec
+
+Microsoft Visual C++ 2015-2022 Redistributable (x64) (Core - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:26:36 2025
+		End time   : Thu Oct 23 09:33:03 2025
+		Total time : 6min27sec
+	install summary
+		Start time : Thu Oct 23 09:33:04 2025
+		End time   : Thu Oct 23 09:33:14 2025
+		Total time : 10sec
+
+ADP Desktop SDK (Core - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:26:36 2025
+		End time   : Thu Oct 23 09:33:10 2025
+		Total time : 6min34sec
+	install summary
+		Start time : Thu Oct 23 09:33:10 2025
+		End time   : Thu Oct 23 09:33:16 2025
+		Total time : 6sec
+
+Autodesk Licensing Service - 15.7.1.13908 - Win - Update (Core - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:33:16 2025
+		End time   : Thu Oct 23 09:34:29 2025
+		Total time : 1min13sec
+	install summary
+		Start time : Thu Oct 23 09:34:30 2025
+		End time   : Thu Oct 23 09:35:35 2025
+		Total time : 1min5sec
+
+Microsoft Visual C++ 2015-2022 Redistributable (x86) (Core - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:26:37 2025
+		End time   : Thu Oct 23 09:32:20 2025
+		Total time : 5min43sec
+	install summary
+		Start time : Thu Oct 23 09:32:22 2025
+		End time   : Thu Oct 23 09:32:47 2025
+		Total time : 25sec
+
+Microsoft Visual C++ 2015-2022 Redistributable (x64) (Core - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:26:36 2025
+		End time   : Thu Oct 23 09:33:03 2025
+		Total time : 6min27sec
+	install summary
+		Start time : Thu Oct 23 09:33:04 2025
+		End time   : Thu Oct 23 09:33:14 2025
+		Total time : 10sec
+
+ADP Desktop SDK (Core - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 09:26:36 2025
+		End time   : Thu Oct 23 09:33:10 2025
+		Total time : 6min34sec
+	install summary
+		Start time : Thu Oct 23 09:33:10 2025
+		End time   : Thu Oct 23 09:33:16 2025
+		Total time : 6sec
+
+**************************** End *************************** 
+
+
+******************** Install Summary ******************** 
+
+Bundle: Autodesk Maya 2026
+
+MtoA 5.5.3 for Windows (Core - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 10:21:36 2025
+		End time   : Thu Oct 23 10:21:58 2025
+		Total time : 22sec
+	install summary
+		Start time : Thu Oct 23 10:22:00 2025
+		End time   : Thu Oct 23 10:22:38 2025
+		Total time : 38sec
+
+Substance (Core - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Oct 23 10:21:36 2025
+		End time   : Thu Oct 23 10:21:59 2025
+		Total time : 23sec
+	install summary
+		Start time : Thu Oct 23 10:22:38 2025
+		End time   : Thu Oct 23 10:22:42 2025
+		Total time : 4sec
+
+**************************** End *************************** 
+
+
+******************** Install Summary ******************** 
+
+Bundle: Autodesk Genuine Service
+
+Autodesk Genuine Service (Core - Package)
+Install State: INSTALLED
+	download summary
+		Start time : Thu Dec 11 09:26:25 2025
+		End time   : Thu Dec 11 09:26:37 2025
+		Total time : 12sec
+	install summary
+		Start time : Thu Dec 11 09:26:38 2025
+		End time   : Thu Dec 11 09:27:36 2025
+		Total time : 58sec
+
+**************************** End *************************** 
+
+

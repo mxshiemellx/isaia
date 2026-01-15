@@ -1,0 +1,376 @@
+P3708 TMAIN 2025-01-31 20:58:29.482+8 [I] ======================[Launcher started]======================
+P3708 TMAIN 2025-01-31 20:58:29.483+8 [I] [System Info] Cpu: "13th Gen Intel(R) Core(TM) i7-13700H"
+P3708 TMAIN 2025-01-31 20:58:29.484+8 [I] [System Info] Gpu: ""
+P3708 TMAIN 2025-01-31 20:58:29.484+8 [I] [System Info] Memory: "Free 3582 MB / Total 16108 MB"
+P3708 TMAIN 2025-01-31 20:58:29.485+8 [I] [System Info] OS: "Windows 11 Version 2009 64bit"
+P3708 TMAIN 2025-01-31 20:58:29.485+8 [I] [System Info] Screen: "(1536 x 960) x 1 number"
+P3708 TMAIN 2025-01-31 20:58:29.486+8 [I] [System Info] Version: "10.41.656.1001"
+P3708 TMAIN 2025-01-31 20:58:29.486+8 [I] [System Info] GUID: ""
+P3708 TMAIN 2025-01-31 20:58:29.487+8 [I] [System Info] os_version: "10.0.22631"
+P3708 TMAIN 2025-01-31 20:58:29.719+8 [I] [QTWEBENGINEPROCESS_PATH]: "BlueStacksWeb.exe"
+P3708 TMAIN 2025-01-31 20:58:29.719+8 [I] [app run cmd]:  "C:\\Program Files (x86)\\BlueStacks X\\BlueStacks X.exe ; BlueStacksX:{} ; -fle=com.devsisters.ck ; "
+P3708 TMAIN 2025-01-31 20:58:29.720+8 [I] [BOOT]:[main] "C:\\Program Files (x86)\\BlueStacks X\\BlueStacks X.exe ; BlueStacksX:{} ; -fle=com.devsisters.ck ; "
+P3708 TMAIN 2025-01-31 20:58:29.721+8 [I] [AGENT] Starting Agent
+P3708 TMAIN 2025-01-31 20:58:29.721+8 [I] [AGENT] Agent bin do not exist.
+P3708 TMAIN 2025-01-31 20:58:29.723+8 [I] [OEM]  "nxt"
+P3708 TMAIN 2025-01-31 20:58:29.784+8 [I] [BOOT][P-Load S] "C:/Program Files (x86)/BlueStacks X/xplugins/AccountPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:30.177+8 [I] [BOOT][P-Load F] "C:/Program Files (x86)/BlueStacks X/xplugins/AccountPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:30.216+8 [I] [BOOT][P-Load S] "C:/Program Files (x86)/BlueStacks X/xplugins/BrowserPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:30.220+8 [I] [BOOT][P-Load F] "C:/Program Files (x86)/BlueStacks X/xplugins/BrowserPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:30.254+8 [I] [BOOT][P-Load S] "C:/Program Files (x86)/BlueStacks X/xplugins/BrowserWeb3Plugin.dll"
+P3708 TMAIN 2025-01-31 20:58:30.258+8 [I] [BOOT][P-Load F] "C:/Program Files (x86)/BlueStacks X/xplugins/BrowserWeb3Plugin.dll"
+P3708 TMAIN 2025-01-31 20:58:30.303+8 [I] [BOOT][P-Load S] "C:/Program Files (x86)/BlueStacks X/xplugins/BuriedpointPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:30.306+8 [I] [BOOT][P-Load F] "C:/Program Files (x86)/BlueStacks X/xplugins/BuriedpointPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:30.340+8 [I] [BOOT][P-Load S] "C:/Program Files (x86)/BlueStacks X/xplugins/CommandLinePlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:30.344+8 [I] [BOOT][P-Load F] "C:/Program Files (x86)/BlueStacks X/xplugins/CommandLinePlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:30.389+8 [I] [BOOT][P-Load S] "C:/Program Files (x86)/BlueStacks X/xplugins/HttpDaoMgrPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:30.392+8 [I] [BOOT][P-Load F] "C:/Program Files (x86)/BlueStacks X/xplugins/HttpDaoMgrPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:30.452+8 [I] [BOOT][P-Load S] "C:/Program Files (x86)/BlueStacks X/xplugins/MainWindowPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:30.502+8 [I] [BOOT][P-Load F] "C:/Program Files (x86)/BlueStacks X/xplugins/MainWindowPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:30.602+8 [W] QMetaObject::connectSlotsByName: No matching signal for on_pushButton_minibar_clicked()
+P3708 TMAIN 2025-01-31 20:58:30.603+8 [W] QMetaObject::connectSlotsByName: No matching signal for on_pushButton_refresh_clicked()
+P3708 TMAIN 2025-01-31 20:58:30.603+8 [W] QMetaObject::connectSlotsByName: No matching signal for on_hoverButton_quest_clicked()
+P3708 TMAIN 2025-01-31 20:58:30.626+8 [I] [BslMainWindow] "width=3072, height=1920, ratio=200"
+P3708 TMAIN 2025-01-31 20:58:32.197+8 [I] [BOOT][P-Load S] "C:/Program Files (x86)/BlueStacks X/xplugins/MyGamePlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:32.220+8 [I] [BOOT][P-Load F] "C:/Program Files (x86)/BlueStacks X/xplugins/MyGamePlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:32.296+8 [I] [BOOT][P-Load S] "C:/Program Files (x86)/BlueStacks X/xplugins/PcGamesPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:32.300+8 [I] [BOOT][P-Load F] "C:/Program Files (x86)/BlueStacks X/xplugins/PcGamesPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:32.356+8 [I] [BOOT][P-Load S] "C:/Program Files (x86)/BlueStacks X/xplugins/SearchPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:32.362+8 [I] [BOOT][P-Load F] "C:/Program Files (x86)/BlueStacks X/xplugins/SearchPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:32.420+8 [I] [BOOT][P-Load S] "C:/Program Files (x86)/BlueStacks X/xplugins/SettingPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:32.428+8 [I] [BOOT][P-Load F] "C:/Program Files (x86)/BlueStacks X/xplugins/SettingPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:32.485+8 [I] [BOOT][P-Load S] "C:/Program Files (x86)/BlueStacks X/xplugins/SimulatorMgrPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:32.499+8 [I] [BOOT][P-Load F] "C:/Program Files (x86)/BlueStacks X/xplugins/SimulatorMgrPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:32.503+8 [I] "app version: 10.41.656.1001"
+P3708 TMAIN 2025-01-31 20:58:32.607+8 [I] [BOOT][P-Load S] "C:/Program Files (x86)/BlueStacks X/xplugins/StrategyPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:32.610+8 [I] [BOOT][P-Load F] "C:/Program Files (x86)/BlueStacks X/xplugins/StrategyPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:32.781+8 [W] QFSFileEngine::open: No file name specified
+P3708 TMAIN 2025-01-31 20:58:32.782+8 [W] QFSFileEngine::open: No file name specified
+P3708 TMAIN 2025-01-31 20:58:32.873+8 [W] QFSFileEngine::open: No file name specified
+P3708 TMAIN 2025-01-31 20:58:32.875+8 [W] QFSFileEngine::open: No file name specified
+P3708 TMAIN 2025-01-31 20:58:33.000+8 [I] [CommandLine]: data=  "BlueStacksX:{}"
+P3708 TMAIN 2025-01-31 20:58:33.001+8 [I] [CommandLine]: data=  "-fle=com.devsisters.ck"
+P3708 TMAIN 2025-01-31 20:58:33.001+8 [I] [BOOT][P-Init S] "C:/Program Files (x86)/BlueStacks X/xplugins/BuriedpointPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:33.003+8 [I] [BOOT][P-Init F] "C:/Program Files (x86)/BlueStacks X/xplugins/BuriedpointPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:33.004+8 [I] [BOOT][P-Init S] "C:/Program Files (x86)/BlueStacks X/xplugins/SimulatorMgrPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:33.021+8 [W] QObject::moveToThread: Cannot move objects with a parent
+P3708 TMAIN 2025-01-31 20:58:33.023+8 [I] [GRM]Start Download Grm Files
+P3708 T5B94 2025-01-31 20:58:33.024+8 [I] Number of threads created:  40
+P3708 TMAIN 2025-01-31 20:58:33.025+8 [I] [BOOT][P-Init F] "C:/Program Files (x86)/BlueStacks X/xplugins/SimulatorMgrPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:33.025+8 [I] [BOOT][P-Init S] "C:/Program Files (x86)/BlueStacks X/xplugins/HttpDaoMgrPlugin.dll"
+P3708 T8758 2025-01-31 20:58:33.026+8 [I] [SimUpgradeNetworkManager] checkUpdates "5.21.656.1001" "10.41.656.1001"
+P3708 TMAIN 2025-01-31 20:58:33.028+8 [I] [BOOT][CDN]: Get cdn cached apis, url=  "https://cloud-api-cdn.bluestacks.com/get_cdn_cached_apis?player_version=5.21.656.1001&oem=nxt&locale=en&country=US"
+P3708 TMAIN 2025-01-31 20:58:33.028+8 [I] [BOOT][P-Init F] "C:/Program Files (x86)/BlueStacks X/xplugins/HttpDaoMgrPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:33.029+8 [I] [BOOT][P-Init S] "C:/Program Files (x86)/BlueStacks X/xplugins/MainWindowPlugin.dll"
+P3708 T62A0 2025-01-31 20:58:33.406+8 [I] [BOOT][CDN]: Get cdn cached apis, success
+P3708 T62A0 2025-01-31 20:58:33.406+8 [I] [BOOT][CDN]: url:  "/app/icon"  host:  "https://cloud-api-cdn.bluestacks.com"
+P3708 T62A0 2025-01-31 20:58:33.407+8 [I] [BOOT][CDN]: url:  "/app_player/get_apps_image_preference"  host:  "https://cloud-api-cdn.bluestacks.com"
+P3708 T62A0 2025-01-31 20:58:33.407+8 [I] [BOOT][CDN]: url:  "/app_player/get_game_onboarding_data"  host:  "https://cloud-api-cdn.bluestacks.com"
+P3708 T62A0 2025-01-31 20:58:33.407+8 [I] [BOOT][CDN]: url:  "/appcenter/game_center_home"  host:  "https://cloud-api-cdn.bluestacks.com"
+P3708 T804C 2025-01-31 20:58:33.630+8 [I] [GRM]Grm File Downloaded Finished
+P3708 T804C 2025-01-31 20:58:33.631+8 [I] [BOOT][start] Grm Config File Downloaded started
+P3708 T2CA8 2025-01-31 20:58:33.632+8 [I] [UPDATE]Using internet update
+P3708 T2CA8 2025-01-31 20:58:33.632+8 [I] [UPDATE]Returned local BS5 compatible true
+P3708 T2CA8 2025-01-31 20:58:33.632+8 [I] [UPDATE]Returned local BS5 version: "5.21.656.1001"
+P3708 T2CA8 2025-01-31 20:58:33.633+8 [I] [UPDATE]No remote BS5 version returned
+P3708 T2CA8 2025-01-31 20:58:33.634+8 [I] [VTX] Vtx detected with  false
+P3708 T2CA8 2025-01-31 20:58:33.635+8 [I] [VTX] Engine config reading raw mode of 0
+P3708 T2CA8 2025-01-31 20:58:33.636+8 [I] [VTX] Raw mode is set to  false from Engine config file
+P3708 T2CA8 2025-01-31 20:58:33.637+8 [I] [UPDATE]Default image for virtual box is set to "Pie64"
+P3708 T2CA8 2025-01-31 20:58:33.638+8 [I] [UPDATE]Default image for Hyper-V is set to "Pie64"
+P3708 T2CA8 2025-01-31 20:58:33.638+8 [I] [UPDATE]Returned supported player images
+P3708 TMAIN 2025-01-31 20:58:33.739+8 [W] QObject::connect: signal not found in BSHistory
+P3708 T2064 2025-01-31 20:58:33.967+8 [I] [GRM]Grm Config File Downloaded Finished
+P3708 T2064 2025-01-31 20:58:33.968+8 [I] [BOOT][finish] Grm Config File Downloaded Finished
+P3708 TMAIN 2025-01-31 20:58:34.026+8 [W] QMetaObject::connectSlotsByName: No matching signal for on_radioButton_back_clicked()
+P3708 TMAIN 2025-01-31 20:58:34.027+8 [W] QMetaObject::connectSlotsByName: No matching signal for on_radioButton_mgr_clicked()
+P3708 TMAIN 2025-01-31 20:58:34.778+8 [W] QFSFileEngine::open: No file name specified
+P3708 TMAIN 2025-01-31 20:58:34.779+8 [W] QFSFileEngine::open: No file name specified
+P3708 TMAIN 2025-01-31 20:58:34.780+8 [W] QFSFileEngine::open: No file name specified
+P3708 TMAIN 2025-01-31 20:58:34.847+8 [W] QFSFileEngine::open: No file name specified
+P3708 TMAIN 2025-01-31 20:58:34.849+8 [W] QFSFileEngine::open: No file name specified
+P3708 TMAIN 2025-01-31 20:58:34.849+8 [W] QFSFileEngine::open: No file name specified
+P3708 TMAIN 2025-01-31 20:58:34.866+8 [I] [BOOT][start]:  booting view
+P3708 TMAIN 2025-01-31 20:58:36.082+8 [I] [BOOT][start]: [home webengine] set url:  "https://bsxplayer.bluestacks.com/v7"
+P3708 TMAIN 2025-01-31 20:58:36.159+8 [I] domain test host:  "bsxplayer.bluestacks.com"
+P3708 TMAIN 2025-01-31 20:58:36.159+8 [I] [Update] request country code url=  "https://cloud.bluestacks.com/api/getcountryforip"
+P3708 TMAIN 2025-01-31 20:58:36.160+8 [I] [BOOT][P-Init F] "C:/Program Files (x86)/BlueStacks X/xplugins/MainWindowPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.160+8 [I] [BOOT][P-Init S] "C:/Program Files (x86)/BlueStacks X/xplugins/CommandLinePlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.160+8 [I] [BOOT][P-Init F] "C:/Program Files (x86)/BlueStacks X/xplugins/CommandLinePlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.162+8 [I] [BOOT][P-Init S] "C:/Program Files (x86)/BlueStacks X/xplugins/BrowserWeb3Plugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.163+8 [I] [BOOT][P-Init F] "C:/Program Files (x86)/BlueStacks X/xplugins/BrowserWeb3Plugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.163+8 [I] [BOOT][P-Init S] "C:/Program Files (x86)/BlueStacks X/xplugins/BrowserPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.164+8 [I] [BOOT][P-Init F] "C:/Program Files (x86)/BlueStacks X/xplugins/BrowserPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.164+8 [I] [BOOT][P-Init S] "C:/Program Files (x86)/BlueStacks X/xplugins/AccountPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.428+8 [I] [BOOT][P-Init F] "C:/Program Files (x86)/BlueStacks X/xplugins/AccountPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.429+8 [I] [BOOT][P-Init S] "C:/Program Files (x86)/BlueStacks X/xplugins/MyGamePlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.430+8 [I] [WebManager] switchPage: "home"
+P3708 TMAIN 2025-01-31 20:58:36.447+8 [I] [BOOT][P-Init F] "C:/Program Files (x86)/BlueStacks X/xplugins/MyGamePlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.448+8 [I] [BOOT][P-Init S] "C:/Program Files (x86)/BlueStacks X/xplugins/StrategyPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.448+8 [I] [BOOT][P-Init F] "C:/Program Files (x86)/BlueStacks X/xplugins/StrategyPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.449+8 [I] [BOOT][P-Init S] "C:/Program Files (x86)/BlueStacks X/xplugins/PcGamesPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.449+8 [I] [BOOT][P-Init F] "C:/Program Files (x86)/BlueStacks X/xplugins/PcGamesPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.450+8 [I] [BOOT][P-Init S] "C:/Program Files (x86)/BlueStacks X/xplugins/SettingPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.450+8 [I] [BOOT][P-Init F] "C:/Program Files (x86)/BlueStacks X/xplugins/SettingPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.450+8 [I] [BOOT][P-Init S] "C:/Program Files (x86)/BlueStacks X/xplugins/SearchPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.450+8 [I] [BOOT][P-Init F] "C:/Program Files (x86)/BlueStacks X/xplugins/SearchPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.451+8 [I] [BOOT][P-Boot S] "C:/Program Files (x86)/BlueStacks X/xplugins/SearchPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.451+8 [I] [BOOT][P-Boot F] "C:/Program Files (x86)/BlueStacks X/xplugins/SearchPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.452+8 [I] [BOOT][P-Boot S] "C:/Program Files (x86)/BlueStacks X/xplugins/SettingPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.452+8 [I] [SETTING] Play game strategy type is set to:  3
+P3708 TMAIN 2025-01-31 20:58:36.454+8 [I] [BOOT][P-Boot F] "C:/Program Files (x86)/BlueStacks X/xplugins/SettingPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.454+8 [I] [BOOT][P-Boot S] "C:/Program Files (x86)/BlueStacks X/xplugins/PcGamesPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.455+8 [I] [BOOT][P-Boot F] "C:/Program Files (x86)/BlueStacks X/xplugins/PcGamesPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.455+8 [I] [BOOT][P-Boot S] "C:/Program Files (x86)/BlueStacks X/xplugins/BuriedpointPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.460+8 [I] [BOOT][P-Boot F] "C:/Program Files (x86)/BlueStacks X/xplugins/BuriedpointPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.460+8 [I] [BOOT][P-Boot S] "C:/Program Files (x86)/BlueStacks X/xplugins/StrategyPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.461+8 [I] [BOOT][P-Boot F] "C:/Program Files (x86)/BlueStacks X/xplugins/StrategyPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.461+8 [I] [BOOT][P-Boot S] "C:/Program Files (x86)/BlueStacks X/xplugins/HttpDaoMgrPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.461+8 [I] [BOOT][P-Boot F] "C:/Program Files (x86)/BlueStacks X/xplugins/HttpDaoMgrPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.462+8 [I] [BOOT][P-Boot S] "C:/Program Files (x86)/BlueStacks X/xplugins/MainWindowPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.472+8 [I] [BOOT][P-Boot F] "C:/Program Files (x86)/BlueStacks X/xplugins/MainWindowPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.472+8 [I] [BOOT][P-Boot S] "C:/Program Files (x86)/BlueStacks X/xplugins/MyGamePlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.506+8 [I] [ImpressionManager]: Send total sizes: 0 number of types: 0
+P3708 TMAIN 2025-01-31 20:58:36.506+8 [I] [GAMEINF] Getting bst shell app list.
+P3708 TMAIN 2025-01-31 20:58:36.507+8 [I] [EBForm] Getting nowbux data.
+P3708 TMAIN 2025-01-31 20:58:36.508+8 [I] [BOOT][P-Boot F] "C:/Program Files (x86)/BlueStacks X/xplugins/MyGamePlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.508+8 [I] [BOOT][P-Boot S] "C:/Program Files (x86)/BlueStacks X/xplugins/AccountPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.508+8 [I] [BOOT][P-Boot F] "C:/Program Files (x86)/BlueStacks X/xplugins/AccountPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.510+8 [I] [BOOT][P-Boot S] "C:/Program Files (x86)/BlueStacks X/xplugins/BrowserPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.510+8 [I] [BOOT][P-Boot F] "C:/Program Files (x86)/BlueStacks X/xplugins/BrowserPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.510+8 [I] [BOOT][P-Boot S] "C:/Program Files (x86)/BlueStacks X/xplugins/BrowserWeb3Plugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.511+8 [I] [BOOT][P-Boot F] "C:/Program Files (x86)/BlueStacks X/xplugins/BrowserWeb3Plugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.512+8 [I] [BOOT][P-Boot S] "C:/Program Files (x86)/BlueStacks X/xplugins/CommandLinePlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.512+8 [I] [BOOT][P-Boot F] "C:/Program Files (x86)/BlueStacks X/xplugins/CommandLinePlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.512+8 [I] [BOOT][P-Boot S] "C:/Program Files (x86)/BlueStacks X/xplugins/SimulatorMgrPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.513+8 [I] [HYPER_V] Machine Virtualization deceted Hyper-V
+P3708 TMAIN 2025-01-31 20:58:36.513+8 [I] [BOOT][P-Boot F] "C:/Program Files (x86)/BlueStacks X/xplugins/SimulatorMgrPlugin.dll"
+P3708 TMAIN 2025-01-31 20:58:36.513+8 [I] [CommandLine]: data=  "BlueStacksX:{}"
+P3708 TMAIN 2025-01-31 20:58:36.517+8 [I] [CommandLine]: data=  "-fle=com.devsisters.ck"
+P3708 TMAIN 2025-01-31 20:58:36.614+8 [I] [FLE] play  "" "com.devsisters.ck"
+P3708 TMAIN 2025-01-31 20:58:36.615+8 [I] [GAME_INSTALL] requesting package download url for "com.devsisters.ck"
+P3708 TMAIN 2025-01-31 20:58:36.616+8 [I] [GAME_INSTALL] Request sent
+P3708 TMAIN 2025-01-31 20:58:36.616+8 [I] player url:  "https://cdn-bgp.bluestacks.com/bgp/fle_images/boot_promo/com.devsisters.ck/1.jpg"
+P3708 T7A80 2025-01-31 20:58:36.617+8 [I] Using VLC Player
+P3708 TMAIN 2025-01-31 20:58:36.617+8 [I] [FLE] execute later...
+P3708 TMAIN 2025-01-31 20:58:36.618+8 [I] [Account] auto logining: false
+P3708 TMAIN 2025-01-31 20:58:36.619+8 [I] [FLE] Get premium apps info url =  "https://cloud.bluestacks.com/appcenter/get_bsx_premium_apps?oem=nxt" post data.. "source=bstx&oem=nxt&bsxversion=10.41.656.1001&guid&locale=en-US"
+P3708 TMAIN 2025-01-31 20:58:36.692+8 [I] [Update] can enter mainwindow.
+P3708 TMAIN 2025-01-31 20:58:36.692+8 [I] [UPDATE]Empty download url in quick download.
+P3708 TMAIN 2025-01-31 20:58:36.694+8 [I] [BRIDGE]Bridge url found in engine updates-current
+P3708 T6374 2025-01-31 20:58:36.695+8 [I] "[BRIDGE]Start downloading bridge file: BridgeTemp_5.21.656.1001.7z"
+P3708 TMAIN 2025-01-31 20:58:36.695+8 [I] [BOOT][start]: [Get app_image_preference configuration] url=  "https://cloud-api-cdn.bluestacks.com/app_player/get_apps_image_preference?player_version=5.21.656.1001&oem=nxt&locale=en&device_cpu_cores=20&device_memory=16108&country=US" post data.. "player_version=5.21.656.1001&oem=nxt&locale=en&device_cpu_cores=20&device_memory=16108&country=US"
+P3708 TMAIN 2025-01-31 20:58:36.697+8 [I] [GRM]Grm Download System Finished with success
+P3708 TMAIN 2025-01-31 20:58:36.891+8 [W] "Wrong GlMode of AGA_DX ofcom.garena.game.ftmtw"
+P3708 TMAIN 2025-01-31 20:58:36.892+8 [W] "Wrong GlMode of AGA_DX ofcom.garena.game.ftmtw"
+P3708 TMAIN 2025-01-31 20:58:36.893+8 [W] "Wrong GlMode of AGA_DX ofcom.garena.game.ftmtw"
+P3708 TMAIN 2025-01-31 20:58:36.908+8 [W] "Wrong GlMode of AGA_DX ofcom.firstmeetgame.fairytailtw.gp"
+P3708 TMAIN 2025-01-31 20:58:36.909+8 [W] "Wrong GlMode of AGA_DX ofcom.firstmeetgame.fairytailtw.gp"
+P3708 TMAIN 2025-01-31 20:58:36.910+8 [W] "Wrong GlMode of AGA_DX ofcom.firstmeetgame.fairytailtw.gp"
+P3708 TMAIN 2025-01-31 20:58:37.000+8 [W] "Wrong GlMode of AGA_DX ofcom.SnipeGames.MaidMaster"
+P3708 TMAIN 2025-01-31 20:58:37.001+8 [W] "Wrong GlMode of AGA_DX ofcom.SnipeGames.MaidMaster"
+P3708 TMAIN 2025-01-31 20:58:37.121+8 [I] [GRM] Reading Grm file finished with 422 ms
+P3708 TMAIN 2025-01-31 20:58:37.121+8 [I] [GRM] Grm resolved with 1179
+P3708 TMAIN 2025-01-31 20:58:37.122+8 [I] [GRM] Grm resolved BS5 update with 1
+P3708 T6770 2025-01-31 20:58:37.171+8 [W] content-type missing in HTTP POST, defaulting to application/x-www-form-urlencoded. Use QNetworkRequest::setHeader() to fix this problem.
+P3708 TMAIN 2025-01-31 20:58:37.180+8 [W] Could not parse stylesheet of object WaveButton(0xf404710, name = "pushButton_next")
+P3708 TMAIN 2025-01-31 20:58:37.181+8 [W] Could not parse stylesheet of object WaveButton(0xf404710, name = "pushButton_next")
+P3708 TMAIN 2025-01-31 20:58:37.439+8 [W] QFSFileEngine::open: No file name specified
+P3708 T3E78 2025-01-31 20:58:37.492+8 [I] banner download finished: "https___cdn-bgp.bluestacks.com_bgp_fle_images_boot_promo_com.devsisters.ck_1.jpg"
+P3708 T1C14 2025-01-31 20:58:37.549+8 [I] [PlayerMode] country code is:  "SG"
+P3708 T1C14 2025-01-31 20:58:37.550+8 [I] [BOOT][finish]:  "country code"
+P3708 T1C14 2025-01-31 20:58:37.551+8 [I] [GAMEINF] Getting Cpi games list.
+P3708 T1C14 2025-01-31 20:58:37.551+8 [I] [GAMEINF] Cpi game info requested with country code: "SG"
+P3708 T75E8 2025-01-31 20:58:37.581+8 [I] [STATS]STATS: get_features_info -> 200 {"wallet": {"location": ["topbar"]}, "web3": {"location": ["sidebar"]}, "nowbux": {"location": ["topbar"]}, "loginskip": {"location": ""}}
+P3708 T7820 2025-01-31 20:58:37.588+8 [I] [STATS]STATS: {f5d36f07-93b8-4d5c-bf6d-210b53422886} -> 200 
+P3708 T18D8 2025-01-31 20:58:37.590+8 [I] [Nowgg] downResult  "boot_time_data"
+P3708 T18D8 2025-01-31 20:58:37.591+8 [I] [Nowgg] autoLogin type= 1
+P3708 T1304 2025-01-31 20:58:37.592+8 [I] [GAMEINF] bst shell apps responsed
+P3708 T1304 2025-01-31 20:58:37.592+8 [I] [GAMEINF] Getting bst shell apps finished with length 2
+P3708 T2040 2025-01-31 20:58:37.684+8 [I] [GAMEINF] NowBux responsed
+P3708 T2040 2025-01-31 20:58:37.685+8 [I] [GAMEINF] Getting NowBux finished
+P3708 T7ACC 2025-01-31 20:58:37.717+8 [I] [GAME_INSTALL] Request responsed for "com.devsisters.ck"
+P3708 T7ACC 2025-01-31 20:58:37.717+8 [I] [GAME_INSTALL] Url:  ""
+P3708 T5594 2025-01-31 20:58:37.797+8 [I] [FLE] Get premium apps info success
+P3708 TMAIN 2025-01-31 20:58:37.920+8 [I] load url:  "https://bsxplayer.bluestacks.com/v7/home"
+P3708 T47AC 2025-01-31 20:58:38.625+8 [I] [VTX] Vtx detected with  false
+P3708 T47AC 2025-01-31 20:58:38.625+8 [I] [VTX] vtx off but hpv on, setting to true
+P3708 T47AC 2025-01-31 20:58:38.626+8 [I] [BOOT][finish]: [Get app image preference] success
+P3708 T7A80 2025-01-31 20:58:38.807+8 [I] [DB] vlc init
+P3708 T7054 2025-01-31 20:58:38.881+8 [I] [GAMEINF] Cpi games responsed
+P3708 T7054 2025-01-31 20:58:38.882+8 [I] [GAMEINF] Getting cpi games finished with length 43
+P3708 TMAIN 2025-01-31 20:58:38.989+8 [W] Could not parse stylesheet of object WaveButton(0xf404710, name = "pushButton_next")
+P3708 TMAIN 2025-01-31 20:58:39.618+8 [I] [FLE] get apk url
+P3708 TMAIN 2025-01-31 20:58:39.619+8 [I] [FLE] booting logining
+P3708 TMAIN 2025-01-31 20:58:39.641+8 [I] [BOOT][start]: [Get promote popup info] url=  "https://cloud.bluestacks.com/launcher/boot_promotions?oem=nxt" 	sendBytes:  "bsx_install_date=2025-01-31&bsx_last_launch_date=&launcher_guid=b466f07a-f9fb-4125-b7fb-5c0508ffd5c9&launcher_version=10.41.656.1001&guid=3174d2db-3350-44f7-8bce-014dd9e6a838&player_version=5.21.656.1001&player_machine_id=3174d2db-3350-44f7-8bce-014dd9e6a838&player_version_machine_id=77653448-d262-428b-844f-560c3ce842ea&email=&campaign_md5=5ccc897c014802dfe44794d30b09e849&campaign_name=ap-cookie-run-kingdom-us&locale=en-US&device_cpu=20&device_memory=16108&oem=nxt&installed_apps=[]&package=com.devsisters.ck"
+P3708 TMAIN 2025-01-31 20:58:39.647+8 [I] [FLE] APK URL: ""
+P3708 TMAIN 2025-01-31 20:58:39.647+8 [I] [BOOT][finish]:  "home web page"
+P3708 TMAIN 2025-01-31 20:58:40.020+8 [W] Property 'content'' of object 'WebBridge' has no notify signal and is not constant, value updates in HTML will be broken!
+P3708 T6C80 2025-01-31 20:58:40.051+8 [I] [BOOT][finish]: [Get promote popup info] success
+P3708 T6C80 2025-01-31 20:58:40.052+8 [I] [BOOT][finish]: [Get promote popup info] success [promotion count: ] 0
+P3708 T6C80 2025-01-31 20:58:40.052+8 [I] [BOOT][finish]:  "home web page"
+P3708 T526C 2025-01-31 20:58:40.055+8 [I] [STATS]STATS: {8566ed7e-eeed-47e6-b1af-b27f974ed2a8} -> 200 
+P3708 TMAIN 2025-01-31 20:58:40.148+8 [I] [BOOT][finish]: [home webengine] load success
+P3708 TMAIN 2025-01-31 20:58:40.756+8 [W] Timer 'Router switch time cost.' does not exist
+P3708 TMAIN 2025-01-31 20:58:40.839+8 [I] player url:  ""
+P3708 T5234 2025-01-31 20:58:40.841+8 [I] Using VLC Player
+P3708 T5234 2025-01-31 20:58:40.856+8 [I] [DB] vlc init
+P3708 TMAIN 2025-01-31 20:58:41.079+8 [I] [WebBrowser]: event:getGamepadsStatus; undefined.
+P3708 TMAIN 2025-01-31 20:58:41.102+8 [I] [Account] event:  "getUserInfo"  data:  QJsonObject({"callbackEvent":"onUserInfoChange","event":"getUserInfo","ga":{},"page":0})
+P3708 TMAIN 2025-01-31 20:58:41.134+8 [I] [BOOT][finish]:  "home web page"
+P3708 TMAIN 2025-01-31 20:58:41.135+8 [I] [BOOT][finish]:  booting view
+P3708 T7380 2025-01-31 20:58:41.137+8 [I] [BRIDGE]Bridge file downloading finished with success
+P3708 TMAIN 2025-01-31 20:58:41.145+8 [I] [WebManager] switchPage: "home"
+P3708 T7380 2025-01-31 20:58:41.193+8 [I] "[BridgeDynamicLoader] Bridge's zip file was retried to download 0 times."
+P3708 T7380 2025-01-31 20:58:41.195+8 [I] "[BRIDGE]Start extracting bridge file: BridgeTemp_5.21.656.1001.7z"
+P3708 TMAIN 2025-01-31 20:58:41.242+8 [I] [enter mainwindow.......]
+P3708 TMAIN 2025-01-31 20:58:41.323+8 [I] [PlayerMode] Remove the cloud mode function module.
+P3708 TMAIN 2025-01-31 20:58:41.324+8 [I] [FLE] App Preference Call completed, starting FLE.
+P3708 TMAIN 2025-01-31 20:58:41.325+8 [I] [FLE] execute  "" "com.devsisters.ck"
+P3708 TMAIN 2025-01-31 20:58:41.325+8 [I] [MyGamePlugin play]: "" , "com.devsisters.ck" , 1 , 1
+P3708 TMAIN 2025-01-31 20:58:41.328+8 [I] [VTX] Vtx detected with  false
+P3708 TMAIN 2025-01-31 20:58:41.328+8 [I] [VTX] vtx off but hpv on, setting to true
+P3708 TMAIN 2025-01-31 20:58:41.584+8 [I] [Astrill] AsProxy ==  false
+P3708 TMAIN 2025-01-31 20:58:41.588+8 [I] [VTX] Vtx detected with  false
+P3708 TMAIN 2025-01-31 20:58:41.589+8 [I] [VTX] vtx off but hpv on, setting to true
+P3708 TMAIN 2025-01-31 20:58:41.593+8 [I] [BRIDGE]Bridge not ready. BS5 ready.
+P3708 TMAIN 2025-01-31 20:58:41.594+8 [I] [BRIDGE]Initializing App Player.
+P3708 T7380 2025-01-31 20:58:41.941+8 [I] [BRIDGE]Bridge file extracted with 0
+P3708 TMAIN 2025-01-31 20:58:41.954+8 [I] [Popup] Time out: 2000
+P3708 TMAIN 2025-01-31 20:58:41.960+8 [I] [BslMainWindow] Clean up the memory.
+P3708 T52A8 2025-01-31 20:58:42.262+8 [I] [STATS]STATS: {964884d6-dfa4-4a29-87da-267bf068145f} -> 200 
+P3708 T2358 2025-01-31 20:58:42.263+8 [I] [STATS]STATS: {9602fcaa-23f1-4a03-9848-dc977a3df220} -> 200 
+P3708 T8758 2025-01-31 20:58:42.292+8 [I] [SimUpgradeNetworkManager] checkUpdates "5.21.656.1001" "10.41.656.1001"
+P3708 TMAIN 2025-01-31 20:58:42.449+8 [W] "Wrong GlMode of AGA_DX ofcom.garena.game.ftmtw"
+P3708 TMAIN 2025-01-31 20:58:42.450+8 [W] "Wrong GlMode of AGA_DX ofcom.garena.game.ftmtw"
+P3708 TMAIN 2025-01-31 20:58:42.451+8 [W] "Wrong GlMode of AGA_DX ofcom.garena.game.ftmtw"
+P3708 TMAIN 2025-01-31 20:58:42.469+8 [W] "Wrong GlMode of AGA_DX ofcom.firstmeetgame.fairytailtw.gp"
+P3708 TMAIN 2025-01-31 20:58:42.470+8 [W] "Wrong GlMode of AGA_DX ofcom.firstmeetgame.fairytailtw.gp"
+P3708 TMAIN 2025-01-31 20:58:42.471+8 [W] "Wrong GlMode of AGA_DX ofcom.firstmeetgame.fairytailtw.gp"
+P3708 TMAIN 2025-01-31 20:58:42.561+8 [W] "Wrong GlMode of AGA_DX ofcom.SnipeGames.MaidMaster"
+P3708 TMAIN 2025-01-31 20:58:42.562+8 [W] "Wrong GlMode of AGA_DX ofcom.SnipeGames.MaidMaster"
+P3708 TMAIN 2025-01-31 20:58:42.623+8 [I] [GRM] Reading Grm file finished with 330 ms
+P3708 TMAIN 2025-01-31 20:58:42.624+8 [I] [GRM] Grm resolved with 1179
+P3708 TMAIN 2025-01-31 20:58:42.625+8 [I] [GRM] Grm resolved BS5 update with 1
+P3708 TMAIN 2025-01-31 20:58:42.626+8 [I] [BRIDGE]Loading Bridge...  "C:/Users/isaia/AppData/Local/BlueStacks X/Bridge/5.21.656.1001/HD-Bridge-Native.dll" with
+P3708 TMAIN 2025-01-31 20:58:42.645+8 [I] true...
+P3708 TMAIN 2025-01-31 20:58:42.651+8 [I] [BRIDGE]set account ins: ""  uid: ""  token: ""
+P3708 TMAIN 2025-01-31 20:58:42.660+8 [I] [Nowgg] autoLogin type= 0
+P3708 TMAIN 2025-01-31 20:58:42.661+8 [I] [Login] status:  6
+P3708 TMAIN 2025-01-31 20:58:42.661+8 [I] [Account] handle signout
+P3708 TMAIN 2025-01-31 20:58:42.662+8 [I] [Account] updateUserInfo:  false
+P3708 TMAIN 2025-01-31 20:58:42.663+8 [I] [Account] event:  "Login"  data:  QJsonObject({"avatar":"","login":false})
+P3708 TMAIN 2025-01-31 20:58:42.667+8 [I] [BridgeDynamicLoader] Start detecting whether the bridge api fails to load.
+P3708 T0AD8 2025-01-31 20:58:42.680+8 [I] [UPDATE]Using internet update
+P3708 T0AD8 2025-01-31 20:58:42.681+8 [I] [UPDATE]Returned local BS5 compatible true
+P3708 T0AD8 2025-01-31 20:58:42.682+8 [I] [UPDATE]Returned local BS5 version: "5.21.656.1001"
+P3708 T0AD8 2025-01-31 20:58:42.683+8 [I] [UPDATE]No remote BS5 version returned
+P3708 T0AD8 2025-01-31 20:58:42.685+8 [I] [VTX] Vtx detected with  false
+P3708 T0AD8 2025-01-31 20:58:42.686+8 [I] [VTX] vtx off but hpv on, setting to true
+P3708 T0AD8 2025-01-31 20:58:42.690+8 [I] [UPDATE]Default image for virtual box is set to "Pie64"
+P3708 T0AD8 2025-01-31 20:58:42.690+8 [I] [UPDATE]Default image for Hyper-V is set to "Pie64"
+P3708 T0AD8 2025-01-31 20:58:42.691+8 [I] [UPDATE]Returned supported player images
+P3708 TMAIN 2025-01-31 20:58:43.234+8 [W] QMetaObject::connectSlotsByName: No matching signal for on_pushButton_viewAll_clicked()
+P3708 TMAIN 2025-01-31 20:58:43.236+8 [W] QMetaObject::connectSlotsByName: No matching signal for on_pushButton_title_clicked()
+P3708 TMAIN 2025-01-31 20:58:43.238+8 [W] QMetaObject::connectSlotsByName: No matching signal for on_pushButton_default_clicked()
+P3708 TMAIN 2025-01-31 20:58:43.435+8 [I] [BRIDGE]Bridge locale changed to "en-US"
+P3708 TMAIN 2025-01-31 20:58:43.437+8 [I] [UPDATE]Empty download url in quick download.
+P3708 TMAIN 2025-01-31 20:58:43.440+8 [I] [BRIDGE]Bridge file found! Loading bridge file...
+P3708 TMAIN 2025-01-31 20:58:43.450+8 [I] Bridge unloaded with true
+P3708 TMAIN 2025-01-31 20:58:43.452+8 [I] [BRIDGE]Loading Bridge...  "C:/Users/isaia/AppData/Local/BlueStacks X/Bridge/5.21.656.1001/HD-Bridge-Native.dll" with
+P3708 TMAIN 2025-01-31 20:58:43.473+8 [I] true...
+P3708 TMAIN 2025-01-31 20:58:43.483+8 [I] [BRIDGE]set account ins: ""  uid: ""  token: ""
+P3708 TMAIN 2025-01-31 20:58:43.497+8 [I] [Nowgg] autoLogin type= 0
+P3708 TMAIN 2025-01-31 20:58:43.499+8 [I] [Login] status:  6
+P3708 TMAIN 2025-01-31 20:58:43.500+8 [I] [Account] handle signout
+P3708 TMAIN 2025-01-31 20:58:43.501+8 [I] [Account] updateUserInfo:  false
+P3708 TMAIN 2025-01-31 20:58:43.501+8 [I] [Account] event:  "Login"  data:  QJsonObject({"avatar":"","login":false})
+P3708 TMAIN 2025-01-31 20:58:43.507+8 [I] [BridgeDynamicLoader] Start detecting whether the bridge api fails to load.
+P3708 TMAIN 2025-01-31 20:58:44.069+8 [I] [BOOT][start]: [Get app_image_preference configuration] url=  "https://cloud-api-cdn.bluestacks.com/app_player/get_apps_image_preference?player_version=5.21.656.1001&oem=nxt&locale=en&device_cpu_cores=20&device_memory=16108&country=SG" post data.. "player_version=5.21.656.1001&oem=nxt&locale=en&device_cpu_cores=20&device_memory=16108&country=SG"
+P3708 TMAIN 2025-01-31 20:58:44.193+8 [I] [Popup] Show Promote Popup: true
+P3708 TMAIN 2025-01-31 20:58:44.194+8 [I] [GAME_INSTALL] requesting package download url for "com.devsisters.ck"
+P3708 TMAIN 2025-01-31 20:58:44.195+8 [I] [GAME_INSTALL] requested package download url found in memory of  ""
+P3708 TMAIN 2025-01-31 20:58:44.201+8 [I] [BRIDGE]Bridge locale changed to "en-US"
+P3708 TMAIN 2025-01-31 20:58:44.753+8 [I] [SEARCH] Getting promotes Apps with length  5
+P3708 TMAIN 2025-01-31 20:58:44.768+8 [I] player url:  "https://cdn-bgp.bluestacks.com/bgp/fullhd/com.pgfight.an.tw.jpg"
+P3708 TMAIN 2025-01-31 20:58:44.834+8 [I] [Account] event:  "premiumGameReady"  data:  QJsonObject({"data":{"type":0},"event":"premiumGameReady","ga":{},"page":0})
+P3708 TMAIN 2025-01-31 20:58:44.835+8 [I] [Premium Game] set ready
+P3708 TMAIN 2025-01-31 20:58:44.835+8 [I] [Premium Game] ready
+P3708 TMAIN 2025-01-31 20:58:44.870+8 [I] [SEARCH] Getting promotes Apps with length  5
+P3708 T7BE4 2025-01-31 20:58:45.043+8 [I] banner download finished: "https___cdn-bgp.bluestacks.com_bgp_fullhd_com.pgfight.an.tw.jpg"
+P3708 TMAIN 2025-01-31 20:58:45.260+8 [W] QPixmap::scaled: Pixmap is a null pixmap
+P3708 TMAIN 2025-01-31 20:58:45.277+8 [W] QPixmap::scaled: Pixmap is a null pixmap
+P3708 TMAIN 2025-01-31 20:58:45.279+8 [W] QPixmap::scaled: Pixmap is a null pixmap
+P3708 TMAIN 2025-01-31 20:58:45.283+8 [W] QPixmap::scaled: Pixmap is a null pixmap
+P3708 TMAIN 2025-01-31 20:58:45.285+8 [W] QPixmap::scaled: Pixmap is a null pixmap
+P3708 TMAIN 2025-01-31 20:58:45.289+8 [W] QPixmap::scaled: Pixmap is a null pixmap
+P3708 TMAIN 2025-01-31 20:58:45.292+8 [W] QPixmap::scaled: Pixmap is a null pixmap
+P3708 TMAIN 2025-01-31 20:58:45.296+8 [W] QPixmap::scaled: Pixmap is a null pixmap
+P3708 TMAIN 2025-01-31 20:58:45.299+8 [W] QPixmap::scaled: Pixmap is a null pixmap
+P3708 TMAIN 2025-01-31 20:58:45.338+8 [W] QPixmap::scaled: Pixmap is a null pixmap
+P3708 TMAIN 2025-01-31 20:58:45.343+8 [W] QPixmap::scaled: Pixmap is a null pixmap
+P3708 TMAIN 2025-01-31 20:58:45.345+8 [W] QPixmap::scaled: Pixmap is a null pixmap
+P3708 T5F24 2025-01-31 20:58:45.786+8 [I] [VTX] Vtx detected with  false
+P3708 T5F24 2025-01-31 20:58:45.788+8 [I] [VTX] vtx off but hpv on, setting to true
+P3708 T5F24 2025-01-31 20:58:45.799+8 [I] [BOOT][finish]: [Get app image preference] success
+P3708 TMAIN 2025-01-31 20:58:47.644+8 [I] [BOOT][finish]:  "home web page"
+P3708 TMAIN 2025-01-31 20:58:47.646+8 [I] [BOOT][finish]:  booting view
+P3708 TMAIN 2025-01-31 20:58:50.207+8 [I] [BslMainWindow] Clean up the memory.
+P3708 TMAIN 2025-01-31 20:58:58.935+8 [I] [ImpressionManager]: Send total sizes: 8 number of types: 2
+P3708 T71C8 2025-01-31 20:58:59.264+8 [I] [STATS]STATS: {099fa316-5d10-4070-826f-afdee70f2c62} -> 200 {"success": true}
+P3708 T71C8 2025-01-31 20:58:59.265+8 [I] [ImpressionManager] remove sended data  "{099fa316-5d10-4070-826f-afdee70f2c62}" true
+P3708 T2CA8 2025-01-31 20:58:59.368+8 [I] [STATS]STATS: {eefe6bd3-2a44-4c32-91bd-de2e460df24e} -> 200 {"success": true}
+P3708 T2CA8 2025-01-31 20:58:59.370+8 [I] [ImpressionManager] remove sended data  "{eefe6bd3-2a44-4c32-91bd-de2e460df24e}" true
+P3708 TMAIN 2025-01-31 20:59:07.048+8 [I] player url:  "https://cdn-bgp.bluestacks.com/bgp/fullhd/com.burstgame.zhsm.bs.jpg"
+P3708 T2064 2025-01-31 20:59:07.425+8 [I] banner download finished: "https___cdn-bgp.bluestacks.com_bgp_fullhd_com.burstgame.zhsm.bs.jpg"
+P3708 TMAIN 2025-01-31 20:59:10.206+8 [I] player url:  "https://cdn-bgp.bluestacks.com/bgp/fullhd/com.burstgame.zhsm.bs.jpg"
+P3708 TMAIN 2025-01-31 20:59:13.396+8 [I] player url:  "https://cdn-bgp.bluestacks.com/bgp/fullhd/com.blitzteam.battleprime.jpg"
+P3708 TMAIN 2025-01-31 20:59:13.720+8 [I] [RecommendGamesPage] 1005 5 QSize(180, 307)
+P3708 T3E78 2025-01-31 20:59:14.093+8 [I] banner download finished: "https___cdn-bgp.bluestacks.com_bgp_fullhd_com.blitzteam.battleprime.jpg"
+P3708 T1C14 2025-01-31 20:59:14.125+8 [I] [STATS]STATS: {f0f6e475-4e98-4c24-ad0a-c415b6ffbc89} -> 200 
+P3708 TMAIN 2025-01-31 21:00:07.625+8 [I] [RecommendGamesPage] 999 5 QSize(179, 305)
+P3708 TMAIN 2025-01-31 21:00:12.269+8 [I] [WebManager] switchPage: "home"
+P3708 TMAIN 2025-01-31 21:00:12.470+8 [I] player url:  "https://cdn-bgp.bluestacks.com/bgp/fullhd/com.blitzteam.battleprime.jpg"
+P3708 TMAIN 2025-01-31 21:00:12.522+8 [I] player url:  "https://cdn-bgp.bluestacks.com/bgp/fullhd/com.nexon.maplem.global.jpg"
+P3708 T75E8 2025-01-31 21:00:12.560+8 [I] [STATS]STATS: {8a5fba7f-8f16-4f90-8037-5b893f57886a} -> 200 
+P3708 T7820 2025-01-31 21:00:12.779+8 [I] banner download finished: "https___cdn-bgp.bluestacks.com_bgp_fullhd_com.nexon.maplem.global.jpg"
+P3708 TMAIN 2025-01-31 21:00:14.317+8 [I] [Store::openBrowse]
+P3708 TMAIN 2025-01-31 21:00:14.319+8 [I] [WebManager] switchPage: "browse"
+P3708 T18D8 2025-01-31 21:00:14.927+8 [I] [STATS]STATS: {d3ccbe25-0f24-41c8-8a64-ccebe35c9640} -> 200 
+P3708 TMAIN 2025-01-31 21:00:48.431+8 [I] [VTX] Vtx detected with  false
+P3708 TMAIN 2025-01-31 21:00:48.432+8 [I] [VTX] vtx off but hpv on, setting to true
+P3708 TMAIN 2025-01-31 21:00:48.515+8 [I] [Astrill] AsProxy ==  false
+P3708 TMAIN 2025-01-31 21:00:48.619+8 [I] [VTX] Vtx detected with  false
+P3708 TMAIN 2025-01-31 21:00:48.620+8 [I] [VTX] vtx off but hpv on, setting to true
+P3708 TMAIN 2025-01-31 21:00:48.622+8 [I] [BRIDGE]Bridge ready. BS5 ready with 5.21.656.1001
+P3708 TMAIN 2025-01-31 21:00:48.622+8 [I] [BRIDGE]Hyper-V detecting with...
+P3708 TMAIN 2025-01-31 21:00:48.622+8 [I] Success
+P3708 TMAIN 2025-01-31 21:00:48.624+8 [I] [VTX] Vtx detected with  false
+P3708 TMAIN 2025-01-31 21:00:48.624+8 [I] [VTX] vtx off but hpv on, setting to true
+P3708 TMAIN 2025-01-31 21:00:48.626+8 [I] [BRIDGE]Google searched with "cookie" in "Pie64"
+P3708 T1304 2025-01-31 21:00:48.815+8 [I] [STATS]STATS: {ab8110fe-f40a-464c-a955-b945e3fa0912} -> 200 
+P3708 TMAIN 2025-01-31 21:00:50.154+8 [I] [VTX] Vtx detected with  false
+P3708 TMAIN 2025-01-31 21:00:50.154+8 [I] [VTX] vtx off but hpv on, setting to true
+P3708 TMAIN 2025-01-31 21:00:50.266+8 [I] [Astrill] AsProxy ==  false
+P3708 TMAIN 2025-01-31 21:00:50.372+8 [I] [VTX] Vtx detected with  false
+P3708 TMAIN 2025-01-31 21:00:50.372+8 [I] [VTX] vtx off but hpv on, setting to true
+P3708 TMAIN 2025-01-31 21:00:50.373+8 [I] [BRIDGE]Bridge ready. BS5 ready with 5.21.656.1001
+P3708 TMAIN 2025-01-31 21:00:50.374+8 [I] [BRIDGE]Hyper-V detecting with...
+P3708 TMAIN 2025-01-31 21:00:50.374+8 [I] Success
+P3708 TMAIN 2025-01-31 21:00:50.376+8 [I] [VTX] Vtx detected with  false
+P3708 TMAIN 2025-01-31 21:00:50.376+8 [I] [VTX] vtx off but hpv on, setting to true
+P3708 TMAIN 2025-01-31 21:00:50.378+8 [I] [BRIDGE]Google searched with "cookie" in "Pie64"
+P3708 T2040 2025-01-31 21:00:50.567+8 [I] [STATS]STATS: {d4880c89-dc98-4ed0-8625-87fc6b4a0396} -> 200 
+P3708 T8778 2025-01-31 21:00:50.980+8 [I] [BRIDGE]CB: Instance state updated Pie64 : 1 (  ).
+P3708 T8778 2025-01-31 21:00:52.160+8 [I] [BRIDGE]CB: Instance state updated Pie64 : 2 (  ).
+P3708 T8778 2025-01-31 21:01:04.075+8 [I] [BRIDGE]CB: Instance state updated Pie64 : 3 (  ).
+P3708 T8778 2025-01-31 21:01:05.448+8 [I] [BRIDGE]CB: App displayed in Pie64 of com.bluestacks.gamecenter
+P3708 T8778 2025-01-31 21:01:07.563+8 [I] [BRIDGE]CB: App displayed in Pie64 of com.android.vending
+P3708 T8778 2025-01-31 21:01:16.145+8 [I] [BRIDGE]CB: App displayed in Pie64 of com.google.android.gms
+P3708 T8778 2025-01-31 21:02:33.561+8 [I] [BRIDGE]CB: Instance state updated Pie64 : 4 (  ).
+P3708 TMAIN 2025-01-31 21:02:37.098+8 [I] [DOWNLOAD] Cancel all downloadings
+P3708 TMAIN 2025-01-31 21:02:37.100+8 [I] [DB] BSX is shutting down, Video is off.
+P3708 TMAIN 2025-01-31 21:02:37.155+8 [I] [BRIDGE] Requesting shutdown the instance "Pie64" ,only in hidden true
+P3708 T7ACC 2025-01-31 21:02:37.557+8 [I] [STATS]STATS: {c681fd9f-2331-48ec-ba90-4b0f7b0d42b7} -> 200 
+P3708 TMAIN 2025-01-31 21:02:38.162+8 [I] [STATS]Data sent total: 13 , S = 13 , F = 0
+P3708 TMAIN 2025-01-31 21:02:38.229+8 [I] ======================[Launcher stopped]======================

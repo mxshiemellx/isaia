@@ -1,0 +1,732 @@
+[11/05/25 01:56:08] info     ================= senddmp started =================
+[11/05/25 01:56:08] info     C:\Program Files\Autodesk\Autodesk CER\senddmp.exe, 7.1.9+20250520.6d322d90.883
+[11/05/25 01:56:08] info     Setting key SP/UPI_PRODUCT, value CERClient (maxCount 1)
+[11/05/25 01:56:08] info     Setting key SP/UPI_RELEASE, value R7 (maxCount 1)
+[11/05/25 01:56:08] info     Setting key SP/UPI_MASTER, value windows-x64-release (maxCount 1)
+[11/05/25 01:56:08] info     Setting key SP/UPI_BUILD, value 7.1.9.883 (maxCount 1)
+[11/05/25 01:56:08] info     Setting key SP/DUMP_OPTIONS, value 0 (maxCount 1)
+[11/05/25 01:56:08] info     Setting key SP/RUNTIME_ARCH, value 1 (maxCount 1)
+[11/05/25 01:56:08] info     Setting key RP/AppName, value cer_senddmp (maxCount 1)
+[11/05/25 01:56:08] info     Setting key SP/UUID, value 56dcc7acdea788b6d16e90cedb5eb514bb42705bCC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928 (maxCount 1)
+[11/05/25 01:56:08] info     Setting key SP/DEVICEID2, value CC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928 (maxCount 1)
+[11/05/25 01:56:08] info     Setting key SP/PRODUCT_NAME_HASH, value 56dcc7acdea788b6d16e90cedb5eb514bb42705b (maxCount 1)
+[11/05/25 01:56:08] info     Setting key SP/DUMPER_VERSION, value 7.1.9+20250520.6d322d90.883 (maxCount 1)
+[11/05/25 01:56:08] info     Setting key SP/SDK_VERSION, value 7.1.9+20250520.6d322d90.883 (maxCount 1)
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09ea00, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c630, size 18
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09ebb0, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58bfd0, size 15
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c690, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09e520, size 28
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09e550, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c090, size 21
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c2f0, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d3b79e0, size 41
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09e580, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c6b0, size 16
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c410, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5cd70f30, size 2
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09e4c0, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c6d0, size 13
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c230, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5daa4190, size 195
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09e730, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5cd70f40, size 8
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c290, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af54ecc890, size 235
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09e610, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c110, size 15
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58bf70, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af598548f0, size 5
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09e760, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c4b0, size 15
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c470, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af59854930, size 5
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09e790, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58bff0, size 14
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c390, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af59854910, size 6
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09e7c0, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c030, size 13
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c0b0, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c190, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09e820, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c4d0, size 16
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c250, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5cc94df0, size 294
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09e8e0, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d58c270, size 11
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d6f2710, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d6f2810, size 19
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09d230, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d6f2750, size 17
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d6f2a50, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d6f2a70, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09d590, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d6f2790, size 20
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d6f2890, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af59854900, size 5
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09e880, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d6f2a10, size 13
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d6f2a90, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af59854960, size 6
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09e910, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d6f29f0, size 15
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d6f2850, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af598548c0, size 5
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d09ccf0, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d6f27b0, size 22
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d6f2830, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af5d3b7c60, size 41
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498cc10, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca5448e0, size 10
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544c80, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544760, size 12
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498c940, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544ba0, size 13
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544d20, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544a60, size 14
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498c7c0, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544d00, size 21
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544b00, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afcb2ce350, size 3
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498ca60, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544d80, size 19
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544780, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afcb2ce390, size 2
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498c550, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544900, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca5447a0, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afcb2ce3b0, size 6
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498d090, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca5447e0, size 14
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544bc0, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afcb2ce420, size 2
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498cd00, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544800, size 10
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544960, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b037309200, size 220
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498ce50, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544b40, size 13
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544880, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544920, size 13
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498ca00, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca5449c0, size 14
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544ae0, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afcb2ce4b0, size 6
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498ca90, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544ac0, size 15
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544cc0, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afcb2ce220, size 1
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498cc40, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544aa0, size 14
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca5447c0, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afcb2cc210, size 1
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498cdf0, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544840, size 15
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544c20, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afcb2cc420, size 2
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498ce80, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544be0, size 12
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca5448a0, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afcb2cc330, size 2
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498c5b0, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca5449a0, size 10
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544b20, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afcb2cc380, size 2
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498d4e0, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544820, size 16
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544c00, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498d660, size 37
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498d510, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544e00, size 13
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544ee0, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001af46c01250, size 195
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498d600, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca5449e0, size 13
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544b80, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b03e5bf710, size 62
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498d180, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498d810, size 26
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544e20, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afcb2cc640, size 2
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498dba0, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544a00, size 13
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544c60, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b03e5bf8f0, size 62
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001b0c498d3f0, size 32
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544d40, size 16
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afca544d60, size 24
+[11/05/25 01:56:08] info     ReadProcessMemory succeed, address 0x0001afcb2cc6b0, size 2
+[11/05/25 01:56:08] info     Get key SP/DUMP_OPTIONS, index 0: "0"
+[11/05/25 01:56:08] info     Setting key SP/PID, value 20176 (maxCount 1)
+[11/05/25 01:56:08] info     Setting key SP/DUMPER_VERSION, value 7.1.9+20250520.6d322d90.883 (maxCount 1)
+[11/05/25 01:56:08] info     Get key SP/SDK_VERSION, index 0: "7.1.2+20241031.a77f9a1d.840"
+[11/05/25 01:56:08] info     Get key SP/PRODUCT_NAME_HASH, index 0: "6a8f7c0704e3c563499ad1163cfb01268dfab968"
+[11/05/25 01:56:08] info     Get key SP/RUNTIME_ARCH, index 0: "1"
+[11/05/25 01:56:08] info     Get key SP/DEVICEID2, index 0: "CC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928"
+[11/05/25 01:56:08] info     Get key SP/UUID, index 0: "6a8f7c0704e3c563499ad1163cfb01268dfab968CC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928"
+[11/05/25 01:56:08] info     Get key SP/UPI_PRODUCT, index 0: "MAYA"
+[11/05/25 01:56:08] info     Get key SP/UPI_RELEASE, index 0: "2026"
+[11/05/25 01:56:08] info     Get key SP/UPI_MASTER, index 0: "Win64"
+[11/05/25 01:56:08] info     Get key SP/UPI_BUILD, index 0: "202507081222-4d6919b75c"
+[11/05/25 01:56:08] info     Get key SP/UPI_FULL_XML, index 0: "<?xml version="1.0"?><upipackage><upivalue version="1.0" type="product" requestingapp="true"><level name="productline" id="MAYA"><level name="release" id="2026"><level name="master" id="Win64"><level name="build" id="202507081222-4d6919b75c"/></level></level></level></upivalue>
+</upipackage>"
+[11/05/25 01:56:08] info     Get key RP/AppName, index 0: "Autodesk MAYA 2026"
+[11/05/25 01:56:08] info     Get key AP/build_version, index 0: "202507081222-4d6919b75c"
+[11/05/25 01:56:08] info     Get key AP/registry_version, index 0: "2026"
+[11/05/25 01:56:08] info     Get key RP/AppIconId, index 0: "31234"
+[11/05/25 01:56:08] info     Get key RP/AppLocaleId, index 0: "1033"
+[11/05/25 01:56:08] info     Get key RP/CadSettingsRegPath, index 0: "SOFTWARE\Autodesk\Maya\2026\CER\Settings"
+[11/05/25 01:56:08] info     Get key AP/uptime, index 0: "86743437500"
+[11/05/25 01:56:08] info     Get key RP/CalUptime, index 0: "1334641983040"
+[11/05/25 01:56:08] info     Get key RP/SessionStartCount, index 0: "13"
+[11/05/25 01:56:08] info     Get key RP/SessionEndCount, index 0: "3"
+[11/05/25 01:56:08] info     Get key RP/CurrentSessionLength, index 0: "21328"
+[11/05/25 01:56:08] info     Get key RP/CrashCount, index 0: "1"
+[11/05/25 01:56:08] info     Get key RP/AppXML, index 0: "<ProductInformation name="Autodesk MAYA 2026" build_version="202507081222-4d6919b75c" registry_version="2026" uptime="86743437500" session_start_count="13" session_clean_close_count="3" current_session_length="21328"/>
+"
+[11/05/25 01:56:08] info     Get key RP/SerialNum, index 0: "000-00000000"
+[11/05/25 01:56:08] info     Get key RP/ProductKey, index 0: "657R1"
+[11/05/25 01:56:08] info     Get key RP/FeatureName, index 0: ""
+[11/05/25 01:56:08] info     Get key RP/FeatureVer, index 0: ""
+[11/05/25 01:56:08] info     Get key RP/LicBehavior, index 0: "6"
+[11/05/25 01:56:08] info     Get key RP/LicUsage, index 0: "7"
+[11/05/25 01:56:08] info     Get key RP/LicExp, index 0: "5"
+[11/05/25 01:56:08] info     Get key RP/Mc3SessionId, index 0: "7a2658b7-1342-4328-8111-6fd4729d961b"
+[11/05/25 01:56:08] info     Get key RP/Mc3UserId, index 0: "4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928_B55C21EACFACDFE7FC6FAF56BDA6C5BA6E432A3E6FAAC31CEFC447C67D5616EC_CA399EB35CE8E1457C4844142AEEE61B8043CF6F19C93956407D439129D66F3B"
+[11/05/25 01:56:08] info     Get key RP/ExtraFile, index 0: "C:/Users/isaia/AppData/Local/Temp/MayaCrashLog251105.0155.log"
+[11/05/25 01:56:08] info     Get key SP/EXCEPTION_INFO_POINTER, index 0: "0"
+[11/05/25 01:56:08] info     Get key SP/DUMP_FILE, index 0: "C:/Users/isaia/AppData/Local/Temp/MayaCrashLog251105.0155.dmp"
+[11/05/25 01:56:08] info     Get key SP/DUMP_OPTIONS, index 0: "0"
+[11/05/25 01:56:08] info     Get key SP/PID, index 0: "20176"
+[11/05/25 01:56:08] info     Get key SP/DUMPER_VERSION, index 0: "7.1.9+20250520.6d322d90.883"
+[11/05/25 01:56:08] info     find attribute name value Autodesk MAYA 2026 in appxml
+[11/05/25 01:56:08] info     find attribute session_start_count value 13 in appxml
+[11/05/25 01:56:08] info     find attribute session_clean_close_count value 3 in appxml
+[11/05/25 01:56:08] info     find attribute current_session_length value 21328 in appxml
+[11/05/25 01:56:08] info     copying C:/Users/isaia/AppData/Local/Temp/MayaCrashLog251105.0155.dmp to C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762278968748\MayaCrashLog251105.0155.dmp
+[11/05/25 01:56:08] info     copied
+[11/05/25 01:56:08] info     generating raw data files, t1: C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762278968748\rawdata-t1.pb, t2: C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762278968748\rawdata-t2.pb
+[11/05/25 01:56:08] info     begin to get OS info
+[11/05/25 01:56:08] info     file C:\WINDOWS\system32\kernel32.dll, version: 10.0.26100.7019 (WinBuild.160101.0800)
+[11/05/25 01:56:08] info     file C:\WINDOWS\system32\wininet.dll, version: 11.00.26100.7015 (WinBuild.160101.0800)
+[11/05/25 01:56:08] info     end getting OS info
+[11/05/25 01:56:08] info     generated t1 raw data file
+[11/05/25 01:56:08] info     generated t2 raw data file
+[11/05/25 01:56:08] info     generating dump info file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762278968748\info.json
+[11/05/25 01:56:08] info     generated dump info file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762278968748\info.json
+[11/05/25 01:56:08] info     compressed MayaCrashLog251105.0155.dmp
+[11/05/25 01:56:08] info     compressed info.json
+[11/05/25 01:56:08] info     granted full control access of file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762278968748\rawdata-t1.pb to local service account
+[11/05/25 01:56:08] info     granted full control access of file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762278968748\MayaCrashLog251105.0155.dmp.zip to local service account
+[11/05/25 01:56:08] info     granted full control access of file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762278968748\rawdata-t2.pb to local service account
+[11/05/25 01:56:08] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1762278968748-r-t1.pending to local service account
+[11/05/25 01:56:08] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1762278968748-r-t1.pending.pending_ready to local service account
+[11/05/25 01:56:08] info     created task 1762278968748-r-t1
+[11/05/25 01:56:08] info     Dialog options: {
+  "allow-autosend": true,
+  "allow-roundtrip": true,
+  "app-icon-id": 31234,
+  "crashed-process-id": 20176,
+  "files": [
+    "C:\\Users\\isaia\\AppData\\Local\\Autodesk\\CER\\6a8f7c0704e3c563499ad1163cfb01268dfab968\\1762278968748\\rawdata-t2.pb"
+  ],
+  "locale-id": 1033,
+  "product-name": "Autodesk MAYA 2026",
+  "report-folder": "C:\\Users\\isaia\\AppData\\Local\\Autodesk\\CER\\6a8f7c0704e3c563499ad1163cfb01268dfab968\\1762278968748",
+  "report-id": 1762278968748,
+  "require-send": false
+}
+[11/05/25 01:56:08] info     launching C:\Program Files\Autodesk\Autodesk CER\dialog\cer_dialog.exe --option-file C:\Users\isaia\AppData\Local\Temp\cer_dialog.1762278968748.options
+[11/05/25 01:56:08] info     cer_dialog.exe is launched with pid 42328
+[11/05/25 01:56:08] info     pruning report data folders, max retained count is 5
+[11/05/25 01:56:08] info     ================= senddmp stopped =================
+[11/07/25 23:16:43] info     ================= senddmp started =================
+[11/07/25 23:16:43] info     C:\Program Files\Autodesk\Autodesk CER\senddmp.exe, 7.1.9+20250520.6d322d90.883
+[11/07/25 23:16:43] info     Setting key SP/UPI_PRODUCT, value CERClient (maxCount 1)
+[11/07/25 23:16:43] info     Setting key SP/UPI_RELEASE, value R7 (maxCount 1)
+[11/07/25 23:16:43] info     Setting key SP/UPI_MASTER, value windows-x64-release (maxCount 1)
+[11/07/25 23:16:43] info     Setting key SP/UPI_BUILD, value 7.1.9.883 (maxCount 1)
+[11/07/25 23:16:43] info     Setting key SP/DUMP_OPTIONS, value 0 (maxCount 1)
+[11/07/25 23:16:43] info     Setting key SP/RUNTIME_ARCH, value 1 (maxCount 1)
+[11/07/25 23:16:43] info     Setting key RP/AppName, value cer_senddmp (maxCount 1)
+[11/07/25 23:16:43] info     Setting key SP/UUID, value 56dcc7acdea788b6d16e90cedb5eb514bb42705bCC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928 (maxCount 1)
+[11/07/25 23:16:43] info     Setting key SP/DEVICEID2, value CC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928 (maxCount 1)
+[11/07/25 23:16:43] info     Setting key SP/PRODUCT_NAME_HASH, value 56dcc7acdea788b6d16e90cedb5eb514bb42705b (maxCount 1)
+[11/07/25 23:16:43] info     Setting key SP/DUMPER_VERSION, value 7.1.9+20250520.6d322d90.883 (maxCount 1)
+[11/07/25 23:16:43] info     Setting key SP/SDK_VERSION, value 7.1.9+20250520.6d322d90.883 (maxCount 1)
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57ed230, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea880, size 18
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57ed590, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea400, size 15
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea460, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57ed9e0, size 28
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57ed5f0, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea3c0, size 21
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea8c0, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5b202d0, size 41
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57ed920, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea2e0, size 16
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea5a0, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5d3a970, size 2
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57ed650, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea220, size 13
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea3e0, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa618d620, size 195
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57eda40, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5d3a880, size 8
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea0e0, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023f9d846710, size 235
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57ed8f0, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea100, size 15
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea120, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5d3a850, size 5
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57ed260, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea420, size 15
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea140, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5d3a8e0, size 5
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57ed290, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea160, size 14
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea240, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5d3a8f0, size 6
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57ed860, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea280, size 13
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea4c0, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea440, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57ecff0, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea4e0, size 16
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea520, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa42c5d80, size 294
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57ed770, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea540, size 11
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5deabe0, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea900, size 19
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57eda70, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5deade0, size 17
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5deac00, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dead60, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57edb90, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5deab20, size 20
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dea8e0, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5d3a840, size 5
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57ed680, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5deabc0, size 13
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5dead80, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5d3a890, size 6
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57ed410, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5deaca0, size 15
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5deada0, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5d3a8a0, size 5
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa57ed110, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5deace0, size 22
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5deaf00, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023fa5b200d0, size 41
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481370, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c6570, size 10
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c6790, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c6830, size 13
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481550, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c6850, size 13
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c6990, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c7530, size 14
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481970, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c7710, size 21
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c7330, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002410a40ede0, size 3
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481640, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c7370, size 19
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c7810, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002410a40efe0, size 2
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481670, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c78f0, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c71b0, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002410a40eec0, size 5
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481910, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c7210, size 14
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c7270, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002410a40ef50, size 2
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b4813a0, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c7290, size 10
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c8150, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409ade5e40, size 220
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481940, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c7a90, size 13
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c87b0, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c8330, size 13
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481430, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c8390, size 14
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c83b0, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002410a40ece0, size 6
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481580, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c8810, size 15
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c8630, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002410a40ef30, size 1
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481a00, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c84d0, size 14
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c8510, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002410a40eed0, size 1
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481790, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c8650, size 15
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c8690, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002410a40ef70, size 2
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b4816a0, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c8830, size 12
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c88b0, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002410a40ee70, size 2
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481b20, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c8250, size 10
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c8910, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002410a40ed10, size 2
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481a30, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c8930, size 16
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c8170, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481bb0, size 37
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b4816d0, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c83f0, size 13
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c81b0, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023f92348e70, size 195
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481be0, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c81d0, size 13
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c8210, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023f94e42c00, size 62
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481c10, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481700, size 26
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c8270, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002410a40f030, size 2
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b4817c0, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7c8290, size 13
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7caf70, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x00023f94e42e30, size 62
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002412b481d00, size 32
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7cac90, size 16
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002409b7cacb0, size 24
+[11/07/25 23:16:43] info     ReadProcessMemory succeed, address 0x0002410a40eea0, size 2
+[11/07/25 23:16:43] info     Get key SP/DUMP_OPTIONS, index 0: "0"
+[11/07/25 23:16:43] info     Setting key SP/PID, value 29740 (maxCount 1)
+[11/07/25 23:16:43] info     Setting key SP/DUMPER_VERSION, value 7.1.9+20250520.6d322d90.883 (maxCount 1)
+[11/07/25 23:16:43] info     Get key SP/SDK_VERSION, index 0: "7.1.2+20241031.a77f9a1d.840"
+[11/07/25 23:16:43] info     Get key SP/PRODUCT_NAME_HASH, index 0: "6a8f7c0704e3c563499ad1163cfb01268dfab968"
+[11/07/25 23:16:43] info     Get key SP/RUNTIME_ARCH, index 0: "1"
+[11/07/25 23:16:43] info     Get key SP/DEVICEID2, index 0: "CC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928"
+[11/07/25 23:16:43] info     Get key SP/UUID, index 0: "6a8f7c0704e3c563499ad1163cfb01268dfab968CC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928"
+[11/07/25 23:16:43] info     Get key SP/UPI_PRODUCT, index 0: "MAYA"
+[11/07/25 23:16:43] info     Get key SP/UPI_RELEASE, index 0: "2026"
+[11/07/25 23:16:43] info     Get key SP/UPI_MASTER, index 0: "Win64"
+[11/07/25 23:16:43] info     Get key SP/UPI_BUILD, index 0: "202507081222-4d6919b75c"
+[11/07/25 23:16:43] info     Get key SP/UPI_FULL_XML, index 0: "<?xml version="1.0"?><upipackage><upivalue version="1.0" type="product" requestingapp="true"><level name="productline" id="MAYA"><level name="release" id="2026"><level name="master" id="Win64"><level name="build" id="202507081222-4d6919b75c"/></level></level></level></upivalue>
+</upipackage>"
+[11/07/25 23:16:43] info     Get key RP/AppName, index 0: "Autodesk MAYA 2026"
+[11/07/25 23:16:43] info     Get key AP/build_version, index 0: "202507081222-4d6919b75c"
+[11/07/25 23:16:43] info     Get key AP/registry_version, index 0: "2026"
+[11/07/25 23:16:43] info     Get key RP/AppIconId, index 0: "31234"
+[11/07/25 23:16:43] info     Get key RP/AppLocaleId, index 0: "1033"
+[11/07/25 23:16:43] info     Get key RP/CadSettingsRegPath, index 0: "SOFTWARE\Autodesk\Maya\2026\CER\Settings"
+[11/07/25 23:16:43] info     Get key AP/uptime, index 0: "119673906250"
+[11/07/25 23:16:43] info     Get key RP/CalUptime, index 0: "2517907869553"
+[11/07/25 23:16:43] info     Get key RP/SessionStartCount, index 0: "16"
+[11/07/25 23:16:43] info     Get key RP/SessionEndCount, index 0: "4"
+[11/07/25 23:16:43] info     Get key RP/CurrentSessionLength, index 0: "4629"
+[11/07/25 23:16:43] info     Get key RP/CrashCount, index 0: "2"
+[11/07/25 23:16:43] info     Get key RP/AppXML, index 0: "<ProductInformation name="Autodesk MAYA 2026" build_version="202507081222-4d6919b75c" registry_version="2026" uptime="119673906250" session_start_count="16" session_clean_close_count="4" current_session_length="4629"/>
+"
+[11/07/25 23:16:43] info     Get key RP/SerialNum, index 0: "000-00000000"
+[11/07/25 23:16:43] info     Get key RP/ProductKey, index 0: "657R1"
+[11/07/25 23:16:43] info     Get key RP/FeatureName, index 0: ""
+[11/07/25 23:16:43] info     Get key RP/FeatureVer, index 0: ""
+[11/07/25 23:16:43] info     Get key RP/LicBehavior, index 0: "6"
+[11/07/25 23:16:43] info     Get key RP/LicUsage, index 0: "7"
+[11/07/25 23:16:43] info     Get key RP/LicExp, index 0: "5"
+[11/07/25 23:16:43] info     Get key RP/Mc3SessionId, index 0: "2501e53a-74f1-41a4-86f5-8afedfe41d89"
+[11/07/25 23:16:43] info     Get key RP/Mc3UserId, index 0: "4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928_B55C21EACFACDFE7FC6FAF56BDA6C5BA6E432A3E6FAAC31CEFC447C67D5616EC_CA399EB35CE8E1457C4844142AEEE61B8043CF6F19C93956407D439129D66F3B"
+[11/07/25 23:16:43] info     Get key RP/ExtraFile, index 0: "C:/Users/isaia/AppData/Local/Temp/MayaCrashLog251107.2316.log"
+[11/07/25 23:16:43] info     Get key SP/EXCEPTION_INFO_POINTER, index 0: "0"
+[11/07/25 23:16:43] info     Get key SP/DUMP_FILE, index 0: "C:/Users/isaia/AppData/Local/Temp/MayaCrashLog251107.2316.dmp"
+[11/07/25 23:16:43] info     Get key SP/DUMP_OPTIONS, index 0: "0"
+[11/07/25 23:16:43] info     Get key SP/PID, index 0: "29740"
+[11/07/25 23:16:43] info     Get key SP/DUMPER_VERSION, index 0: "7.1.9+20250520.6d322d90.883"
+[11/07/25 23:16:43] info     find attribute name value Autodesk MAYA 2026 in appxml
+[11/07/25 23:16:43] info     find attribute session_start_count value 16 in appxml
+[11/07/25 23:16:43] info     find attribute session_clean_close_count value 4 in appxml
+[11/07/25 23:16:43] info     find attribute current_session_length value 4629 in appxml
+[11/07/25 23:16:43] info     copying C:/Users/isaia/AppData/Local/Temp/MayaCrashLog251107.2316.dmp to C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762528603914\MayaCrashLog251107.2316.dmp
+[11/07/25 23:16:43] info     copied
+[11/07/25 23:16:43] info     generating raw data files, t1: C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762528603914\rawdata-t1.pb, t2: C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762528603914\rawdata-t2.pb
+[11/07/25 23:16:43] info     begin to get OS info
+[11/07/25 23:16:43] info     file C:\WINDOWS\system32\kernel32.dll, version: 10.0.26100.7019 (WinBuild.160101.0800)
+[11/07/25 23:16:43] info     file C:\WINDOWS\system32\wininet.dll, version: 11.00.26100.7015 (WinBuild.160101.0800)
+[11/07/25 23:16:43] info     end getting OS info
+[11/07/25 23:16:43] info     generated t1 raw data file
+[11/07/25 23:16:43] info     generated t2 raw data file
+[11/07/25 23:16:43] info     generating dump info file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762528603914\info.json
+[11/07/25 23:16:43] info     generated dump info file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762528603914\info.json
+[11/07/25 23:16:44] info     compressed MayaCrashLog251107.2316.dmp
+[11/07/25 23:16:44] info     compressed info.json
+[11/07/25 23:16:44] info     granted full control access of file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762528603914\rawdata-t1.pb to local service account
+[11/07/25 23:16:44] info     granted full control access of file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762528603914\MayaCrashLog251107.2316.dmp.zip to local service account
+[11/07/25 23:16:44] info     granted full control access of file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1762528603914\rawdata-t2.pb to local service account
+[11/07/25 23:16:44] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1762528603914-r-t1.pending to local service account
+[11/07/25 23:16:44] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1762528603914-r-t1.pending.pending_ready to local service account
+[11/07/25 23:16:44] info     created task 1762528603914-r-t1
+[11/07/25 23:16:44] info     Dialog options: {
+  "allow-autosend": true,
+  "allow-roundtrip": true,
+  "app-icon-id": 31234,
+  "crashed-process-id": 29740,
+  "files": [
+    "C:\\Users\\isaia\\AppData\\Local\\Autodesk\\CER\\6a8f7c0704e3c563499ad1163cfb01268dfab968\\1762528603914\\rawdata-t2.pb"
+  ],
+  "locale-id": 1033,
+  "product-name": "Autodesk MAYA 2026",
+  "report-folder": "C:\\Users\\isaia\\AppData\\Local\\Autodesk\\CER\\6a8f7c0704e3c563499ad1163cfb01268dfab968\\1762528603914",
+  "report-id": 1762528603914,
+  "require-send": false
+}
+[11/07/25 23:16:44] info     launching C:\Program Files\Autodesk\Autodesk CER\dialog\cer_dialog.exe --option-file C:\Users\isaia\AppData\Local\Temp\cer_dialog.1762528603914.options
+[11/07/25 23:16:44] info     cer_dialog.exe is launched with pid 19384
+[11/07/25 23:16:44] info     pruning report data folders, max retained count is 5
+[11/07/25 23:16:44] info     ================= senddmp stopped =================
+[11/18/25 15:27:57] info     ================= senddmp started =================
+[11/18/25 15:27:57] info     C:\Program Files\Autodesk\Autodesk CER\senddmp.exe, 7.1.9+20250520.6d322d90.883
+[11/18/25 15:27:57] info     Setting key SP/UPI_PRODUCT, value CERClient (maxCount 1)
+[11/18/25 15:27:57] info     Setting key SP/UPI_RELEASE, value R7 (maxCount 1)
+[11/18/25 15:27:57] info     Setting key SP/UPI_MASTER, value windows-x64-release (maxCount 1)
+[11/18/25 15:27:57] info     Setting key SP/UPI_BUILD, value 7.1.9.883 (maxCount 1)
+[11/18/25 15:27:57] info     Setting key SP/DUMP_OPTIONS, value 0 (maxCount 1)
+[11/18/25 15:27:57] info     Setting key SP/RUNTIME_ARCH, value 1 (maxCount 1)
+[11/18/25 15:27:57] info     Setting key RP/AppName, value cer_senddmp (maxCount 1)
+[11/18/25 15:27:57] info     Setting key SP/UUID, value 56dcc7acdea788b6d16e90cedb5eb514bb42705bCC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928 (maxCount 1)
+[11/18/25 15:27:57] info     Setting key SP/DEVICEID2, value CC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928 (maxCount 1)
+[11/18/25 15:27:57] info     Setting key SP/PRODUCT_NAME_HASH, value 56dcc7acdea788b6d16e90cedb5eb514bb42705b (maxCount 1)
+[11/18/25 15:27:57] info     Setting key SP/DUMPER_VERSION, value 7.1.9+20250520.6d322d90.883 (maxCount 1)
+[11/18/25 15:27:57] info     Setting key SP/SDK_VERSION, value 7.1.9+20250520.6d322d90.883 (maxCount 1)
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bb30, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4ca0d1b0, size 18
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bc20, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4ca0d1f0, size 15
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4ca0d210, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bc50, size 28
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50ba10, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f52c271c0, size 21
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50c130, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4ca0cb80, size 41
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50b5c0, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bf10, size 16
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50c150, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c1e2c00, size 2
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50b6e0, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50c110, size 13
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50be70, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4ccf4fc0, size 195
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bb90, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c1e2b50, size 8
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bf30, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4437a970, size 235
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bcb0, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50c050, size 15
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bdd0, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c1e2c30, size 5
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50b680, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50c030, size 15
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bf90, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c1e2af0, size 5
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50b800, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50be30, size 14
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50c010, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c1e2ad0, size 6
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50b830, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50c070, size 13
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50be50, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bf50, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50baa0, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50be90, size 16
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50c090, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4bed52a0, size 294
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bb00, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bed0, size 11
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bdf0, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50be10, size 19
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50b980, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50c0f0, size 17
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50beb0, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bef0, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50b8c0, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50c0b0, size 20
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bf70, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c1e2b60, size 5
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50b620, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bfb0, size 13
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50c0d0, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c1e2b30, size 6
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50b740, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bfd0, size 15
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c50bff0, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4c1e2b00, size 5
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f52c1d560, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f52c1d8f0, size 22
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f52c1d730, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f4ca0cc00, size 41
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1e4d0, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c6e0, size 10
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c540, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c860, size 13
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1e6b0, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c4a0, size 13
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c320, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c5e0, size 14
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1e500, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c7a0, size 21
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c4c0, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5fe33ac0, size 3
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1e6e0, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c1c0, size 19
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c840, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5fe33d50, size 2
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1e770, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c200, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c3a0, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5fe33b00, size 5
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1ead0, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c880, size 14
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c640, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5fe33c90, size 2
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1e740, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c240, size 10
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c600, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fcba87a70, size 220
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1ecb0, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c660, size 13
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c580, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c0a0, size 13
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1eb60, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c340, size 14
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c480, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5fe33ca0, size 6
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1e7a0, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c360, size 15
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c280, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5fe33b10, size 1
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1ea10, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c740, size 14
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c2a0, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5fe33b60, size 1
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1e7d0, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c680, size 15
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c400, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5fe33b70, size 2
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1e230, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c760, size 12
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c780, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5fe33d20, size 2
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1eb90, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c420, size 10
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c0c0, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5fe33b90, size 2
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1e2c0, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c0e0, size 16
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c7e0, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1e800, size 37
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1ea40, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c120, size 13
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c140, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00025089034ee0, size 195
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1ec50, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c180, size 13
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c440, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f901dc0, size 62
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1ea70, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1eb30, size 26
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c460, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5fe33c10, size 2
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1e830, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c6a0, size 13
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c700, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f901fa0, size 62
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024fbad1ece0, size 32
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c160, size 16
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5f33c960, size 24
+[11/18/25 15:27:57] info     ReadProcessMemory succeed, address 0x00024f5fe33d60, size 2
+[11/18/25 15:27:57] info     Get key SP/DUMP_OPTIONS, index 0: "0"
+[11/18/25 15:27:57] info     Setting key SP/PID, value 42440 (maxCount 1)
+[11/18/25 15:27:57] info     Setting key SP/DUMPER_VERSION, value 7.1.9+20250520.6d322d90.883 (maxCount 1)
+[11/18/25 15:27:57] info     Get key SP/SDK_VERSION, index 0: "7.1.2+20241031.a77f9a1d.840"
+[11/18/25 15:27:57] info     Get key SP/PRODUCT_NAME_HASH, index 0: "6a8f7c0704e3c563499ad1163cfb01268dfab968"
+[11/18/25 15:27:57] info     Get key SP/RUNTIME_ARCH, index 0: "1"
+[11/18/25 15:27:57] info     Get key SP/DEVICEID2, index 0: "CC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928"
+[11/18/25 15:27:57] info     Get key SP/UUID, index 0: "6a8f7c0704e3c563499ad1163cfb01268dfab968CC972D8C08FD08FFC1C224023351BF9CFC652EE60F5BB9574970804A85DF3080&0BB300BD6EFCA08D9E700A172074696728BFD2BBBB5639E4CF793F11C5A96FDE&4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928"
+[11/18/25 15:27:57] info     Get key SP/UPI_PRODUCT, index 0: "MAYA"
+[11/18/25 15:27:57] info     Get key SP/UPI_RELEASE, index 0: "2026"
+[11/18/25 15:27:57] info     Get key SP/UPI_MASTER, index 0: "Win64"
+[11/18/25 15:27:57] info     Get key SP/UPI_BUILD, index 0: "202507081222-4d6919b75c"
+[11/18/25 15:27:57] info     Get key SP/UPI_FULL_XML, index 0: "<?xml version="1.0"?><upipackage><upivalue version="1.0" type="product" requestingapp="true"><level name="productline" id="MAYA"><level name="release" id="2026"><level name="master" id="Win64"><level name="build" id="202507081222-4d6919b75c"/></level></level></level></upivalue>
+</upipackage>"
+[11/18/25 15:27:57] info     Get key RP/AppName, index 0: "Autodesk MAYA 2026"
+[11/18/25 15:27:57] info     Get key AP/build_version, index 0: "202507081222-4d6919b75c"
+[11/18/25 15:27:57] info     Get key AP/registry_version, index 0: "2026"
+[11/18/25 15:27:57] info     Get key RP/AppIconId, index 0: "31234"
+[11/18/25 15:27:57] info     Get key RP/AppLocaleId, index 0: "1033"
+[11/18/25 15:27:57] info     Get key RP/CadSettingsRegPath, index 0: "SOFTWARE\Autodesk\Maya\2026\CER\Settings"
+[11/18/25 15:27:57] info     Get key AP/uptime, index 0: "158162656250"
+[11/18/25 15:27:57] info     Get key RP/CalUptime, index 0: "4209449632789"
+[11/18/25 15:27:57] info     Get key RP/SessionStartCount, index 0: "28"
+[11/18/25 15:27:57] info     Get key RP/SessionEndCount, index 0: "8"
+[11/18/25 15:27:57] info     Get key RP/CurrentSessionLength, index 0: "1125"
+[11/18/25 15:27:57] info     Get key RP/CrashCount, index 0: "3"
+[11/18/25 15:27:57] info     Get key RP/AppXML, index 0: "<ProductInformation name="Autodesk MAYA 2026" build_version="202507081222-4d6919b75c" registry_version="2026" uptime="158162656250" session_start_count="28" session_clean_close_count="8" current_session_length="1125"/>
+"
+[11/18/25 15:27:57] info     Get key RP/SerialNum, index 0: "000-00000000"
+[11/18/25 15:27:57] info     Get key RP/ProductKey, index 0: "657R1"
+[11/18/25 15:27:57] info     Get key RP/FeatureName, index 0: ""
+[11/18/25 15:27:57] info     Get key RP/FeatureVer, index 0: ""
+[11/18/25 15:27:57] info     Get key RP/LicBehavior, index 0: "6"
+[11/18/25 15:27:57] info     Get key RP/LicUsage, index 0: "7"
+[11/18/25 15:27:57] info     Get key RP/LicExp, index 0: "5"
+[11/18/25 15:27:57] info     Get key RP/Mc3SessionId, index 0: "142826d4-54d4-46e5-9fbc-07de78cb775b"
+[11/18/25 15:27:57] info     Get key RP/Mc3UserId, index 0: "4EC0B661A4C5FA6DE4714E1C11EF2F627D662F241238CC5EC4C06DFE711C1928_B55C21EACFACDFE7FC6FAF56BDA6C5BA6E432A3E6FAAC31CEFC447C67D5616EC_CA399EB35CE8E1457C4844142AEEE61B8043CF6F19C93956407D439129D66F3B"
+[11/18/25 15:27:57] info     Get key RP/ExtraFile, index 0: "C:/Users/isaia/AppData/Local/Temp/MayaCrashLog251118.1527.log"
+[11/18/25 15:27:57] info     Get key SP/EXCEPTION_INFO_POINTER, index 0: "0"
+[11/18/25 15:27:57] info     Get key SP/DUMP_FILE, index 0: "C:/Users/isaia/AppData/Local/Temp/MayaCrashLog251118.1527.dmp"
+[11/18/25 15:27:57] info     Get key SP/DUMP_OPTIONS, index 0: "0"
+[11/18/25 15:27:57] info     Get key SP/PID, index 0: "42440"
+[11/18/25 15:27:57] info     Get key SP/DUMPER_VERSION, index 0: "7.1.9+20250520.6d322d90.883"
+[11/18/25 15:27:57] info     find attribute name value Autodesk MAYA 2026 in appxml
+[11/18/25 15:27:57] info     find attribute session_start_count value 28 in appxml
+[11/18/25 15:27:57] info     find attribute session_clean_close_count value 8 in appxml
+[11/18/25 15:27:57] info     find attribute current_session_length value 1125 in appxml
+[11/18/25 15:27:57] info     copying C:/Users/isaia/AppData/Local/Temp/MayaCrashLog251118.1527.dmp to C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1763450877840\MayaCrashLog251118.1527.dmp
+[11/18/25 15:27:57] info     copied
+[11/18/25 15:27:57] info     generating raw data files, t1: C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1763450877840\rawdata-t1.pb, t2: C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1763450877840\rawdata-t2.pb
+[11/18/25 15:27:57] info     begin to get OS info
+[11/18/25 15:27:57] info     file C:\WINDOWS\system32\kernel32.dll, version: 10.0.26100.7019 (WinBuild.160101.0800)
+[11/18/25 15:27:57] info     file C:\WINDOWS\system32\wininet.dll, version: 11.00.26100.7015 (WinBuild.160101.0800)
+[11/18/25 15:27:57] info     end getting OS info
+[11/18/25 15:27:57] info     generated t1 raw data file
+[11/18/25 15:27:57] info     generated t2 raw data file
+[11/18/25 15:27:57] info     generating dump info file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1763450877840\info.json
+[11/18/25 15:27:57] info     generated dump info file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1763450877840\info.json
+[11/18/25 15:27:57] info     compressed MayaCrashLog251118.1527.dmp
+[11/18/25 15:27:57] info     compressed info.json
+[11/18/25 15:27:57] info     granted full control access of file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1763450877840\rawdata-t1.pb to local service account
+[11/18/25 15:27:57] info     granted full control access of file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1763450877840\MayaCrashLog251118.1527.dmp.zip to local service account
+[11/18/25 15:27:57] info     granted full control access of file C:\Users\isaia\AppData\Local\Autodesk\CER\6a8f7c0704e3c563499ad1163cfb01268dfab968\1763450877840\rawdata-t2.pb to local service account
+[11/18/25 15:27:57] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1763450877840-r-t1.pending to local service account
+[11/18/25 15:27:57] info     granted full control access of file C:\ProgramData\Autodesk\CER\pending_tasks\1763450877840-r-t1.pending.pending_ready to local service account
+[11/18/25 15:27:57] info     created task 1763450877840-r-t1
+[11/18/25 15:27:57] info     Dialog options: {
+  "allow-autosend": true,
+  "allow-roundtrip": true,
+  "app-icon-id": 31234,
+  "crashed-process-id": 42440,
+  "files": [
+    "C:\\Users\\isaia\\AppData\\Local\\Autodesk\\CER\\6a8f7c0704e3c563499ad1163cfb01268dfab968\\1763450877840\\rawdata-t2.pb"
+  ],
+  "locale-id": 1033,
+  "product-name": "Autodesk MAYA 2026",
+  "report-folder": "C:\\Users\\isaia\\AppData\\Local\\Autodesk\\CER\\6a8f7c0704e3c563499ad1163cfb01268dfab968\\1763450877840",
+  "report-id": 1763450877840,
+  "require-send": false
+}
+[11/18/25 15:27:57] info     launching C:\Program Files\Autodesk\Autodesk CER\dialog\cer_dialog.exe --option-file C:\Users\isaia\AppData\Local\Temp\cer_dialog.1763450877840.options
+[11/18/25 15:27:57] info     cer_dialog.exe is launched with pid 43212
+[11/18/25 15:27:57] info     pruning report data folders, max retained count is 5
+[11/18/25 15:27:57] info     ================= senddmp stopped =================

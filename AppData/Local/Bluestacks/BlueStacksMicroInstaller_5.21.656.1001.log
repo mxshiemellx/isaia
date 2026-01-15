@@ -1,0 +1,367 @@
+﻿2025-01-31 17:13:46.364 20624:00000001 (BlueStacksInstaller) INFO: Successfully populated en-US strings
+2025-01-31 17:13:46.364 20624:00000001 (BlueStacksInstaller) INFO: Successfully populated en-US strings
+2025-01-31 17:13:46.415 20624:00000006 (BlueStacksInstaller) INFO: Old BGP version: 
+2025-01-31 17:13:46.416 20624:00000006 (BlueStacksInstaller) INFO: Arabica version: 
+2025-01-31 17:13:46.416 20624:00000001 (BlueStacksInstaller) INFO: Launching C:\Users\isaia\AppData\Local\Temp\7zS4D2B7627\:BlueStacksInstaller.exe "BlueStacks10Installer_10.41.656.1001_native_5ccc897c014802dfe44794d30b09e849_MzsxNQ==_Q29va2llUnVuOiBLaW5nZG9t.exe"
+2025-01-31 17:13:46.422 20624:00000006 (BlueStacksInstaller) INFO: Parent FileName: BlueStacks10Installer_10.41.656.1001_native_5ccc897c014802dfe44794d30b09e849_MzsxNQ==_Q29va2llUnVuOiBLaW5nZG9t.exe
+2025-01-31 17:13:46.422 20624:00000006 (BlueStacksInstaller) INFO: Parsing: 5ccc897c014802dfe44794d30b09e849_MzsxNQ==_Q29va2llUnVuOiBLaW5nZG9t
+2025-01-31 17:13:46.425 20624:00000006 (BlueStacksInstaller) INFO: Getting installed images from conf
+2025-01-31 17:13:46.425 20624:00000006 (BlueStacksInstaller) INFO: Installed images: 
+2025-01-31 17:13:46.427 20624:00000006 (BlueStacksInstaller) INFO: Getting installed images from conf
+2025-01-31 17:13:46.430 20624:00000006 (BlueStacksInstaller) INFO: Installed images with abi: 
+2025-01-31 17:13:46.433 20624:00000006 (BlueStacksInstaller) INFO: RunCmd: Starting: C:\Users\isaia\AppData\Local\Temp\7zS4D2B7627\HD-CheckCpu.exe --cmd checkHypervEnabled
+2025-01-31 17:13:46.594 20624:00000006 (BlueStacksInstaller) INFO: RunCmd for pid: 4196, exited with ExitCode: 0 
+2025-01-31 17:13:46.594 20624:00000006 (BlueStacksInstaller) INFO: Hyperv state of the machine: enabled
+2025-01-31 17:13:46.595 20624:00000006 (BlueStacksInstaller) INFO: Updating DefaultImageName to Pie64
+2025-01-31 17:13:46.595 20624:00000006 (BlueStacksInstaller) INFO: Updating ImageToLaunch to Pie64
+2025-01-31 17:13:46.595 20624:00000006 (BlueStacksInstaller) INFO: Campaign: 5ccc897c014802dfe44794d30b09e849, AppName: Q29va2llUnVuOiBLaW5nZG9t, Image: Pie64, AbiValue: 15
+2025-01-31 17:13:46.603 20624:00000006 (BlueStacksInstaller) INFO: Generating new machine id: 3174d2db-3350-44f7-8bce-014dd9e6a838, IsNewMachineIdCreated value: 1
+2025-01-31 17:13:46.603 20624:00000006 (BlueStacksInstaller) WARNING: Failed to set registry value at Software\BlueStacksInstaller for MachineID:3174d2db-3350-44f7-8bce-014dd9e6a838
+2025-01-31 17:13:46.605 20624:00000006 (BlueStacksInstaller) WARNING: Failed to set registry value at Software\BlueStacksInstaller for VersionMachineId_5.21.656.1001:77653448-d262-428b-844f-560c3ce842ea
+2025-01-31 17:13:46.606 20624:00000006 (BlueStacksInstaller) INFO: Sending event mi_launched
+2025-01-31 17:13:47.506 20624:00000006 (BlueStacksInstaller) INFO: Response for event mi_launched: {"fle_obj": {"app_url": null, "campaign_name": "ap-cookie-run-kingdom-us", "exit_utm_campaign": "ap-cookie-run-kingdom-us", "app_icon_url": "https://cloud-api-cdn.bluestacks.com/app/icon?pkg=com.devsisters.ck", "app_pkg": "com.devsisters.ck", "app_name": "CookieRun: Kingdom", "promoter_id": "", "fle_tag": null, "incompatible": "false", "bsx_data": "{}", "transaction_id": "d37528d0-682a-4ba1-901a-fcf9f98ee217"}}
+2025-01-31 17:13:50.519 18056:00000001 (BlueStacksInstaller) INFO: Successfully populated en-US strings
+2025-01-31 17:13:50.519 18056:00000001 (BlueStacksInstaller) INFO: Successfully populated en-US strings
+2025-01-31 17:13:50.547 18056:00000001 (BlueStacksInstaller) INFO: Application Main
+2025-01-31 17:13:50.547 18056:00000001 (BlueStacksInstaller) INFO: arg:::::BlueStacks10Installer_10.41.656.1001_native_5ccc897c014802dfe44794d30b09e849_MzsxNQ==_Q29va2llUnVuOiBLaW5nZG9t.exe
+2025-01-31 17:13:50.559 18056:00000006 (BlueStacksInstaller) INFO: Old BGP version: 
+2025-01-31 17:13:50.560 18056:00000006 (BlueStacksInstaller) INFO: Arabica version: 
+2025-01-31 17:13:50.562 18056:00000006 (BlueStacksInstaller) INFO: Parent FileName: BlueStacks10Installer_10.41.656.1001_native_5ccc897c014802dfe44794d30b09e849_MzsxNQ==_Q29va2llUnVuOiBLaW5nZG9t.exe
+2025-01-31 17:13:50.563 18056:00000006 (BlueStacksInstaller) INFO: Parsing: 5ccc897c014802dfe44794d30b09e849_MzsxNQ==_Q29va2llUnVuOiBLaW5nZG9t
+2025-01-31 17:13:50.565 18056:00000006 (BlueStacksInstaller) INFO: Getting installed images from conf
+2025-01-31 17:13:50.565 18056:00000006 (BlueStacksInstaller) INFO: Installed images: 
+2025-01-31 17:13:50.566 18056:00000006 (BlueStacksInstaller) INFO: Getting installed images from conf
+2025-01-31 17:13:50.567 18056:00000006 (BlueStacksInstaller) INFO: Installed images with abi: 
+2025-01-31 17:13:50.569 18056:00000006 (BlueStacksInstaller) INFO: RunCmd: Starting: C:\Users\isaia\AppData\Local\Temp\7zS4D2B7627\HD-CheckCpu.exe --cmd checkHypervEnabled
+2025-01-31 17:13:50.586 18056:00000001 (BlueStacksInstaller) INFO: Application OnStartup
+2025-01-31 17:13:50.613 18056:00000006 (BlueStacksInstaller) INFO: RunCmd for pid: 21240, exited with ExitCode: 0 
+2025-01-31 17:13:50.613 18056:00000006 (BlueStacksInstaller) INFO: Hyperv state of the machine: enabled
+2025-01-31 17:13:50.614 18056:00000006 (BlueStacksInstaller) INFO: Updating DefaultImageName to Pie64
+2025-01-31 17:13:50.614 18056:00000006 (BlueStacksInstaller) INFO: Updating ImageToLaunch to Pie64
+2025-01-31 17:13:50.614 18056:00000006 (BlueStacksInstaller) INFO: Campaign: 5ccc897c014802dfe44794d30b09e849, AppName: Q29va2llUnVuOiBLaW5nZG9t, Image: Pie64, AbiValue: 15
+2025-01-31 17:13:50.620 18056:00000006 (BlueStacksInstaller) INFO: Getting machine id from backup: 3174d2db-3350-44f7-8bce-014dd9e6a838, IsNewMachineIdCreated value: 1
+2025-01-31 17:13:50.622 18056:00000006 (BlueStacksInstaller) INFO: Sending event mi_admin_launched
+2025-01-31 17:13:51.202 18056:00000006 (BlueStacksInstaller) INFO: Response for event mi_admin_launched: {}
+2025-01-31 17:13:51.203 18056:00000006 (BlueStacksInstaller) WARNING: No discord_url response in mi_launched
+2025-01-31 17:13:51.661 18056:0000000C (BlueStacksInstaller) INFO: Get version & hash for raw mode compatible build
+2025-01-31 17:13:52.145 18056:0000000C (BlueStacksInstaller) INFO: Checking for supported OS
+2025-01-31 17:13:52.147 18056:0000000C (BlueStacksInstaller) INFO: Operating system details: Windows 10 64-bit
+2025-01-31 17:13:52.147 18056:0000000C (BlueStacksInstaller) INFO: OS Info: Name: 10, Service Pack: , Arch: 64-bit, Ver: 10.022631
+2025-01-31 17:13:52.147 18056:0000000C (BlueStacksInstaller) INFO: Checking if virtualization is enabled
+2025-01-31 17:13:52.147 18056:0000000C (BlueStacksInstaller) INFO: Checking SSE4 Available
+2025-01-31 17:13:52.147 18056:0000000C (BlueStacksInstaller) INFO: RunCmd: Starting: C:\Users\isaia\AppData\Local\Temp\7zS4D2B7627\HD-CheckCpu.exe --cmd checkSSE4
+2025-01-31 17:13:52.191 18056:0000000C (BlueStacksInstaller) INFO: RunCmd for pid: 17960, exited with ExitCode: 1 
+2025-01-31 17:13:52.191 18056:0000000C (BlueStacksInstaller) INFO: Initializing mi
+2025-01-31 17:13:52.195 18056:0000000C (BlueStacksInstaller) INFO: Fetching bsx details
+2025-01-31 17:13:52.840 18056:0000000C (BlueStacksInstaller) INFO: Install response: {"url": "https://ak-build.bluestacks.com/public/app-player/windows/bsx/nxt/10.41.656.1001/4e28b51238bf4aa7abfc213e4dc95b9a/BSX-Setup_10.41.656.1001.exe", "default_installation": "bsx,bs5", "bsx_version": "10.41.656.1001", "default_launch": "bsx", "update_url": "https://ak-build.bluestacks.com/public/app-player/windows/bsx/nxt/10.41.656.1001/4e28b51238bf4aa7abfc213e4dc95b9a/BSX-Setup_10.41.656.1001.exe", "cdn_base_path": "https://ak-build.bluestacks.com/public/app-player"}
+2025-01-31 17:13:52.843 18056:0000000C (BlueStacksInstaller) INFO: Getting installed images from conf
+2025-01-31 17:13:52.843 18056:0000000C (BlueStacksInstaller) INFO: Installed images: 
+2025-01-31 17:13:52.843 18056:0000000C (BlueStacksInstaller) INFO: Getting installed images from conf
+2025-01-31 17:13:52.843 18056:0000000C (BlueStacksInstaller) INFO: Installed images: 
+2025-01-31 17:13:52.843 18056:0000000C (BlueStacksInstaller) INFO: Getting installed images from conf
+2025-01-31 17:13:52.844 18056:0000000C (BlueStacksInstaller) INFO: Installed images with abi: 
+2025-01-31 17:13:52.844 18056:0000000C (BlueStacksInstaller) INFO: DetectGuestImagesToDownload initializing
+2025-01-31 17:13:52.844 18056:0000000C (BlueStacksInstaller) INFO: Installation type is fresh: True
+2025-01-31 17:13:52.845 18056:0000000C (BlueStacksInstaller) INFO: Image List to be downloaded: Pie64
+2025-01-31 17:13:53.556 18056:0000000C (BlueStacksInstaller) INFO: launcher feature api response: {"wallet": {"location": ["topbar"]}, "web3": {"location": ["sidebar"]}, "nowbux": {"location": ["topbar"]}, "loginskip": {"location": ""}}
+2025-01-31 17:13:53.564 18056:0000000C (BlueStacksInstaller) INFO: Initialization completed
+2025-01-31 17:13:53.567 18056:00000001 (BlueStacksInstaller) INFO: Returning PDDir: C:\ProgramData\BlueStacks_nxt
+2025-01-31 17:13:53.569 18056:00000001 (BlueStacksInstaller) INFO: Returning PFDir: C:\Program Files\BlueStacks_nxt
+2025-01-31 17:13:53.832 18056:00000001 (BlueStacksInstaller) INFO: Showing mainwindow
+2025-01-31 17:13:58.721 18056:00000001 (BlueStacksInstaller) INFO: Device ID: 0
+2025-01-31 17:13:58.721 18056:00000001 (BlueStacksInstaller) INFO: Media Type: 4
+2025-01-31 17:13:58.722 18056:00000001 (BlueStacksInstaller) INFO: Checking if media type ssd for drive: C:\
+2025-01-31 17:13:58.727 18056:00000001 (BlueStacksInstaller) INFO: The physical drive number is: 0
+2025-01-31 17:14:01.751 18056:00000001 (BlueStacksInstaller) INFO: Checking for physical memory
+2025-01-31 17:14:01.779 18056:00000001 (BlueStacksInstaller) INFO: Available: 16108 MB, Required: 1024 MB
+2025-01-31 17:14:01.795 18056:00000001 (BlueStacksInstaller) INFO: HDD space available InstallDir: 216599 MB
+2025-01-31 17:14:01.797 18056:00000001 (BlueStacksInstaller) INFO: checking path:C:\ProgramData\BlueStacks_nxt and attr:-1..
+2025-01-31 17:14:01.798 18056:00000001 (BlueStacksInstaller) INFO: checking path:C:\ProgramData and attr:Hidden, Directory, NotContentIndexed..
+2025-01-31 17:14:01.798 18056:00000001 (BlueStacksInstaller) INFO: checking path:C:\Users\isaia\AppData\Local\Temp\ and attr:Directory, Archive..
+2025-01-31 17:14:01.798 18056:00000001 (BlueStacksInstaller) INFO: checking path:C:\Users\isaia\AppData\Local\Temp and attr:Directory, Archive..
+2025-01-31 17:14:01.798 18056:00000001 (BlueStacksInstaller) INFO: checking path:C:\Users\isaia\AppData\Local and attr:Directory..
+2025-01-31 17:14:01.799 18056:00000001 (BlueStacksInstaller) INFO: checking path:C:\Users\isaia\AppData and attr:Hidden, Directory..
+2025-01-31 17:14:01.799 18056:00000001 (BlueStacksInstaller) INFO: checking path:C:\Users\isaia and attr:Directory..
+2025-01-31 17:14:01.799 18056:00000001 (BlueStacksInstaller) INFO: checking path:C:\Users and attr:ReadOnly, Directory..
+2025-01-31 17:14:01.799 18056:00000001 (BlueStacksInstaller) INFO: Data and InstallDir same: True
+2025-01-31 17:14:01.799 18056:00000001 (BlueStacksInstaller) INFO: Space required InstallDir: 1200 MB
+2025-01-31 17:14:01.799 18056:00000001 (BlueStacksInstaller) INFO: Space required DataDir: 5920 MB
+2025-01-31 17:14:01.799 18056:00000001 (BlueStacksInstaller) INFO: Space required total: 7120
+2025-01-31 17:14:01.799 18056:00000001 (BlueStacksInstaller) INFO: Space available: 216599 MB
+2025-01-31 17:14:01.801 18056:00000001 (BlueStacksInstaller) INFO: Temp download path: C:\Users\isaia\AppData\Local\Temp\BlueStacks10Installer_10.41.656.1001_native_5ccc897c014802dfe44794d30b09e849_MzsxNQ==_Q29va2llUnVuOiBLaW5nZG9t.exe
+2025-01-31 17:14:01.801 18056:00000001 (BlueStacksInstaller) INFO: Installer file path: C:\Users\isaia\AppData\Local\BlueStacksSetup\BlueStacks10Installer_10.41.656.1001_native_5ccc897c014802dfe44794d30b09e849_MzsxNQ==_Q29va2llUnVuOiBLaW5nZG9t.exe
+2025-01-31 17:14:01.802 18056:00000018 (BlueStacksInstaller) INFO: Will download images later: Pie64
+2025-01-31 17:14:01.802 18056:00000018 (BlueStacksInstaller) INFO: Starting downloader of BSX
+2025-01-31 17:14:01.804 18056:00000018 (BlueStacksInstaller) INFO: Downloading BSX installer at C:\Users\isaia\AppData\Local\BlueStacksSetup\BSX-Setup-5.21.656.1001_nxt.exe
+2025-01-31 17:14:03.848 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 0, Downloaded: 2230720
+2025-01-31 17:14:08.862 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 2230720, Downloaded: 7447048
+2025-01-31 17:14:13.865 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 7447048, Downloaded: 9748010
+2025-01-31 17:14:18.867 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 9748010, Downloaded: 14048042
+2025-01-31 17:14:23.883 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 14048042, Downloaded: 19598370
+2025-01-31 17:14:28.894 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 19598370, Downloaded: 25380896
+2025-01-31 17:14:33.897 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 25380896, Downloaded: 31134728
+2025-01-31 17:14:38.919 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 31134728, Downloaded: 36913088
+2025-01-31 17:14:43.933 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 36913088, Downloaded: 42736338
+2025-01-31 17:14:48.941 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 42736338, Downloaded: 48372178
+2025-01-31 17:14:53.954 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 48372178, Downloaded: 54073266
+2025-01-31 17:14:58.967 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 54073266, Downloaded: 59835242
+2025-01-31 17:15:03.981 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 59835242, Downloaded: 65519754
+2025-01-31 17:15:08.994 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 65519754, Downloaded: 71220842
+2025-01-31 17:15:14.001 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 71220842, Downloaded: 76225712
+2025-01-31 17:15:19.016 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 76242096, Downloaded: 82020264
+2025-01-31 17:15:24.022 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 82020264, Downloaded: 87594928
+2025-01-31 17:15:29.033 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 87594928, Downloaded: 93312399
+2025-01-31 17:15:34.061 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 93312399, Downloaded: 98980527
+2025-01-31 17:15:39.065 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 98980527, Downloaded: 104640896
+2025-01-31 17:15:42.195 18056:00000017 (BlueStacksInstaller) INFO: Starting installation of BSX
+2025-01-31 17:15:42.196 18056:00000017 (BlueStacksInstaller) INFO: C:\Users\isaia\AppData\Local\BlueStacksSetup\BSX-Setup-5.21.656.1001_nxt.exe -s
+2025-01-31 17:15:42.225 18056:00000018 (BlueStacksInstaller) INFO: Downloading Pie64 at C:\ProgramData\Pie64_5.21.656.1001.exe
+2025-01-31 17:15:44.078 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 104640896, Downloaded: 2031301
+2025-01-31 17:15:49.086 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 2031301, Downloaded: 7740149
+2025-01-31 17:15:51.858 18056:00000017 (BlueStacksInstaller) INFO: C:\Users\isaia\AppData\Local\BlueStacksSetup\BSX-Setup-5.21.656.1001_nxt.exe exited with ExitCode: 0
+2025-01-31 17:15:54.086 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 7740149, Downloaded: 13481948
+2025-01-31 17:15:59.106 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 13481948, Downloaded: 19142315
+2025-01-31 17:16:04.122 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 19142315, Downloaded: 24973419
+2025-01-31 17:16:09.134 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 24973419, Downloaded: 30747995
+2025-01-31 17:16:14.145 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 30747995, Downloaded: 35642827
+2025-01-31 17:16:19.152 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 35642827, Downloaded: 41404611
+2025-01-31 17:16:24.169 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 41404611, Downloaded: 47223691
+2025-01-31 17:16:29.172 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 47223691, Downloaded: 52916827
+2025-01-31 17:16:34.184 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 52916827, Downloaded: 58662227
+2025-01-31 17:16:39.185 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 58662227, Downloaded: 64444755
+2025-01-31 17:16:44.199 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 64444755, Downloaded: 70186563
+2025-01-31 17:16:49.200 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 70186563, Downloaded: 75916251
+2025-01-31 17:16:54.209 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 75916251, Downloaded: 81584379
+2025-01-31 17:16:59.224 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 81584379, Downloaded: 87208195
+2025-01-31 17:17:04.238 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 87208195, Downloaded: 92933618
+2025-01-31 17:17:09.251 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 92933618, Downloaded: 98337258
+2025-01-31 17:17:14.263 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 98337258, Downloaded: 104144121
+2025-01-31 17:17:19.272 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 104144121, Downloaded: 108940937
+2025-01-31 17:17:24.278 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 108940937, Downloaded: 114682745
+2025-01-31 17:17:29.292 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 114682745, Downloaded: 120510257
+2025-01-31 17:17:34.304 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 120510257, Downloaded: 126353673
+2025-01-31 17:17:39.312 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 126353673, Downloaded: 132123889
+2025-01-31 17:17:44.324 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 132123889, Downloaded: 137845145
+2025-01-31 17:17:49.328 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 137845145, Downloaded: 142756361
+2025-01-31 17:17:54.336 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 142756361, Downloaded: 148534529
+2025-01-31 17:17:59.339 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 148534529, Downloaded: 154259953
+2025-01-31 17:18:04.352 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 154259953, Downloaded: 160071081
+2025-01-31 17:18:09.367 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 160071081, Downloaded: 165604833
+2025-01-31 17:18:14.371 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 165604833, Downloaded: 170340953
+2025-01-31 17:18:19.375 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 170340953, Downloaded: 175756713
+2025-01-31 17:18:24.376 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 175756713, Downloaded: 180500785
+2025-01-31 17:18:29.385 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 180500785, Downloaded: 184397689
+2025-01-31 17:18:34.403 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 184397689, Downloaded: 187293263
+2025-01-31 17:18:39.415 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 187293263, Downloaded: 193104393
+2025-01-31 17:18:44.426 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 193104393, Downloaded: 198813241
+2025-01-31 17:18:49.437 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 198813241, Downloaded: 204665089
+2025-01-31 17:18:54.468 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 204665089, Downloaded: 210386345
+2025-01-31 17:18:59.483 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 210386345, Downloaded: 216180897
+2025-01-31 17:19:04.492 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 216180897, Downloaded: 221503195
+2025-01-31 17:19:09.508 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 221503195, Downloaded: 226064027
+2025-01-31 17:19:14.521 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 226064027, Downloaded: 230657337
+2025-01-31 17:19:19.537 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 230657337, Downloaded: 235743649
+2025-01-31 17:19:24.561 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 235743649, Downloaded: 240377489
+2025-01-31 17:19:29.566 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 240389705, Downloaded: 245072889
+2025-01-31 17:19:34.575 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 245072889, Downloaded: 250162793
+2025-01-31 17:19:39.591 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 250162793, Downloaded: 254210649
+2025-01-31 17:19:44.596 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 254210649, Downloaded: 258954529
+2025-01-31 17:19:49.605 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 258954529, Downloaded: 263975785
+2025-01-31 17:19:54.613 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 263975785, Downloaded: 268666921
+2025-01-31 17:19:59.628 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 268666921, Downloaded: 274212889
+2025-01-31 17:20:04.629 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 274212889, Downloaded: 278558001
+2025-01-31 17:20:09.646 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 278558001, Downloaded: 283354817
+2025-01-31 17:20:14.655 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 283354817, Downloaded: 287577769
+2025-01-31 17:20:19.668 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 287577769, Downloaded: 292415305
+2025-01-31 17:20:24.680 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 292415305, Downloaded: 296455209
+2025-01-31 17:20:29.692 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 296455209, Downloaded: 300091313
+2025-01-31 17:20:34.695 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 300091313, Downloaded: 303911135
+2025-01-31 17:20:39.709 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 303911135, Downloaded: 308520639
+2025-01-31 17:20:44.715 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 308520639, Downloaded: 314120121
+2025-01-31 17:20:49.726 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 314120121, Downloaded: 319963537
+2025-01-31 17:20:54.741 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 319963537, Downloaded: 324426545
+2025-01-31 17:20:59.744 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 324426545, Downloaded: 330225457
+2025-01-31 17:21:04.766 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 330225457, Downloaded: 334492721
+2025-01-31 17:21:09.781 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 334492721, Downloaded: 339070129
+2025-01-31 17:21:14.784 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 339070129, Downloaded: 341875641
+2025-01-31 17:21:19.799 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 341875641, Downloaded: 346408065
+2025-01-31 17:21:24.809 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 346408065, Downloaded: 351876761
+2025-01-31 17:21:29.818 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 351876761, Downloaded: 356543561
+2025-01-31 17:21:34.831 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 356543561, Downloaded: 361841519
+2025-01-31 17:21:39.842 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 361841519, Downloaded: 365494007
+2025-01-31 17:21:44.857 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 365494007, Downloaded: 368466663
+2025-01-31 17:21:49.868 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 368466663, Downloaded: 373495873
+2025-01-31 17:21:54.874 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 373495873, Downloaded: 377503744
+2025-01-31 17:21:59.881 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 377503744, Downloaded: 382784393
+2025-01-31 17:22:04.884 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 382784393, Downloaded: 387679225
+2025-01-31 17:22:09.895 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 387679225, Downloaded: 391115897
+2025-01-31 17:22:14.900 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 391115897, Downloaded: 396698993
+2025-01-31 17:22:19.907 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 396698993, Downloaded: 399924017
+2025-01-31 17:22:24.918 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 399924017, Downloaded: 405205593
+2025-01-31 17:22:29.922 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 405205593, Downloaded: 409428353
+2025-01-31 17:22:34.930 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 409428353, Downloaded: 414306801
+2025-01-31 17:22:39.941 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 414306801, Downloaded: 419604761
+2025-01-31 17:22:44.956 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 419604761, Downloaded: 424768153
+2025-01-31 17:22:49.984 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 424768153, Downloaded: 429101145
+2025-01-31 17:22:54.993 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 429101145, Downloaded: 432847289
+2025-01-31 17:22:59.994 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 432847289, Downloaded: 437986537
+2025-01-31 17:23:05.010 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 437986537, Downloaded: 443039889
+2025-01-31 17:23:10.020 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 443039889, Downloaded: 447861233
+2025-01-31 17:23:15.027 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 447861233, Downloaded: 451986169
+2025-01-31 17:23:20.034 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 451986169, Downloaded: 457316897
+2025-01-31 17:23:25.034 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 457316897, Downloaded: 462427545
+2025-01-31 17:23:30.037 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 462427545, Downloaded: 467554001
+2025-01-31 17:23:35.059 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 467554001, Downloaded: 471658961
+2025-01-31 17:23:40.070 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 471658961, Downloaded: 477005401
+2025-01-31 17:23:45.089 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 477005401, Downloaded: 478418673
+2025-01-31 17:23:50.091 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 478418673, Downloaded: 478500113
+2025-01-31 17:23:55.091 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 478500113, Downloaded: 479147657
+2025-01-31 17:24:00.101 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 479147657, Downloaded: 480279769
+2025-01-31 17:24:05.112 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 480279769, Downloaded: 480515753
+2025-01-31 17:24:10.124 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 480515753, Downloaded: 485809353
+2025-01-31 17:24:15.133 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 485809353, Downloaded: 490626913
+2025-01-31 17:24:20.137 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 490626913, Downloaded: 492255809
+2025-01-31 17:24:25.141 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 492255809, Downloaded: 494816905
+2025-01-31 17:24:30.156 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 494816905, Downloaded: 500021209
+2025-01-31 17:24:35.164 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 500021209, Downloaded: 505632905
+2025-01-31 17:24:40.176 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 505632905, Downloaded: 511366089
+2025-01-31 17:24:45.184 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 511366089, Downloaded: 517136497
+2025-01-31 17:24:50.187 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 517136497, Downloaded: 522796865
+2025-01-31 17:24:55.200 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 522796865, Downloaded: 528615945
+2025-01-31 17:25:00.206 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 528615945, Downloaded: 534316841
+2025-01-31 17:25:05.254 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 534316841, Downloaded: 539614799
+2025-01-31 17:25:10.269 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 539614799, Downloaded: 544949119
+2025-01-31 17:25:15.281 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 544949119, Downloaded: 550499449
+2025-01-31 17:25:20.294 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 550499449, Downloaded: 556216921
+2025-01-31 17:25:25.304 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 556216921, Downloaded: 562053120
+2025-01-31 17:25:30.304 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 562053120, Downloaded: 567814169
+2025-01-31 17:25:35.314 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 567814169, Downloaded: 573588745
+2025-01-31 17:25:40.329 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 573588745, Downloaded: 578927425
+2025-01-31 17:25:45.340 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 578927425, Downloaded: 583011641
+2025-01-31 17:25:50.353 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 583011641, Downloaded: 588679961
+2025-01-31 17:25:55.360 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 588679961, Downloaded: 594458129
+2025-01-31 17:26:00.376 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 594458129, Downloaded: 596091385
+2025-01-31 17:26:05.388 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 596091385, Downloaded: 600981857
+2025-01-31 18:08:49.979 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 600981857, Downloaded: 601922489
+2025-01-31 18:08:54.986 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:08:59.990 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:09:05.002 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:09:10.015 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:09:15.026 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:09:20.047 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:09:25.059 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:09:30.070 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:09:35.079 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:09:40.100 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:09:45.106 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:09:50.125 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:09:55.140 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:10:00.145 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:10:05.158 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:10:10.170 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:10:15.178 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:10:20.187 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:10:25.197 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:10:30.200 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:10:35.216 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:10:40.219 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:10:45.225 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:10:50.255 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:10:55.265 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:11:00.285 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:11:05.294 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:11:10.305 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:11:15.315 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:11:20.321 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:11:25.345 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:11:30.353 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:11:35.356 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:11:40.366 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:11:45.371 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:46:20.193 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:46:25.205 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:46:30.231 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:46:35.235 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:46:40.280 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:46:45.300 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:46:50.334 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:46:55.351 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:47:00.376 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:47:05.395 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:47:10.403 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:47:15.411 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:47:20.413 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:47:25.430 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:47:30.437 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:47:35.442 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:47:40.451 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:47:45.461 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:47:50.470 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:47:55.488 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:48:00.504 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:48:05.514 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:48:10.523 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:48:15.528 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 601922489
+2025-01-31 18:48:18.141 18056:00000018 (BlueStacksInstaller) WARNING: Some error while reading from the stream. Ex: The operation has timed out.
+2025-01-31 18:48:18.142 18056:00000018 (BlueStacksInstaller) INFO: Will retry after 1s
+2025-01-31 18:48:20.547 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 601922489, Downloaded: 603363978
+2025-01-31 18:48:25.550 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 603363978, Downloaded: 608588546
+2025-01-31 18:48:30.559 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 608588546, Downloaded: 614363122
+2025-01-31 18:48:35.567 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 614371074, Downloaded: 620177842
+2025-01-31 18:48:40.569 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 620177842, Downloaded: 625996922
+2025-01-31 18:48:41.504 18056:00000018 (BlueStacksInstaller) INFO: Download completed for Pie64
+2025-01-31 18:48:47.863 18056:00000018 (BlueStacksInstaller) INFO: Downloading full installer at C:\Users\isaia\AppData\Local\Temp\BlueStacks10Installer_10.41.656.1001_native_5ccc897c014802dfe44794d30b09e849_MzsxNQ==_Q29va2llUnVuOiBLaW5nZG9t.exe
+2025-01-31 18:48:50.597 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 625996922, Downloaded: 2971900
+2025-01-31 18:48:55.603 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 2971900, Downloaded: 8656597
+2025-01-31 18:49:00.607 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 8656597, Downloaded: 14316773
+2025-01-31 18:49:05.616 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 14316773, Downloaded: 20099300
+2025-01-31 18:49:10.640 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 20099300, Downloaded: 25918380
+2025-01-31 18:49:15.650 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 25918380, Downloaded: 31460564
+2025-01-31 18:49:20.653 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 31460564, Downloaded: 37348964
+2025-01-31 18:49:25.663 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 37348964, Downloaded: 43151660
+2025-01-31 18:49:30.685 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 43151660, Downloaded: 49080588
+2025-01-31 18:49:35.688 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 49080588, Downloaded: 54940388
+2025-01-31 18:49:40.698 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 54940388, Downloaded: 60869509
+2025-01-31 20:53:25.909 18056:00000018 (BlueStacksInstaller) WARNING: Some error while reading from the stream. Ex: Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host.
+2025-01-31 20:53:25.911 18056:00000018 (BlueStacksInstaller) INFO: Will retry after 1s
+2025-01-31 20:53:27.405 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 60869509, Downloaded: 62807877
+2025-01-31 20:53:32.488 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 62807877, Downloaded: 66782053
+2025-01-31 20:53:37.501 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 66782053, Downloaded: 69315220
+2025-01-31 20:53:45.888 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 69315220, Downloaded: 74673876
+2025-01-31 20:53:50.902 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 74673876, Downloaded: 79373445
+2025-01-31 20:53:55.908 18056:00000019 (BlueStacksInstaller) INFO: LastRecorded: 79373445, Downloaded: 83021765
+2025-01-31 20:54:00.915 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 83021765, Downloaded: 85461274
+2025-01-31 20:54:05.936 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 85461274, Downloaded: 87460530
+2025-01-31 20:54:10.946 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 87460530, Downloaded: 89785642
+2025-01-31 20:54:15.948 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 89785642, Downloaded: 94733411
+2025-01-31 20:54:20.960 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 94733411, Downloaded: 99318579
+2025-01-31 20:54:25.966 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 99318579, Downloaded: 104001762
+2025-01-31 20:54:30.969 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 104009714, Downloaded: 107918834
+2025-01-31 20:54:35.977 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 107918834, Downloaded: 111836482
+2025-01-31 20:54:40.990 18056:0000000A (BlueStacksInstaller) INFO: LastRecorded: 111836482, Downloaded: 116592578
+2025-01-31 20:54:46.005 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 116592578, Downloaded: 121377370
+2025-01-31 20:54:51.013 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 121377370, Downloaded: 126247866
+2025-01-31 20:54:56.021 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 126247866, Downloaded: 131126122
+2025-01-31 20:55:01.034 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 131126122, Downloaded: 136676450
+2025-01-31 20:55:06.043 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 136676450, Downloaded: 141689082
+2025-01-31 20:55:11.046 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 141689082, Downloaded: 143546203
+2025-01-31 20:55:16.060 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 143546203, Downloaded: 147565267
+2025-01-31 20:55:21.068 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 147565267, Downloaded: 150859611
+2025-01-31 20:55:26.093 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 150859611, Downloaded: 155738058
+2025-01-31 20:55:31.097 18056:00000008 (BlueStacksInstaller) INFO: LastRecorded: 155738058, Downloaded: 160742930
+2025-01-31 20:55:36.102 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 160742930, Downloaded: 165645522
+2025-01-31 20:55:41.113 18056:00000007 (BlueStacksInstaller) INFO: LastRecorded: 165645522, Downloaded: 169518274
+2025-01-31 20:55:46.126 18056:00000009 (BlueStacksInstaller) INFO: LastRecorded: 169518274, Downloaded: 173496618
+2025-01-31 20:55:51.115 18056:00000018 (BlueStacksInstaller) INFO: MIsDownloading false
+2025-01-31 20:55:51.127 18056:00000017 (BlueStacksInstaller) INFO: Installer file moved from C:\Users\isaia\AppData\Local\Temp\BlueStacks10Installer_10.41.656.1001_native_5ccc897c014802dfe44794d30b09e849_MzsxNQ==_Q29va2llUnVuOiBLaW5nZG9t.exe to C:\Users\isaia\AppData\Local\BlueStacksSetup\BlueStacks10Installer_10.41.656.1001_native_5ccc897c014802dfe44794d30b09e849_MzsxNQ==_Q29va2llUnVuOiBLaW5nZG9t.exe
+2025-01-31 20:55:51.127 18056:00000017 (BlueStacksInstaller) INFO: Running Installer process C:\Users\isaia\AppData\Local\BlueStacksSetup\BlueStacks10Installer_10.41.656.1001_native_5ccc897c014802dfe44794d30b09e849_MzsxNQ==_Q29va2llUnVuOiBLaW5nZG9t.exe args :-versionMachineID=77653448-d262-428b-844f-560c3ce842ea -machineID=3174d2db-3350-44f7-8bce-014dd9e6a838 -pddir="C:\ProgramData\BlueStacks_nxt" -defaultImageName=Pie64 -imageToLaunch=Pie64 -isSSE4Available=1 -appToLaunch=bsx -bsxVersion=10.41.656.1001 -country=SG -isWalletFeatureEnabled
+2025-01-31 20:55:51.469 18056:0000000D (BlueStacksInstaller) INFO: Nowgg_wallet install response: {"data":{"installer_dir_url":"https://ak-build.bluestacks.com/public/nowgg/wallet/windows/prod/3.0.9/x64","url":"https://ak-build.bluestacks.com/public/nowgg/wallet/windows/prod/3.0.9/x64/BlueStacksServicesSetup.exe"},"success":true}
+
+2025-01-31 20:55:51.471 18056:0000000D (BlueStacksInstaller) INFO: Downloading nowgg_wallet installer at C:\ProgramData\BlueStacksServicesSetup.exe
+2025-01-31 20:57:41.003 18056:0000000D (BlueStacksInstaller) INFO: wallet download completed
+2025-01-31 20:57:41.006 18056:0000000D (BlueStacksInstaller) INFO: Starting installation of nowgg_wallet, C:\ProgramData\BlueStacksServicesSetup.exe
+2025-01-31 20:58:26.426 18056:00000017 (BlueStacksInstaller) INFO: Full installer process finished with ExitCode: 5
+2025-01-31 20:58:26.426 18056:00000017 (BlueStacksInstaller) INFO: Cleaning temporary installer directory : C:\Users\isaia\AppData\Local\BlueStacksSetup
+2025-01-31 20:58:26.430 18056:00000017 (BlueStacksInstaller) INFO: Is user upgrading AND installing new image: False
+2025-01-31 20:58:26.553 18056:0000000E (BlueStacksInstaller) INFO: ExitApplication 0
+2025-01-31 20:58:28.328 20624:00000001 (BlueStacksInstaller) INFO: ExitApplication 0

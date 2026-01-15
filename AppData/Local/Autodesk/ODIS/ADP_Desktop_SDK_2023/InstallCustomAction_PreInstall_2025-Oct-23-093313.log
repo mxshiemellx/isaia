@@ -1,0 +1,4 @@
+INFO | 2025-10-23T09:33:11.031363+0800 | exe: InstallCustomAction | pid:9364 | tid:29280 | NotificationSystemManagerWin::StartNotificationSystem start thread
+INFO | 2025-10-23T09:33:11.040192+0800 | exe: InstallCustomAction | pid:9364 | tid:35608 | NotificationSystemManagerWin::WindowThreadProc hWnd=0000000000030C2E started
+INFO | 2025-10-23T09:33:13.070959+0800 | exe: InstallCustomAction | pid:9364 | tid:29280 | Quit other instances successful
+INFO | 2025-10-23T09:33:13.101507+0800 | exe: InstallCustomAction | pid:9364 | tid:29280 | Successfully quit all instances of ADPClientService
